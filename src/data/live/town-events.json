@@ -1,31 +1,189 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-11-28T23:36:25.918Z",
+  "retrievedAt": "2026-11-29T06:00:09.879Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-11-28T23:36:25.916Z",
-      "sourceUpdatedAt": null,
-      "sourceUpdatedAtText": null,
+      "retrievedAt": "2026-11-29T06:00:09.870Z",
+      "sourceUpdatedAt": "2026-11-29T06:00:09.000Z",
+      "sourceUpdatedAtText": "Sat, 28 Nov 2026 23:00:09 -0700",
       "sourceTimeIssue": null,
-      "status": "unavailable",
+      "status": "available",
       "rejectedCount": 0,
-      "items": [],
-      "error": "The official feed could not be retrieved or validated."
+      "items": [
+        {
+          "title": "Banff Christmas Market",
+          "link": "https://banff.ca/Calendar.aspx?EID=35563",
+          "description": "The 2026 Banff Christmas Market is a magical holiday experience that blends the charm of a traditional European market with the breathtaking beauty of the Canadian Rocky Mountains. With more than 200 artisan vendors, 15 days of holiday magic, live music, an outdoor fire lounge, Santa’s House and Wor",
+          "publishedAt": "2026-11-18T22:31:22.000Z",
+          "startDate": "2026-11-19",
+          "endDate": "2026-12-13",
+          "dates": "November 19, 2026 - December 13, 2026",
+          "times": "12:00 AM - 11:59 PM",
+          "location": "Banff, AB T1L 1A1"
+        },
+        {
+          "title": "BIRDY | Hung Dance",
+          "link": "https://banff.ca/Calendar.aspx?EID=35402",
+          "description": "On November 28, Banff Centre Presents brings bold contemporary dance to the mountains with BIRDY, an electrifying work from Taiwan’s acclaimed Hung Dance.",
+          "publishedAt": "2026-10-08T21:38:14.000Z",
+          "startDate": "2026-11-28",
+          "endDate": "2026-11-28",
+          "dates": "November 28, 2026",
+          "times": "08:30 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "Mo Valley Mile & 5K",
+          "link": "https://banff.ca/Calendar.aspx?EID=35527",
+          "description": "The Mo Valley Mile & 5K is back for a third year in Banff! To promote physical and mental well-being during Movember, you can choose between a quick mile or a bit of a longer distance with a 5K.",
+          "publishedAt": "2026-11-10T21:35:12.000Z",
+          "startDate": "2026-11-29",
+          "endDate": "2026-11-29",
+          "dates": "November 29, 2026",
+          "times": "12:00 AM - 11:59 PM",
+          "location": "Banff, AB T1L 1A1"
+        },
+        {
+          "title": "Literary Cabaret: Early Career Writers of Poetry - Stanza 2",
+          "link": "https://banff.ca/Calendar.aspx?EID=35421",
+          "description": "You are invited to an evening celebrating the next generation of storytellers, bards and troubadours as part of our Literary Cabaret series, featuring the Early Career Writers of Poetry's Residency at Banff Centre.",
+          "publishedAt": "2026-10-23T22:11:24.000Z",
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-01",
+          "dates": "December 1, 2026",
+          "times": "07:00 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "On Other Archives Open Studios",
+          "link": "https://banff.ca/Calendar.aspx?EID=35422",
+          "description": "Visit the studios of this fall’s thematic Visual Arts residency at Banff Centre, On Other Archives, which invited artists to think critically about the archive as a method or 'technology' for re-storying social and cultural narratives.",
+          "publishedAt": "2026-10-23T22:14:53.000Z",
+          "startDate": "2026-12-02",
+          "endDate": "2026-12-02",
+          "dates": "December 2, 2026",
+          "times": "04:00 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "Laila Biali | Wintersongs",
+          "link": "https://banff.ca/Calendar.aspx?EID=35403",
+          "description": "Grammy-nominated and JUNO Award-winning singer-songwriter and pianist Laila Biali returns to Banff Centre on December 2 with Wintersongs, a captivating musical celebration of the season inspired by the snowy Rocky Mountains. Reserve your seats now to enjoy a very merry holiday show.",
+          "publishedAt": "2026-10-08T21:42:21.000Z",
+          "startDate": "2026-12-02",
+          "endDate": "2026-12-02",
+          "dates": "December 2, 2026",
+          "times": "07:30 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "Literary Cabaret: Early Career Writers of Poetry - Stanza 3",
+          "link": "https://banff.ca/Calendar.aspx?EID=35423",
+          "description": "Join Banff Centre for an evening celebrating the next generation of storytellers, bards and troubadours as part of our Literary Cabaret series, featuring the Early Career Writers of Poetry's Residency at Banff Centre.",
+          "publishedAt": "2026-10-23T22:18:18.000Z",
+          "startDate": "2026-12-03",
+          "endDate": "2026-12-03",
+          "dates": "December 3, 2026",
+          "times": "07:00 PM - 11:59 PM",
+          "location": "Banff, AB T1L 1A1"
+        },
+        {
+          "title": "Mâwacihitowinihk Nikamowak: A Gathering of Indigenous Musicians",
+          "link": "https://banff.ca/Calendar.aspx?EID=35424",
+          "description": "Mâwacihitowinihk Nikamowak is Plains Cree for \"they sing at the gathering (place),\" referring to Sacred Guardian Buffalo Mountain, where Banff Centre campus resides. Over three weeks, the participants in Mâwacihitowinihk Nikamowak: Indigenous Music Residency have been creating new songs in their fin",
+          "publishedAt": "2026-10-23T22:21:59.000Z",
+          "startDate": "2026-12-04",
+          "endDate": "2026-12-04",
+          "dates": "December 4, 2026",
+          "times": "07:30 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "Community Helpers Wellness Program",
+          "link": "https://banff.ca/Calendar.aspx?EID=35526",
+          "description": "This workshop is a mental health awareness and suicide prevention program funded by Alberta Health Services. The one-day program teaches you how to help someone in your life experiencing a mental health issue and introduces you to free resources in the Bow Valley so you can refer them to the appropr",
+          "publishedAt": "2026-11-06T22:36:12.000Z",
+          "startDate": "2026-12-10",
+          "endDate": "2026-12-10",
+          "dates": "December 10, 2026",
+          "times": "09:00 AM - 04:30 PM",
+          "location": "Banff, AB T1L 1A1"
+        },
+        {
+          "title": "BOOM X | Rick Miller",
+          "link": "https://banff.ca/Calendar.aspx?EID=35404",
+          "description": "Banff Centre for Arts and Creativity presents BOOM X on December 12, an explosive solo multimedia performance written, directed, and performed by acclaimed Canadian artist Rick Miller. Developed with assistance from Banff Centre, the show blends theatre, storytelling, music, and technology as Miller",
+          "publishedAt": "2026-10-08T21:47:34.000Z",
+          "startDate": "2026-12-12",
+          "endDate": "2026-12-12",
+          "dates": "December 12, 2026",
+          "times": "08:30 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        }
+      ]
     },
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-11-28T23:36:25.918Z",
-      "sourceUpdatedAt": null,
-      "sourceUpdatedAtText": null,
+      "retrievedAt": "2026-11-29T06:00:09.831Z",
+      "sourceUpdatedAt": "2026-11-29T06:00:09.000Z",
+      "sourceUpdatedAtText": "Sat, 28 Nov 2026 23:00:09 -0700",
       "sourceTimeIssue": null,
-      "status": "unavailable",
+      "status": "available",
       "rejectedCount": 0,
-      "items": [],
-      "error": "The official feed could not be retrieved or validated."
+      "items": [
+        {
+          "title": "Banff's draft budget prioritizes resident needs and sustainability",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1941",
+          "description": "Residents are invited to participate in seven days of service review for budget deliberations about the services, programs and infrastructure investments that residents use and rely on every day.",
+          "publishedAt": "2026-11-26T22:00:00.000Z"
+        },
+        {
+          "title": "Banff’s infrastructure investments build benefits for residents",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1940",
+          "description": "2026 construction season wraps up $77 million worth of investment in 47 projects - 98% on time and 98% on or below budget - providing the roadways, sewer and water systems, facilities and housing that Banffites need today and into the future.",
+          "publishedAt": "2026-11-26T14:57:00.000Z"
+        },
+        {
+          "title": "CPKC Holiday Train — December 15",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1939",
+          "description": "?Celebrate the holiday season as the CPKC Holiday Train rolls into Banff.",
+          "publishedAt": "2026-11-20T19:53:56.000Z"
+        },
+        {
+          "title": "Town of Banff brings more power to the people (in EVs)",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1938",
+          "description": "The Town of Banff has installed six new electric vehicle (EV) charging stalls in the downtown Bear Street Parkade to help residents and visitors charge while working, shopping, accessing services and enjoying downtown Banff.",
+          "publishedAt": "2026-11-19T16:59:26.000Z"
+        },
+        {
+          "title": "Banff Christmas Market — Nov. 19–Dec. 13",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1937",
+          "description": "The 20256Banff Christmas Market is a magical holiday experience that blends the charm of a traditional Eropean market with the breathtaking beauty of the Canadian Rocky Mountains.",
+          "publishedAt": "2026-11-18T22:34:00.000Z"
+        },
+        {
+          "title": "Blackfoot Confederacy and Town of Banff enter new phase of cooperation",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1936",
+          "description": "Blackfoot Confederacy and the Town of Banff have formally signed a Memorandum of Understanding on communication and cooperation, establishing a framework for continued engagement, stronger working relationships and collaboration.",
+          "publishedAt": "2026-11-12T21:37:00.000Z"
+        },
+        {
+          "title": "Mo Valley Mile & 5K — November 29",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1935",
+          "description": "The Mo Valley Mile & 5K is back for a third year in Banff! To promote physical and mental well-being during Movember, you can choose between a quick mile or a bit of a longer distance with a 5K.",
+          "publishedAt": "2026-11-10T21:37:00.000Z"
+        },
+        {
+          "title": "Winter Solstice Community Lantern Skate — December 21",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1934",
+          "description": "Banff and Bow Valley residents, create your own beautiful lantern! We will all light up our lanterns for an evening skate, where we will enjoy some live local music and stay warm sipping hot tea by the fire.",
+          "publishedAt": "2026-11-03T19:39:00.000Z"
+        }
+      ]
     }
   }
 }
