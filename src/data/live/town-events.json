@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-11-29T06:00:09.879Z",
+  "retrievedAt": "2026-11-29T15:26:39.175Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-11-29T06:00:09.870Z",
-      "sourceUpdatedAt": "2026-11-29T06:00:09.000Z",
-      "sourceUpdatedAtText": "Sat, 28 Nov 2026 23:00:09 -0700",
+      "retrievedAt": "2026-11-29T15:26:39.170Z",
+      "sourceUpdatedAt": "2026-11-29T15:26:38.000Z",
+      "sourceUpdatedAtText": "Sun, 29 Nov 2026 08:26:38 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -23,17 +23,6 @@
           "dates": "November 19, 2026 - December 13, 2026",
           "times": "12:00 AM - 11:59 PM",
           "location": "Banff, AB T1L 1A1"
-        },
-        {
-          "title": "BIRDY | Hung Dance",
-          "link": "https://banff.ca/Calendar.aspx?EID=35402",
-          "description": "On November 28, Banff Centre Presents brings bold contemporary dance to the mountains with BIRDY, an electrifying work from Taiwan’s acclaimed Hung Dance.",
-          "publishedAt": "2026-10-08T21:38:14.000Z",
-          "startDate": "2026-11-28",
-          "endDate": "2026-11-28",
-          "dates": "November 28, 2026",
-          "times": "08:30 PM - 11:59 PM",
-          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
         },
         {
           "title": "Mo Valley Mile & 5K",
@@ -128,9 +117,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-11-29T06:00:09.831Z",
-      "sourceUpdatedAt": "2026-11-29T06:00:09.000Z",
-      "sourceUpdatedAtText": "Sat, 28 Nov 2026 23:00:09 -0700",
+      "retrievedAt": "2026-11-29T15:26:39.000Z",
+      "sourceUpdatedAt": "2026-11-29T15:26:38.000Z",
+      "sourceUpdatedAtText": "Sun, 29 Nov 2026 08:26:38 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,

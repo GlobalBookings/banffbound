@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:00:10.671Z",
+  "updatedAt": "2026-11-29T15:26:38.318Z",
   "fireDanger": "low",
   "summary": {
     "total": 56,
@@ -17,7 +17,7 @@
           "status": "caution",
           "condition": "Variable conditions.",
           "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
-          "lastUpdated": "2026-11-28"
+          "lastUpdated": "2026-11-29"
         },
         {
           "name": "Marsh Winter Loop",
@@ -25,7 +25,7 @@
           "status": "caution",
           "condition": "Variable conditions.",
           "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
-          "lastUpdated": "2026-11-28"
+          "lastUpdated": "2026-11-29"
         },
         {
           "name": "Spray Winter Connector",
@@ -33,7 +33,7 @@
           "status": "closed",
           "condition": "Partially Closed",
           "comment": "Check the important bulletins for more information; Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
-          "lastUpdated": "2026-11-28"
+          "lastUpdated": "2026-11-29"
         },
         {
           "name": "Stewart Canyon Winter Trail",
@@ -41,7 +41,7 @@
           "status": "caution",
           "condition": "Variable conditions.",
           "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Cleats recommended",
-          "lastUpdated": "2026-11-28"
+          "lastUpdated": "2026-11-29"
         },
         {
           "name": "Johnston Canyon Winter Trail",
@@ -49,7 +49,7 @@
           "status": "closed",
           "condition": "Closed for maintenance.",
           "comment": "Check the important bulletins for more information",
-          "lastUpdated": "2026-11-28"
+          "lastUpdated": "2026-11-29"
         },
         {
           "name": "Sulphur Mountain Winter Trail",
@@ -57,7 +57,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Sturdy hiking boots and hiking poles recommended; Cleats recommended",
-          "lastUpdated": "2026-11-28"
+          "lastUpdated": "2026-11-29"
         },
         {
           "name": "Sundance Canyon Winter Trail",
@@ -65,7 +65,7 @@
           "status": "caution",
           "condition": "Variable conditions.",
           "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Cleats recommended",
-          "lastUpdated": "2026-11-28"
+          "lastUpdated": "2026-11-29"
         },
         {
           "name": "Tunnel Mountain Summit Winter Trail",
@@ -73,7 +73,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Stay on designated trails and viewpoints; Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Cleats recommended",
-          "lastUpdated": "2026-11-28"
+          "lastUpdated": "2026-11-29"
         }
       ]
     },
@@ -86,7 +86,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Cleats recommended",
-          "lastUpdated": "2026-11-28"
+          "lastUpdated": "2026-11-29"
         },
         {
           "name": "Surprise Corner to Hoodoos Winter Trail",
@@ -414,8 +414,8 @@
           "difficulty": "Easy",
           "status": "open",
           "condition": "Thin snow cover.",
-          "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; No dogs allowed; Trail groomed; Insufficient snow for tracksetting for cross-country skiing",
-          "lastUpdated": "2026-11-17"
+          "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; No dogs allowed; Double trackset and skate-skiing lane; Please avoid walking, cycling or snowshoeing on set s",
+          "lastUpdated": "2026-11-28"
         },
         {
           "name": "Peyto Trail",
@@ -504,7 +504,7 @@
       "status": "caution",
       "condition": "Variable conditions.",
       "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-11-29",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -513,7 +513,7 @@
       "status": "caution",
       "condition": "Variable conditions.",
       "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-11-29",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -522,7 +522,7 @@
       "status": "closed",
       "condition": "Partially Closed",
       "comment": "Check the important bulletins for more information; Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-11-29",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -531,7 +531,7 @@
       "status": "caution",
       "condition": "Variable conditions.",
       "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Cleats recommended",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-11-29",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -540,7 +540,7 @@
       "status": "closed",
       "condition": "Closed for maintenance.",
       "comment": "Check the important bulletins for more information",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-11-29",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -549,7 +549,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Sturdy hiking boots and hiking poles recommended; Cleats recommended",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-11-29",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -558,7 +558,7 @@
       "status": "caution",
       "condition": "Variable conditions.",
       "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Cleats recommended",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-11-29",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -567,7 +567,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Stay on designated trails and viewpoints; Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Cleats recommended",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-11-29",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -576,7 +576,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow ; Cleats recommended",
-      "lastUpdated": "2026-11-28",
+      "lastUpdated": "2026-11-29",
       "area": "Banff Area Snowshoeing Trails"
     },
     {
@@ -917,8 +917,8 @@
       "difficulty": "Easy",
       "status": "open",
       "condition": "Thin snow cover.",
-      "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; No dogs allowed; Trail groomed; Insufficient snow for tracksetting for cross-country skiing",
-      "lastUpdated": "2026-11-17",
+      "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; No dogs allowed; Double trackset and skate-skiing lane; Please avoid walking, cycling or snowshoeing on set s",
+      "lastUpdated": "2026-11-28",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
