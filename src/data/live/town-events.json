@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-11-30T20:53:56.678Z",
+  "retrievedAt": "2026-12-01T10:27:02.024Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-11-30T20:53:56.622Z",
-      "sourceUpdatedAt": "2026-11-30T20:53:56.000Z",
-      "sourceUpdatedAtText": "Mon, 30 Nov 2026 13:53:56 -0700",
+      "retrievedAt": "2026-12-01T10:27:02.003Z",
+      "sourceUpdatedAt": "2026-12-01T10:27:01.000Z",
+      "sourceUpdatedAtText": "Tue, 01 Dec 2026 03:27:01 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -100,19 +100,36 @@
           "dates": "December 12, 2026",
           "times": "08:30 PM - 11:59 PM",
           "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "CPKC Holiday Train",
+          "link": "https://banff.ca/Calendar.aspx?EID=35566",
+          "description": "Event date: December 15, 2026 Event Time: 07:15 PM - 07:45 PM Location: Banff, AB T1L 1A1",
+          "publishedAt": "2026-11-20T19:48:22.000Z",
+          "startDate": "2026-12-15",
+          "endDate": "2026-12-15",
+          "dates": "December 15, 2026",
+          "times": "07:15 PM - 07:45 PM",
+          "location": "Banff, AB T1L 1A1"
         }
       ]
     },
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-11-30T20:53:56.677Z",
-      "sourceUpdatedAt": "2026-11-30T20:53:56.000Z",
-      "sourceUpdatedAtText": "Mon, 30 Nov 2026 13:53:56 -0700",
+      "retrievedAt": "2026-12-01T10:27:02.023Z",
+      "sourceUpdatedAt": "2026-12-01T10:27:01.000Z",
+      "sourceUpdatedAtText": "Tue, 01 Dec 2026 03:27:01 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
       "items": [
+        {
+          "title": "CPKC Holiday Train — December 15",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1939",
+          "description": "Celebrate the holiday season as the CPKC Holiday Train rolls into Banff.",
+          "publishedAt": "2026-11-30T23:52:00.000Z"
+        },
         {
           "title": "Banff's draft budget prioritizes resident needs and sustainability",
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1941",
@@ -124,12 +141,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1940",
           "description": "2026 construction season wraps up $77 million worth of investment in 47 projects - 98% on time and 98% on or below budget - providing the roadways, sewer and water systems, facilities and housing that Banffites need today and into the future.",
           "publishedAt": "2026-11-26T14:57:00.000Z"
-        },
-        {
-          "title": "CPKC Holiday Train — December 15",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1939",
-          "description": "?Celebrate the holiday season as the CPKC Holiday Train rolls into Banff.",
-          "publishedAt": "2026-11-20T19:53:56.000Z"
         },
         {
           "title": "Town of Banff brings more power to the people (in EVs)",

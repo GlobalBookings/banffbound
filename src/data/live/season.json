@@ -1,30 +1,32 @@
 {
-  "updatedAt": "2026-11-30T20:53:56.082Z",
-  "season": "fall",
-  "month": "November",
+  "updatedAt": "2026-12-01T10:27:01.500Z",
+  "season": "winter",
+  "month": "December",
   "seasonalHighlights": [
-    "Larch trees turn golden — stunning displays at Larch Valley, Sentinel Pass, and Paradise Valley (late Sep–mid Oct)",
-    "Elk rutting season — impressive bull elk bugling in Banff townsite (Sep–Oct)",
-    "Dramatically fewer crowds compared to summer",
-    "Crisp mountain air and stunning fall colors against snow-capped peaks",
-    "First snowfalls dust the mountain peaks — incredible photography",
-    "Shoulder-season hotel deals before ski season begins",
-    "Ski resorts begin opening in November"
+    "World-class skiing at three resorts: Sunshine Village, Lake Louise, and Mt. Norquay",
+    "Frozen waterfalls and ice-climbing opportunities at Johnston Canyon",
+    "Northern Lights viewing on clear nights (best Dec–Feb)",
+    "Ice skating on Lake Louise with a stunning mountain backdrop",
+    "Dog sledding and sleigh rides through the snow-covered Rockies",
+    "Banff SnowDays festival (January)",
+    "Hot springs at Banff Upper Hot Springs — perfect after a cold day",
+    "Cross-country skiing and snowshoeing on groomed trails"
   ],
   "activeActivities": [
-    "Larch valley hiking (September–October)",
-    "Wildlife watching (elk rut)",
-    "Photography (fall colours)",
-    "Mountain biking",
+    "Downhill skiing & snowboarding",
+    "Cross-country skiing",
+    "Snowshoeing",
+    "Ice skating",
+    "Dog sledding",
+    "Ice climbing",
+    "Northern lights viewing",
     "Hot springs",
-    "Early season skiing (November)",
-    "Scenic drives (Icefields Parkway)",
-    "Lake canoeing (early fall)"
+    "Sleigh rides",
+    "Fat biking"
   ],
   "upcomingEvents": [
-    "Larch season peak (late September–early October)",
-    "Elk rut viewing (September–October)",
-    "Ski season opening (early November)",
-    "Banff Mountain Film & Book Festival (late October/November)"
+    "Banff SnowDays Festival (January)",
+    "Ice Magic Festival at Lake Louise (January)",
+    "Banff Mountain Film Festival (late fall/early winter)"
   ]
 }
