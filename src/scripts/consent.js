@@ -1,7 +1,8 @@
+import { expediaDestination } from '../lib/expediaDestination.js';
 import { landingContext, cleanLandingContext, manualCampaignContext } from './landingAttribution.js';
 // Optional services use explicit choices. Importing this module never loads a provider.
 export const CONSENT_KEY = 'bb-cookie-consent';
-export const CONSENT_VERSION = 2;
+export const CONSENT_VERSION = 3;
 export const CONSENT_MAX_AGE_MS = 365 * 24 * 60 * 60 * 1000;
 export const CONSENT_CATEGORIES = ['analytics', 'advertising', 'affiliate'];
 export const GOOGLE_IDS = { analytics: 'G-2DP7J42ZW0', advertising: 'AW-17246982814', conversion: 'AW-17246982814/8ptcCPuTheAaEJ6lgKBA', adsense: 'ca-pub-9022308520000198' };
@@ -25,7 +26,7 @@ export function parseConsentRecord(raw, now = Date.now()) {
 }
 // A tab-only fallback prevents failed localStorage writes from restoring stale grants
 // after the revocation reload. It contains choices, never browsing or form data.
-const TAB_PREFIX = 'banffbound-consent-v2:';
+const TAB_PREFIX = 'banffbound-consent-v3:';
 function tabChoice() {
   try {
     if (typeof window.name !== 'string' || !window.name.startsWith(TAB_PREFIX)) return null;
@@ -82,7 +83,13 @@ function announce(next) {
 export function safeTrackingUrl(value) {
   try {
     if (typeof value !== 'string' || !value.trim()) return '';
-    const url = new URL(value, window.location.href);
+    let url = new URL(value, window.location.href);
+    // Publisher references are in the Partnerize path, so stripping only queries is insufficient.
+    if (url.hostname === 'prf.hn') {
+      const destination = expediaDestination(url.href);
+      if (!destination) return 'https://prf.hn/';
+      url = destination;
+    }
     return ['https:', 'http:'].includes(url.protocol) ? (url.origin + url.pathname).slice(0, 500) : '';
   } catch { return ''; }
 }

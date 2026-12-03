@@ -1,22 +1,11 @@
+import { expediaDestination } from './expediaDestination.js';
+export { expediaDestination } from './expediaDestination.js';
 import generatedLinks from '../data/expediaAffiliateLinks.json';
 
 const links: Record<string, string> = generatedLinks;
 const hosts = new Set(['expedia.ca', 'www.expedia.ca', 'expedia.com', 'www.expedia.com']);
 const ownReferences = new Set(['1101l3MtWX', 'KB6G4xt']);
 const bookingParameters = new Set(['chkin', 'chkout', 'startDate', 'endDate', 'adults', 'children', 'rooms', 'rm1', 'rm2', 'rm3']);
-
-/** Keep the real property visible to reporting without exposing booking/query data. */
-export function expediaDestination(href: string): URL | null {
-  try {
-    const url = new URL(href);
-    if (url.protocol !== 'https:' || !hosts.has(url.hostname) || url.username || url.password) return null;
-    if (url.pathname === '/affiliate' && ownReferences.has(url.searchParams.get('camref') || '')) {
-      const target = new URL(url.searchParams.get('landingPage') || '');
-      return target.protocol === 'https:' && hosts.has(target.hostname) && !target.username && !target.password ? target : null;
-    }
-    return url;
-  } catch { return null; }
-}
 
 /** Portal-created referral routes; ordinary links and other publishers are untouched. */
 export function expediaAffiliateHref(href: string): string {
@@ -71,4 +60,20 @@ export function rewriteExpediaAnchors(html: string): string {
       return next === href ? attribute : `${prefix}${quote}${next.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')}${quote}`;
     });
   });
+}
+
+/** Official Partnerize publisher reference route; only approved generated links qualify. */
+export function expediaAttributionHref(href: string, reference: string): string | null {
+  if (!/^bbe1_[A-Za-z0-9_-]{22}$/.test(reference)) return null;
+  try {
+    const approved = new URL(expediaAffiliateHref(href));
+    if (approved.hostname === 'prf.hn' && expediaDestination(href)) {
+      return approved.href.replace(/\/pubref:[^/]+/, '/pubref:' + reference);
+    }
+    if (!hosts.has(approved.hostname) || approved.pathname !== '/affiliate' || approved.searchParams.get('camref') !== '1101l3MtWX') return null;
+    const destination = expediaDestination(approved.href);
+    const adref = approved.searchParams.get('adref');
+    if (!destination || !adref || !/^[A-Za-z0-9_-]{1,100}$/.test(adref)) return null;
+    return 'https://prf.hn/click/camref:1101l3MtWX/creativeref:1011l87781/pubref:' + reference + '/adref:' + adref + '/destination:' + encodeURIComponent(destination.href);
+  } catch { return null; }
 }

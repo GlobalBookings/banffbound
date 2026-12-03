@@ -1,0 +1,28 @@
+{
+  "name": "banffbound-attribution",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "account_id": "de767b6bdd1352a5ad74533f32345216",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "banffbound-attribution",
+      "database_id": "af3dd36a-814f-4ceb-9705-6d00b56bdbce",
+    },
+  ],
+  "vars": {
+    "GOOGLE_ADS_CUSTOMER_ID": "7176500137",
+    "IMPORTS_ENABLED": "false",
+    "EXPEDIA_REFERENCES_ENABLED": "true",
+    "GOOGLE_GYG_ACTION_ID": "7928399166",
+    "GOOGLE_EXPEDIA_ACTION_ID": "7928387279",
+  },
+  "triggers": {
+    "crons": ["17 * * * *"],
+  },
+  "observability": {
+    "enabled": false,
+  },
+  "preview_urls": false,
+}

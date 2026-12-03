@@ -109,7 +109,7 @@ const socialImage = new URL(image, Astro.site || 'https://banffbound.com').href;
 
     <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Privacy choices" aria-describedby="cookie-description" hidden>
       <div class="cookie-banner-inner">
-        <p id="cookie-description" class="cookie-banner-text">Choose whether to allow optional analytics, ads and booking widgets. Booking links work either way. <a href="/privacy">Privacy details</a></p>
+        <p id="cookie-description" class="cookie-banner-text">Choose whether to allow optional analytics, ad and booking measurement, and widgets. Booking links work either way. <a href="/privacy">Privacy details</a></p>
         <div class="cookie-banner-actions">
           <button type="button" id="cookie-accept" class="cookie-btn cookie-btn-accept">Accept all</button>
           <button type="button" id="cookie-reject" class="cookie-btn cookie-btn-manage">Reject optional</button>
@@ -119,7 +119,7 @@ const socialImage = new URL(image, Astro.site || 'https://banffbound.com').href;
       <div id="cookie-preferences" class="cookie-preferences" hidden>
         <div class="cookie-pref-row"><label><input type="checkbox" checked disabled /> <span><strong>Essential</strong> — Saves these choices and supports site functions.</span></label></div>
         <div class="cookie-pref-row"><label><input type="checkbox" id="pref-analytics" /> <span><strong>Analytics</strong> — Google Analytics usage measurement.</span></label></div>
-        <div class="cookie-pref-row"><label><input type="checkbox" id="pref-advertising" /> <span><strong>Advertising</strong> — Google Ads measurement and AdSense.</span></label></div>
+        <div class="cookie-pref-row"><label><input type="checkbox" id="pref-advertising" /> <span><strong>Advertising</strong> — Ad-to-booking measurement, Google Ads and AdSense.</span></label></div>
         <div class="cookie-pref-row"><label><input type="checkbox" id="pref-affiliate" /> <span><strong>Booking widgets</strong> — Embedded Expedia and GetYourGuide content.</span></label></div>
         <p class="cookie-pref-note">Turning a service off reloads this page to stop its code. Ordinary links still open the booking provider, where its own privacy choices apply.</p>
         <button type="button" id="cookie-save" class="cookie-btn cookie-btn-accept">Save preferences</button>

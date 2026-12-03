@@ -1,6 +1,7 @@
 import { applyExpediaAffiliateLinks, expediaAffiliateHref, expediaDestination } from '../lib/expediaLinks';
 import { banffAppStoreClick } from '../data/banffAppStore';
 import { landingContext } from './landingAttribution.js';
+import { initBookingAttribution, applyBookingAttribution } from './bookingAttribution.js';
 import { applyPaidBookingAttribution } from './paidBookingAttribution.js';
 import { hasConsent, sendAnalyticsEvent, reportAffiliateConversion, safeTrackingUrl, subscribeConsent } from './consent.js';
 
@@ -12,6 +13,7 @@ export function affiliatePartner(href) {
     if (!['https:', 'http:'].includes(url.protocol)) return null;
     if (/^\/(?:legal|privacy|terms|c\/privacy-policy)(?:\/|$)/i.test(url.pathname)) return null;
     if (belongsTo(url.hostname, 'getyourguide.com') && url.searchParams.get('partner_id') === 'QW960HO') return 'getyourguide';
+    if (url.hostname === 'prf.hn' && expediaDestination(href)) return 'expedia';
     if (belongsTo(url.hostname, 'vrbo.com') && (url.pathname.startsWith('/affiliate') || url.searchParams.has('camref'))) return 'vrbo';
     if ((belongsTo(url.hostname, 'expedia.ca') || belongsTo(url.hostname, 'expedia.com')) && (['1101l3MtWX', 'KB6G4xt'].includes(url.searchParams.get('camref')) || /^\/affiliates?(?:\/|$)/.test(url.pathname))) return 'expedia';
     if (belongsTo(url.hostname, 'amazon.ca') && url.searchParams.get('tag') === 'banffbound-20') return 'amazon';
@@ -26,13 +28,14 @@ export function initTracking() {
   if (typeof window === 'undefined') return;
   applyExpediaAffiliateLinks();
   applyPaidBookingAttribution();
+  initBookingAttribution();
   if (initialized) return;
   initialized = true;
-  document.addEventListener('astro:page-load', () => { applyExpediaAffiliateLinks(); applyPaidBookingAttribution(); });
+  document.addEventListener('astro:page-load', () => { applyExpediaAffiliateLinks(); applyPaidBookingAttribution(); applyBookingAttribution(); });
   // Dynamic trip-builder links retain native navigation, including middle clicks.
   for (const type of ['click', 'auxclick']) document.addEventListener(type, event => {
     const link = event.target?.closest?.('a[href]') || event.target?.parentElement?.closest?.('a[href]');
-    if (link) link.href = expediaAffiliateHref(link.href);
+    if (link) { link.href = expediaAffiliateHref(link.href); applyBookingAttribution(link); }
   }, true);
   const path = () => window.location.pathname;
   const send = (name, parameters) => sendAnalyticsEvent(name, parameters);
