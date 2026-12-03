@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-02T10:18:00.340Z",
+  "retrievedAt": "2026-12-03T14:38:17.709Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-02T10:18:00.324Z",
-      "sourceUpdatedAt": "2026-12-02T10:18:00.000Z",
-      "sourceUpdatedAtText": "Wed, 02 Dec 2026 03:18:00 -0700",
+      "retrievedAt": "2026-12-03T14:38:17.670Z",
+      "sourceUpdatedAt": "2026-12-03T14:38:17.000Z",
+      "sourceUpdatedAtText": "Thu, 03 Dec 2026 07:38:17 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -23,28 +23,6 @@
           "dates": "November 19, 2026 - December 13, 2026",
           "times": "12:00 AM - 11:59 PM",
           "location": "Banff, AB T1L 1A1"
-        },
-        {
-          "title": "On Other Archives Open Studios",
-          "link": "https://banff.ca/Calendar.aspx?EID=35422",
-          "description": "Visit the studios of this fall’s thematic Visual Arts residency at Banff Centre, On Other Archives, which invited artists to think critically about the archive as a method or 'technology' for re-storying social and cultural narratives.",
-          "publishedAt": "2026-10-23T22:14:53.000Z",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-02",
-          "dates": "December 2, 2026",
-          "times": "04:00 PM - 11:59 PM",
-          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
-        },
-        {
-          "title": "Laila Biali | Wintersongs",
-          "link": "https://banff.ca/Calendar.aspx?EID=35403",
-          "description": "Grammy-nominated and JUNO Award-winning singer-songwriter and pianist Laila Biali returns to Banff Centre on December 2 with Wintersongs, a captivating musical celebration of the season inspired by the snowy Rocky Mountains. Reserve your seats now to enjoy a very merry holiday show.",
-          "publishedAt": "2026-10-08T21:42:21.000Z",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-02",
-          "dates": "December 2, 2026",
-          "times": "07:30 PM - 11:59 PM",
-          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
         },
         {
           "title": "Literary Cabaret: Early Career Writers of Poetry - Stanza 3",
@@ -117,9 +95,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-02T10:18:00.338Z",
-      "sourceUpdatedAt": "2026-12-02T10:18:00.000Z",
-      "sourceUpdatedAtText": "Wed, 02 Dec 2026 03:18:00 -0700",
+      "retrievedAt": "2026-12-03T14:38:17.706Z",
+      "sourceUpdatedAt": "2026-12-03T14:38:17.000Z",
+      "sourceUpdatedAtText": "Thu, 03 Dec 2026 07:38:17 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
