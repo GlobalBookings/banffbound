@@ -99,6 +99,7 @@ jobs:
           node scripts/check-banff-quick-comparison.mjs
           node scripts/check-lesson-planning.mjs
           node scripts/check-town-stay-planning.mjs
+          node scripts/check-booking-attribution.mjs
           node scripts/check-consent.mjs
           node scripts/check-affiliate-embeds.mjs
           node scripts/check-hotel-conversions.mjs

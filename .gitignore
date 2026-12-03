@@ -35,3 +35,7 @@ agents/data/
 
 # Local reports from connected accounts; do not publish with site sources.
 research/private/
+
+# Local attribution worker emulator and secrets
+tracking/worker/.wrangler/
+tracking/worker/.dev.vars

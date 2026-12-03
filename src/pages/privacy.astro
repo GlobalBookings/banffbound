@@ -1,14 +1,14 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-const lastUpdated = '2026-10-29';
+const lastUpdated = '2026-12-03';
 ---
 
 <BaseLayout title="Privacy Policy & Optional Service Choices" description="How BanffBound handles optional analytics, advertising and affiliate content, browser storage, newsletter submissions and native referral links. Reopen or change your privacy choices." lastUpdated={lastUpdated}>
   <div class="container"><Breadcrumbs items={[{ label: 'Privacy Policy' }]} /></div>
   <section class="section"><div class="container privacy-content">
     <h1>Privacy policy</h1>
-    <p class="privacy-lead">How data and optional services work on BanffBound. Updated <time datetime={lastUpdated}>29 October 2026</time>.</p>
+    <p class="privacy-lead">How data and optional services work on BanffBound. Updated <time datetime={lastUpdated}>3 December 2026</time>.</p>
     <p>BanffBound is a travel information and planning website at <strong>banffbound.com</strong>. You can read guides and follow ordinary links without an account. Contact <a href="mailto:hello@banffbound.com">hello@banffbound.com</a> about privacy questions or requests.</p>
 
     <h2>Your optional service choices</h2>
@@ -17,7 +17,7 @@ const lastUpdated = '2026-10-29';
     <noscript><p>JavaScript is needed to open these controls. Optional tracking scripts and affiliate embeds stay off without it; ordinary guide and provider links remain available.</p></noscript>
     <div class="table-scroll"><table class="comparison-table"><thead><tr><th scope="col">Category</th><th scope="col">What enabling it allows</th></tr></thead><tbody>
       <tr><th scope="row">Analytics</th><td>Google Analytics site-usage and interaction measurement, including page and link activity.</td></tr>
-      <tr><th scope="row">Advertising</th><td>Google Ads conversion measurement and Google AdSense advertising services.</td></tr>
+      <tr><th scope="row">Advertising</th><td>Ad-to-booking attribution, Google Ads conversion measurement and Google AdSense advertising services.</td></tr>
       <tr><th scope="row">Affiliate content</th><td>Optional Expedia and GetYourGuide embedded banners or activity content on relevant pages.</td></tr>
     </tbody></table></div>
     <p>The same <strong>Privacy choices</strong> control is in the footer. Reopen it to change or withdraw a choice. Turning an enabled category off reloads this page so it starts without that service.</p>
@@ -31,6 +31,10 @@ const lastUpdated = '2026-10-29';
     <h2>Analytics and advertising providers</h2>
     <p>When enabled, Google services may receive information about the browser or device, page visits, interactions and network requests, and may use cookies or similar identifiers. These are not a promise of anonymous processing. BanffBound uses Google Analytics measurement ID <code>G-2DP7J42ZW0</code>, Google Ads <code>AW-17246982814</code> and AdSense publisher ID <code>ca-pub-9022308520000198</code>.</p>
     <p>Provider cookie lifetimes and retention depend on the service and its settings; this page does not promise fixed account-level retention periods. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from partner sites</a>, <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener noreferrer">Google’s cookie information</a> and <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google ad controls</a>.</p>
+
+    <h2>Ad-to-booking attribution</h2>
+    <p>If you enable advertising measurement after arriving from a Google ad, BanffBound can keep the ad click identifier encrypted on its Cloudflare-hosted service for up to 90 days. This browser stores a random reference under <code>bb-booking-attribution-v1</code> for the same period. We associate it with the page and campaign, then pass a separate random reference in qualifying Expedia and GetYourGuide referral links. We do not put the Google click identifier in those links or in our Analytics events.</p>
+    <p>Where a partner returns that reference with a booking, we can link its booking status and commission to the ad and report the confirmed commission to Google Ads. Pending bookings are held; cancellations and commission changes are reconciled where the provider and Google support them. Booking and commission records can remain for accounting and reconciliation after the ad identifier expires. We do not need traveler names, emails or payment details for this process. Turning advertising measurement off removes this browser’s saved reference and requests deletion of its stored ad identifier. Reports already sent to Google cannot be recalled by changing this setting.</p>
 
     <h2>Affiliate embeds and ordinary referral links</h2>
     <p>Expedia and GetYourGuide widgets can request content from those providers and use their tracking technologies. Their scripts and widget targets are added only after affiliate content is enabled. Provider content may be unavailable or blocked by the browser; a normal referral link remains available alongside it.</p>
