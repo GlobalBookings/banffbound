@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-03T14:38:17.709Z",
+  "retrievedAt": "2026-12-04T08:53:46.245Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-03T14:38:17.670Z",
-      "sourceUpdatedAt": "2026-12-03T14:38:17.000Z",
-      "sourceUpdatedAtText": "Thu, 03 Dec 2026 07:38:17 -0700",
+      "retrievedAt": "2026-12-04T08:53:46.231Z",
+      "sourceUpdatedAt": "2026-12-04T08:53:45.000Z",
+      "sourceUpdatedAtText": "Fri, 04 Dec 2026 01:53:45 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -22,17 +22,6 @@
           "endDate": "2026-12-13",
           "dates": "November 19, 2026 - December 13, 2026",
           "times": "12:00 AM - 11:59 PM",
-          "location": "Banff, AB T1L 1A1"
-        },
-        {
-          "title": "Literary Cabaret: Early Career Writers of Poetry - Stanza 3",
-          "link": "https://banff.ca/Calendar.aspx?EID=35423",
-          "description": "Join Banff Centre for an evening celebrating the next generation of storytellers, bards and troubadours as part of our Literary Cabaret series, featuring the Early Career Writers of Poetry's Residency at Banff Centre.",
-          "publishedAt": "2026-10-23T22:18:18.000Z",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-03",
-          "dates": "December 3, 2026",
-          "times": "07:00 PM - 11:59 PM",
           "location": "Banff, AB T1L 1A1"
         },
         {
@@ -95,9 +84,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-03T14:38:17.706Z",
-      "sourceUpdatedAt": "2026-12-03T14:38:17.000Z",
-      "sourceUpdatedAtText": "Thu, 03 Dec 2026 07:38:17 -0700",
+      "retrievedAt": "2026-12-04T08:53:46.243Z",
+      "sourceUpdatedAt": "2026-12-04T08:53:45.000Z",
+      "sourceUpdatedAtText": "Fri, 04 Dec 2026 01:53:45 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -143,12 +132,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1936",
           "description": "Blackfoot Confederacy and the Town of Banff have formally signed a Memorandum of Understanding on communication and cooperation, establishing a framework for continued engagement, stronger working relationships and collaboration.",
           "publishedAt": "2026-11-12T21:37:00.000Z"
-        },
-        {
-          "title": "Winter Solstice Community Lantern Skate — December 21",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1934",
-          "description": "Banff and Bow Valley residents, create your own beautiful lantern! We will all light up our lanterns for an evening skate, where we will enjoy some live local music and stay warm sipping hot tea by the fire.",
-          "publishedAt": "2026-11-03T19:39:00.000Z"
         }
       ]
     }
