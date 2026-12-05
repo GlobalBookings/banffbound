@@ -1,31 +1,139 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-04T18:47:15.581Z",
+  "retrievedAt": "2026-12-05T02:17:57.463Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-04T18:47:15.580Z",
-      "sourceUpdatedAt": null,
-      "sourceUpdatedAtText": null,
+      "retrievedAt": "2026-12-05T02:17:57.460Z",
+      "sourceUpdatedAt": "2026-12-05T02:17:56.000Z",
+      "sourceUpdatedAtText": "Fri, 04 Dec 2026 19:17:56 -0700",
       "sourceTimeIssue": null,
-      "status": "unavailable",
+      "status": "available",
       "rejectedCount": 0,
-      "items": [],
-      "error": "The official feed could not be retrieved or validated."
+      "items": [
+        {
+          "title": "Banff Christmas Market",
+          "link": "https://banff.ca/Calendar.aspx?EID=35563",
+          "description": "The 2026 Banff Christmas Market is a magical holiday experience that blends the charm of a traditional European market with the breathtaking beauty of the Canadian Rocky Mountains. With more than 200 artisan vendors, 15 days of holiday magic, live music, an outdoor fire lounge, Santa’s House and Wor",
+          "publishedAt": "2026-11-18T22:31:22.000Z",
+          "startDate": "2026-11-19",
+          "endDate": "2026-12-13",
+          "dates": "November 19, 2026 - December 13, 2026",
+          "times": "12:00 AM - 11:59 PM",
+          "location": "Banff, AB T1L 1A1"
+        },
+        {
+          "title": "Mâwacihitowinihk Nikamowak: A Gathering of Indigenous Musicians",
+          "link": "https://banff.ca/Calendar.aspx?EID=35424",
+          "description": "Mâwacihitowinihk Nikamowak is Plains Cree for \"they sing at the gathering (place),\" referring to Sacred Guardian Buffalo Mountain, where Banff Centre campus resides. Over three weeks, the participants in Mâwacihitowinihk Nikamowak: Indigenous Music Residency have been creating new songs in their fin",
+          "publishedAt": "2026-10-23T22:21:59.000Z",
+          "startDate": "2026-12-04",
+          "endDate": "2026-12-04",
+          "dates": "December 4, 2026",
+          "times": "07:30 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "Community Helpers Wellness Program",
+          "link": "https://banff.ca/Calendar.aspx?EID=35526",
+          "description": "This workshop is a mental health awareness and suicide prevention program funded by Alberta Health Services. The one-day program teaches you how to help someone in your life experiencing a mental health issue and introduces you to free resources in the Bow Valley so you can refer them to the appropr",
+          "publishedAt": "2026-11-06T22:36:12.000Z",
+          "startDate": "2026-12-10",
+          "endDate": "2026-12-10",
+          "dates": "December 10, 2026",
+          "times": "09:00 AM - 04:30 PM",
+          "location": "Banff, AB T1L 1A1"
+        },
+        {
+          "title": "BOOM X | Rick Miller",
+          "link": "https://banff.ca/Calendar.aspx?EID=35404",
+          "description": "Banff Centre for Arts and Creativity presents BOOM X on December 12, an explosive solo multimedia performance written, directed, and performed by acclaimed Canadian artist Rick Miller. Developed with assistance from Banff Centre, the show blends theatre, storytelling, music, and technology as Miller",
+          "publishedAt": "2026-10-08T21:47:34.000Z",
+          "startDate": "2026-12-12",
+          "endDate": "2026-12-12",
+          "dates": "December 12, 2026",
+          "times": "08:30 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "CPKC Holiday Train",
+          "link": "https://banff.ca/Calendar.aspx?EID=35566",
+          "description": "Event date: December 15, 2026 Event Time: 07:15 PM - 07:45 PM Location: Banff, AB T1L 1A1",
+          "publishedAt": "2026-11-20T19:48:22.000Z",
+          "startDate": "2026-12-15",
+          "endDate": "2026-12-15",
+          "dates": "December 15, 2026",
+          "times": "07:15 PM - 07:45 PM",
+          "location": "Banff, AB T1L 1A1"
+        },
+        {
+          "title": "Meow Meow | Feline Festive",
+          "link": "https://banff.ca/Calendar.aspx?EID=35405",
+          "description": "On December 16, award-winning chanteuse Meow Meow brings her holiday spectacular, Feline Festive, to the Jenny Belzberg Theatre as part of her North American tour. Featuring a superb live band and music ranging from jazzy vintage showbiz and Weimar-era gems to French chanson, this witty and theatric",
+          "publishedAt": "2026-10-08T21:55:07.000Z",
+          "startDate": "2026-12-16",
+          "endDate": "2026-12-16",
+          "dates": "December 16, 2026",
+          "times": "08:30 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        }
+      ]
     },
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-04T18:47:15.581Z",
-      "sourceUpdatedAt": null,
-      "sourceUpdatedAtText": null,
+      "retrievedAt": "2026-12-05T02:17:57.371Z",
+      "sourceUpdatedAt": "2026-12-05T02:17:56.000Z",
+      "sourceUpdatedAtText": "Fri, 04 Dec 2026 19:17:56 -0700",
       "sourceTimeIssue": null,
-      "status": "unavailable",
+      "status": "available",
       "rejectedCount": 0,
-      "items": [],
-      "error": "The official feed could not be retrieved or validated."
+      "items": [
+        {
+          "title": "Record of 2 million riders Roam in town of Banff",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1942",
+          "description": "Started in Banff with a few buses two decades ago, for the first time ever, Roam Public Transit provided 2 million rides in one year, on the four local town of Banff routes. Now with 40 buses and 14 routes, Roam exceeds 3.1 million annual rides.",
+          "publishedAt": "2026-12-01T18:01:45.000Z"
+        },
+        {
+          "title": "CPKC Holiday Train — December 15",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1939",
+          "description": "Celebrate the holiday season as the CPKC Holiday Train rolls into Banff.",
+          "publishedAt": "2026-11-30T23:52:00.000Z"
+        },
+        {
+          "title": "Banff's draft budget prioritizes resident needs and sustainability",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1941",
+          "description": "Residents are invited to participate in seven days of service review for budget deliberations about the services, programs and infrastructure investments that residents use and rely on every day.",
+          "publishedAt": "2026-11-26T22:00:00.000Z"
+        },
+        {
+          "title": "Banff’s infrastructure investments build benefits for residents",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1940",
+          "description": "2026 construction season wraps up $77 million worth of investment in 47 projects - 98% on time and 98% on or below budget - providing the roadways, sewer and water systems, facilities and housing that Banffites need today and into the future.",
+          "publishedAt": "2026-11-26T14:57:00.000Z"
+        },
+        {
+          "title": "Town of Banff brings more power to the people (in EVs)",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1938",
+          "description": "The Town of Banff has installed six new electric vehicle (EV) charging stalls in the downtown Bear Street Parkade to help residents and visitors charge while working, shopping, accessing services and enjoying downtown Banff.",
+          "publishedAt": "2026-11-19T16:59:26.000Z"
+        },
+        {
+          "title": "Banff Christmas Market — Nov. 19–Dec. 13",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1937",
+          "description": "The 20256Banff Christmas Market is a magical holiday experience that blends the charm of a traditional Eropean market with the breathtaking beauty of the Canadian Rocky Mountains.",
+          "publishedAt": "2026-11-18T22:34:00.000Z"
+        },
+        {
+          "title": "Blackfoot Confederacy and Town of Banff enter new phase of cooperation",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1936",
+          "description": "Blackfoot Confederacy and the Town of Banff have formally signed a Memorandum of Understanding on communication and cooperation, establishing a framework for continued engagement, stronger working relationships and collaboration.",
+          "publishedAt": "2026-11-12T21:37:00.000Z"
+        }
+      ]
     }
   }
 }
