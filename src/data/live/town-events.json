@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-05T02:17:57.463Z",
+  "retrievedAt": "2026-12-05T12:59:37.390Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-05T02:17:57.460Z",
-      "sourceUpdatedAt": "2026-12-05T02:17:56.000Z",
-      "sourceUpdatedAtText": "Fri, 04 Dec 2026 19:17:56 -0700",
+      "retrievedAt": "2026-12-05T12:59:37.388Z",
+      "sourceUpdatedAt": "2026-12-05T12:59:36.000Z",
+      "sourceUpdatedAtText": "Sat, 05 Dec 2026 05:59:36 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -23,17 +23,6 @@
           "dates": "November 19, 2026 - December 13, 2026",
           "times": "12:00 AM - 11:59 PM",
           "location": "Banff, AB T1L 1A1"
-        },
-        {
-          "title": "Mâwacihitowinihk Nikamowak: A Gathering of Indigenous Musicians",
-          "link": "https://banff.ca/Calendar.aspx?EID=35424",
-          "description": "Mâwacihitowinihk Nikamowak is Plains Cree for \"they sing at the gathering (place),\" referring to Sacred Guardian Buffalo Mountain, where Banff Centre campus resides. Over three weeks, the participants in Mâwacihitowinihk Nikamowak: Indigenous Music Residency have been creating new songs in their fin",
-          "publishedAt": "2026-10-23T22:21:59.000Z",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-04",
-          "dates": "December 4, 2026",
-          "times": "07:30 PM - 11:59 PM",
-          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
         },
         {
           "title": "Community Helpers Wellness Program",
@@ -84,9 +73,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-05T02:17:57.371Z",
-      "sourceUpdatedAt": "2026-12-05T02:17:56.000Z",
-      "sourceUpdatedAtText": "Fri, 04 Dec 2026 19:17:56 -0700",
+      "retrievedAt": "2026-12-05T12:59:37.329Z",
+      "sourceUpdatedAt": "2026-12-05T12:59:36.000Z",
+      "sourceUpdatedAtText": "Sat, 05 Dec 2026 05:59:36 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
