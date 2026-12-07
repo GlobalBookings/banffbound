@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-07T03:02:28.552Z",
+  "retrievedAt": "2026-12-07T14:47:09.161Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-07T03:02:28.538Z",
-      "sourceUpdatedAt": "2026-12-07T03:02:28.000Z",
-      "sourceUpdatedAtText": "Sun, 06 Dec 2026 20:02:28 -0700",
+      "retrievedAt": "2026-12-07T14:47:09.158Z",
+      "sourceUpdatedAt": "2026-12-07T14:47:08.000Z",
+      "sourceUpdatedAtText": "Mon, 07 Dec 2026 07:47:08 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -67,15 +67,26 @@
           "dates": "December 16, 2026",
           "times": "08:30 PM - 11:59 PM",
           "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "Winter Solstice Community Lantern Skate",
+          "link": "https://banff.ca/Calendar.aspx?EID=35513",
+          "description": "Banff and Bow Valley residents, create your own beautiful lantern! We will all light up our lanterns for an evening skate, where we will enjoy some live local music and stay warm sipping hot tea by the big fires as we say goodbye to the darkness and welcome longer days.",
+          "publishedAt": "2026-11-03T19:33:12.000Z",
+          "startDate": "2026-12-21",
+          "endDate": "2026-12-21",
+          "dates": "December 21, 2026",
+          "times": "06:00 PM - 08:30 PM",
+          "location": "Banff, AB T1L 1A1"
         }
       ]
     },
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-07T03:02:28.550Z",
-      "sourceUpdatedAt": "2026-12-07T03:02:28.000Z",
-      "sourceUpdatedAtText": "Sun, 06 Dec 2026 20:02:28 -0700",
+      "retrievedAt": "2026-12-07T14:47:09.136Z",
+      "sourceUpdatedAt": "2026-12-07T14:47:08.000Z",
+      "sourceUpdatedAtText": "Mon, 07 Dec 2026 07:47:08 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
