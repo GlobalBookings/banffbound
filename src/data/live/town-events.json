@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-09T03:20:47.925Z",
+  "retrievedAt": "2026-12-09T17:41:59.644Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-09T03:20:47.921Z",
-      "sourceUpdatedAt": "2026-12-09T03:20:47.000Z",
-      "sourceUpdatedAtText": "Tue, 08 Dec 2026 20:20:47 -0700",
+      "retrievedAt": "2026-12-09T17:41:59.641Z",
+      "sourceUpdatedAt": "2026-12-09T17:41:59.000Z",
+      "sourceUpdatedAtText": "Wed, 09 Dec 2026 10:41:59 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -84,13 +84,19 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-09T03:20:47.901Z",
-      "sourceUpdatedAt": "2026-12-09T03:20:47.000Z",
-      "sourceUpdatedAtText": "Tue, 08 Dec 2026 20:20:47 -0700",
+      "retrievedAt": "2026-12-09T17:41:59.598Z",
+      "sourceUpdatedAt": "2026-12-09T17:41:59.000Z",
+      "sourceUpdatedAtText": "Wed, 09 Dec 2026 10:41:59 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
       "items": [
+        {
+          "title": "Young artists create mural on Banff’s main gateway",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1943",
+          "description": "Banff's newest housing construction project provides welcome canvas for Bow Valley students celebrating the outdoors with paint and creativity.",
+          "publishedAt": "2026-12-08T23:45:33.000Z"
+        },
         {
           "title": "Record of 2 million riders Roam in town of Banff",
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1942",
