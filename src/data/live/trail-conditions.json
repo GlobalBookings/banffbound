@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:41:59.338Z",
+  "updatedAt": "2026-12-10T07:24:36.090Z",
   "fireDanger": "low",
   "summary": {
     "total": 56,
@@ -362,20 +362,20 @@
       "area": "Lake Louise Area Cross-Country Ski Trails",
       "trails": [
         {
-          "name": "Moraine Lake Road",
-          "difficulty": "Easy",
-          "status": "open",
-          "condition": "Good.",
-          "comment": "Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; Double trackset and skate-skiing lane; No dogs allow",
-          "lastUpdated": "2026-12-01"
-        },
-        {
           "name": "Fairview Loop",
           "difficulty": "Moderate",
           "status": "open",
           "condition": "Thin snow cover.",
           "comment": "Not yet maintained; Insufficient snow for tracksetting for cross-country skiing; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; No dogs allowed",
           "lastUpdated": "2026-10-25"
+        },
+        {
+          "name": "Moraine Lake Road",
+          "difficulty": "Easy",
+          "status": "open",
+          "condition": "Excellent.",
+          "comment": "Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; Double trackset and skate-skiing lane; No dogs allow",
+          "lastUpdated": "2026-12-09"
         },
         {
           "name": "Lower Tramline",
@@ -859,21 +859,21 @@
       "area": "Lake Louise Area Snowshoeing and Winter Hiking Trails"
     },
     {
-      "name": "Moraine Lake Road",
-      "difficulty": "Easy",
-      "status": "open",
-      "condition": "Good.",
-      "comment": "Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; Double trackset and skate-skiing lane; No dogs allow",
-      "lastUpdated": "2026-12-01",
-      "area": "Lake Louise Area Cross-Country Ski Trails"
-    },
-    {
       "name": "Fairview Loop",
       "difficulty": "Moderate",
       "status": "open",
       "condition": "Thin snow cover.",
       "comment": "Not yet maintained; Insufficient snow for tracksetting for cross-country skiing; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; No dogs allowed",
       "lastUpdated": "2026-10-25",
+      "area": "Lake Louise Area Cross-Country Ski Trails"
+    },
+    {
+      "name": "Moraine Lake Road",
+      "difficulty": "Easy",
+      "status": "open",
+      "condition": "Excellent.",
+      "comment": "Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; Double trackset and skate-skiing lane; No dogs allow",
+      "lastUpdated": "2026-12-09",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
