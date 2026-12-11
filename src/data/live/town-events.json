@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-10T07:24:36.190Z",
+  "retrievedAt": "2026-12-11T01:12:16.783Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-10T07:24:36.115Z",
-      "sourceUpdatedAt": "2026-12-10T07:24:35.000Z",
-      "sourceUpdatedAtText": "Thu, 10 Dec 2026 00:24:35 -0700",
+      "retrievedAt": "2026-12-11T01:12:16.781Z",
+      "sourceUpdatedAt": "2026-12-11T01:12:16.000Z",
+      "sourceUpdatedAtText": "Thu, 10 Dec 2026 18:12:16 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -22,17 +22,6 @@
           "endDate": "2026-12-13",
           "dates": "November 19, 2026 - December 13, 2026",
           "times": "12:00 AM - 11:59 PM",
-          "location": "Banff, AB T1L 1A1"
-        },
-        {
-          "title": "Community Helpers Wellness Program",
-          "link": "https://banff.ca/Calendar.aspx?EID=35526",
-          "description": "This workshop is a mental health awareness and suicide prevention program funded by Alberta Health Services. The one-day program teaches you how to help someone in your life experiencing a mental health issue and introduces you to free resources in the Bow Valley so you can refer them to the appropr",
-          "publishedAt": "2026-11-06T22:36:12.000Z",
-          "startDate": "2026-12-10",
-          "endDate": "2026-12-10",
-          "dates": "December 10, 2026",
-          "times": "09:00 AM - 04:30 PM",
           "location": "Banff, AB T1L 1A1"
         },
         {
@@ -84,9 +73,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-10T07:24:36.188Z",
-      "sourceUpdatedAt": "2026-12-10T07:24:35.000Z",
-      "sourceUpdatedAtText": "Thu, 10 Dec 2026 00:24:35 -0700",
+      "retrievedAt": "2026-12-11T01:12:16.773Z",
+      "sourceUpdatedAt": "2026-12-11T01:12:16.000Z",
+      "sourceUpdatedAtText": "Thu, 10 Dec 2026 18:12:16 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -95,7 +84,7 @@
           "title": "Young artists create mural on Banff’s main gateway",
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1943",
           "description": "Banff's newest housing construction project provides welcome canvas for Bow Valley students celebrating the outdoors with paint and creativity.",
-          "publishedAt": "2026-12-08T23:45:33.000Z"
+          "publishedAt": "2026-12-10T15:04:00.000Z"
         },
         {
           "title": "Record of 2 million riders Roam in town of Banff",
