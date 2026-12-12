@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:44:11.904Z",
+  "updatedAt": "2026-12-12T09:13:31.052Z",
   "fireDanger": "low",
   "summary": {
     "total": 56,
@@ -170,7 +170,7 @@
           "difficulty": "Easy",
           "status": "open",
           "condition": "Thin snow cover.",
-          "comment": "Insufficient snow for tracksetting for cross-country skiing; Not yet maintained; Check the important bulletins for more information; No dogs allowed",
+          "comment": "Insufficient snow for tracksetting for cross-country skiing; Check the important bulletins for more information; No dogs allowed; Snowmobile packed",
           "lastUpdated": "2026-12-11"
         },
         {
@@ -178,7 +178,7 @@
           "difficulty": "Easy",
           "status": "open",
           "condition": "Thin snow cover.",
-          "comment": "Insufficient snow for tracksetting for cross-country skiing; Not yet maintained; Check the important bulletins for more information; No dogs allowed",
+          "comment": "Insufficient snow for tracksetting for cross-country skiing; Check the important bulletins for more information; No dogs allowed; Snowmobile packed",
           "lastUpdated": "2026-12-11"
         },
         {
@@ -665,7 +665,7 @@
       "difficulty": "Easy",
       "status": "open",
       "condition": "Thin snow cover.",
-      "comment": "Insufficient snow for tracksetting for cross-country skiing; Not yet maintained; Check the important bulletins for more information; No dogs allowed",
+      "comment": "Insufficient snow for tracksetting for cross-country skiing; Check the important bulletins for more information; No dogs allowed; Snowmobile packed",
       "lastUpdated": "2026-12-11",
       "area": "Banff Area Cross-Country Ski Trails"
     },
@@ -674,7 +674,7 @@
       "difficulty": "Easy",
       "status": "open",
       "condition": "Thin snow cover.",
-      "comment": "Insufficient snow for tracksetting for cross-country skiing; Not yet maintained; Check the important bulletins for more information; No dogs allowed",
+      "comment": "Insufficient snow for tracksetting for cross-country skiing; Check the important bulletins for more information; No dogs allowed; Snowmobile packed",
       "lastUpdated": "2026-12-11",
       "area": "Banff Area Cross-Country Ski Trails"
     },
