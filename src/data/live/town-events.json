@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-12T09:13:20.288Z",
+  "retrievedAt": "2026-12-13T01:51:02.081Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-12T09:13:20.258Z",
-      "sourceUpdatedAt": "2026-12-12T09:13:19.000Z",
-      "sourceUpdatedAtText": "Sat, 12 Dec 2026 02:13:19 -0700",
+      "retrievedAt": "2026-12-13T01:51:02.078Z",
+      "sourceUpdatedAt": "2026-12-13T01:51:01.000Z",
+      "sourceUpdatedAtText": "Sat, 12 Dec 2026 18:51:01 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -73,9 +73,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-12T09:13:20.286Z",
-      "sourceUpdatedAt": "2026-12-12T09:13:19.000Z",
-      "sourceUpdatedAtText": "Sat, 12 Dec 2026 02:13:19 -0700",
+      "retrievedAt": "2026-12-13T01:51:01.959Z",
+      "sourceUpdatedAt": "2026-12-13T01:51:01.000Z",
+      "sourceUpdatedAtText": "Sat, 12 Dec 2026 18:51:01 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -121,12 +121,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1937",
           "description": "The 20256Banff Christmas Market is a magical holiday experience that blends the charm of a traditional Eropean market with the breathtaking beauty of the Canadian Rocky Mountains.",
           "publishedAt": "2026-11-18T22:34:00.000Z"
-        },
-        {
-          "title": "Blackfoot Confederacy and Town of Banff enter new phase of cooperation",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1936",
-          "description": "Blackfoot Confederacy and the Town of Banff have formally signed a Memorandum of Understanding on communication and cooperation, establishing a framework for continued engagement, stronger working relationships and collaboration.",
-          "publishedAt": "2026-11-12T21:37:00.000Z"
         }
       ]
     }
