@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T01:51:11.094Z",
+  "updatedAt": "2026-12-13T15:39:16.483Z",
   "fireDanger": "low",
   "summary": {
     "total": 56,
     "open": 37,
-    "caution": 14,
-    "closed": 5
+    "caution": 15,
+    "closed": 4
   },
   "areas": [
     {
@@ -54,10 +54,10 @@
         {
           "name": "Sulphur Mountain Winter Trail",
           "difficulty": "Moderate",
-          "status": "closed",
-          "condition": "Partially Closed",
-          "comment": "Check the important bulletins for more information; Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
-          "lastUpdated": "2026-12-12"
+          "status": "caution",
+          "condition": "Snow covered with icy sections.",
+          "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
+          "lastUpdated": "2026-12-13"
         },
         {
           "name": "Sundance Canyon Winter Trail",
@@ -546,10 +546,10 @@
     {
       "name": "Sulphur Mountain Winter Trail",
       "difficulty": "Moderate",
-      "status": "closed",
-      "condition": "Partially Closed",
-      "comment": "Check the important bulletins for more information; Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
-      "lastUpdated": "2026-12-12",
+      "status": "caution",
+      "condition": "Snow covered with icy sections.",
+      "comment": "Snow covered with variable conditions: ice/snow crust/slush/fresh snow",
+      "lastUpdated": "2026-12-13",
       "area": "Banff Area Winter Walking Trails"
     },
     {
