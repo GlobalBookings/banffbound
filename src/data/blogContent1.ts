@@ -4552,7 +4552,7 @@ export const blogContent1: Record<string, string> = {
 
 <p>Within Banff National Park, the <strong>Roam Transit</strong> system provides public transportation between Banff, Canmore, and Lake Louise during peak seasons. Daily passes cost CAD \$5 for local routes, while regional routes to Lake Louise cost CAD \$10.</p>
 
-<p>Parking in Banff townsite costs CAD \$3 per hour, with daily maximums of CAD \$15. Lake Louise and Moraine Lake parking fills early (often by 6:00 AM in summer), making early morning visits or shuttle services essential during peak season.</p>
+<p>Parking in Banff townsite costs CAD \$3 per hour, with daily maximums of CAD \$15. Lake Louise lakeshore parking is limited. Moraine Lake Road is closed to personal vehicles year-round; arrange an authorised journey instead.</p>
 
 <h2>Planning Your Visit</h2>
 

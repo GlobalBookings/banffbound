@@ -30,8 +30,8 @@ const prior = trails.filter(t => !Object.hasOwn(hikingSourceReviews, t.slug)).ma
   return result;
 });
 assert.equal(prior.length, 23);
-assert.equal(hash(prior), 'f36383c80c6b6d5179128bdd51c18de513b12dda198504e451bc0a3f43178716',
-  'Preserve all previously reviewed route facts, prose, dates and source links, with only the documented Ink Pots Moderate correction.');
+assert.equal(hash(prior), 'f18520fae82321d7791bbdf1f0fc87d9a47fda2a676309dd1474960df745e519',
+  'Preserve all previously reviewed route facts, prose, dates and source links, with the documented Ink Pots difficulty and December closure checks.');
 assert.equal(bySlug.get('ink-pots').difficulty, 'moderate');
 
 for (const trail of trails) {

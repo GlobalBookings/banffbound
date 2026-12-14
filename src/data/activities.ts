@@ -70,7 +70,7 @@ export const activities: Activity[] = [
     image: 'https://images.unsplash.com/photo-1418985991508-e47386d96a71?w=600&q=80', category: 'winter',
     gygSearch: 'Banff Johnston Canyon Ice Walk', link: '/activities/ice-walk-johnston-canyon', isExternal: false, contexts: ['winter'], interests: ['walking'], reviewedAt,
     locations: [
-      { name: 'Main canyon trail — dated closure', description: 'Checked 29 October 2026: Parks Canada’s remediation notice covers the trail to both falls, day-use facilities and P1 parking, with a scheduled end of 11 December. That end date is not confirmation of reopening. Do not route around barriers or assume a tour overrides the closure.' },
+      { name: 'Main canyon trail — dated closure', description: 'Checked December 14, 2026: Parks Canada’s remediation notice covers the trail to both falls, day-use facilities and P1 parking, with a scheduled end of 16 December. That end date is not confirmation of reopening. Do not route around barriers or assume a tour overrides the closure.' },
       { name: 'Lower and Upper Falls when the main route is open', description: 'The current hiking inventory lists Lower Falls 1.1 km and Upper Falls 2.4 km one way from the main trailhead. The winter page uses slightly different figures; check the chosen endpoint and approach. Travel time depends on footing, stops and group pace.' },
       { name: 'Ink Pots is a separate longer outing', description: 'The listed summer canyon approach is 5.5 km one way. Its extra distance and climbing need separate winter-route, daylight and closure assessment. Do not treat it as an automatic extension of a short falls visit.' },
     ],
@@ -79,7 +79,7 @@ export const activities: Activity[] = [
     tips: ['Read the dated Parks closure and winter route page before booking and again before departing.', 'Use appropriate traction and poles as advised for the actual surface; equipment does not make a closed route available.', 'Bring warm layers, a headlamp and a return plan. Keep an alternative in Banff if the canyon is closed.'],
     guides: [{ label: 'Detailed Johnston winter guide', href: '/blog/banff-ice-walk-guide' }, { label: 'Conservative winter walking', href: '/blog/banff-winter-hiking' }, { label: 'Check conditions sources', href: '/conditions' }],
     sources: [source('Parks Canada remediation closure notice', 'https://parks.canada.ca/pn-np/ab/banff/bulletins/06d4ef61-a3c9-4b65-8dfc-66d056252d6c'), source('Parks Canada winter walking', 'https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff'), source('Parks Canada hiking route figures', 'https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking'), source('Roam Route 9 — direct', 'https://roamtransit.com/schedules-routes/johnston-canyon-regional-route-9/')],
-    faqs: [{ question: 'Is Johnston Canyon currently open for an ice walk?', answer: 'At the 29 October 2026 source check, Parks Canada listed the main trail, day-use facilities and P1 closed for remediation from 13 October, scheduled through 11 December. Check the live notice for changes and reopening; this guide does not confirm access.' }, { question: 'Does an ice-walk booking include Banff pickup?', answer: 'Only when that specific product confirms it. Check the pickup location, return, traction equipment, chosen walking endpoint and cancellation terms before booking.' }],
+    faqs: [{ question: 'Is Johnston Canyon currently open for an ice walk?', answer: 'At the December 14, 2026 access check, Parks Canada listed the main trail, day-use facilities and P1 closed for remediation from 13 October, scheduled through 16 December. Check the live notice for changes and reopening; this guide does not confirm access.' }, { question: 'Does an ice-walk booking include Banff pickup?', answer: 'Only when that specific product confirms it. Check the pickup location, return, traction equipment, chosen walking endpoint and cancellation terms before booking.' }],
     bookingNote: 'Marketplace results may remain visible while a destination is closed. Confirm the operator’s actual route and access before paying; a search listing is not a current-open report.',
   },
   {
@@ -339,7 +339,7 @@ export const activities: Activity[] = [
     },
     {
       "question": "Will the course visit Johnston Canyon?",
-      "answer": "No particular venue is promised here. The operator selects the actual site around conditions. Its general list includes Johnston Canyon, but Parks currently lists that trail and day-use area closed through a scheduled 11 December 2026; reopening is not confirmed. Ask for the actual permitted venue."
+      "answer": "No particular venue is promised here. The operator selects the actual site around conditions. Its general list includes Johnston Canyon, but Parks currently lists that trail and day-use area closed through a scheduled 16 December 2026; reopening is not confirmed. Ask for the actual permitted venue."
     },
     {
       "question": "Does the booking include transport and equipment?",

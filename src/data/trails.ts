@@ -522,8 +522,8 @@ const trailRecords: Trail[] = [
     "transitRoute": "Roam Route 9",
     "status": "unknown",
     "currentNotice": {
-      "checkedAt": "2026-10-28",
-      "text": "Parks Canada listed the Johnston Canyon trail and day-use area closed for work from October 13 to December 11, 2026. Check the actual bulletin and approach before planning the Ink Pots; an announced end date is not proof of completed reopening.",
+      "checkedAt": "2026-12-14",
+      "text": "Parks Canada listed the Johnston Canyon trail and day-use area closed for work from October 13 to December 16, 2026. Check the actual bulletin and approach before planning the Ink Pots; an announced end date is not proof of completed reopening.",
       "url": "https://parks.canada.ca/pn-np/ab/banff/bulletins/06d4ef61-a3c9-4b65-8dfc-66d056252d6c"
     },
     "reviewedAt": "2026-10-28",

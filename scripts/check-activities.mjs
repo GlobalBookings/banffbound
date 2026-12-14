@@ -14,7 +14,7 @@ const model = await import(`data:text/javascript;base64,${Buffer.from(compiled.o
 const { activities, activityContextLabels, activityInterestLabels, activitySearchUrl, activityListSchema } = model;
 const expectedSlugs = ['skiing-snowboarding', 'ice-skating', 'ice-walk-johnston-canyon', 'dog-sledding', 'snowshoeing', 'northern-lights', 'hiking', 'canoeing-kayaking', 'mountain-biking', 'white-water-rafting', 'wildlife-viewing', 'via-ferrata'];
 assert.deepEqual(activities.slice(0, 12).map(activity => activity.slug), expectedSlugs, 'All twelve original records retain their order.');
-assert.equal(createHash('sha256').update(JSON.stringify(activities.slice(0, 12))).digest('hex'), '57b50232423b6608a9f2a213b69104bbf13d24fcc550e6f02db7011278da49a9', 'All original twelve planning records remain unchanged.');
+assert.equal(createHash('sha256').update(JSON.stringify(activities.slice(0, 12))).digest('hex'), '144e5456e4b0944f0a06c32b6f50557b95702f1d2b79917fe5b1c22ff9c09fa2', 'Preserve the original activity records, including the December Johnston Canyon access correction.');
 expectedSlugs.push('ice-climbing', 'yoho-kootenay-winter-tours', 'banff-food-tours');
 assert.deepEqual(activities.map(activity => activity.slug), expectedSlugs, 'Append the three specific commercial guides.');
 assert.equal(new Set(expectedSlugs).size, activities.length);

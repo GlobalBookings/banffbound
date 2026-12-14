@@ -48,7 +48,7 @@ const sectionRequirements = {
     'day-five': ['slower cultural day','October 16–May 14 closed','weekly days and closure blocks'],
     'day-six': ['Winter:','Summer:','local outing','limited services and no cellular coverage','Do not walk onto the Athabasca Glacier independently','hidden crevasses','A commercial glacier experience, when operating'],
     'day-seven': ['pickup location','rental return','does not protect a flight connection'],
-    'week-booking': ['actual room and transport requirements','Keep one day movable','complete quotes','affiliate links','Reopening remains unconfirmed','scheduled December 11, 2026'],
+    'week-booking': ['actual room and transport requirements','Keep one day movable','complete quotes','affiliate links','Reopening remains unconfirmed','scheduled December 16, 2026'],
   },
   'rainy-day-banff': {
     'weather-choice': ['check the actual date and access','indoor substitute','wet gear'],
@@ -57,7 +57,7 @@ const sectionRequirements = {
     'weather-bowling': ['table reservation does not book a lane','eight bowlers per lane','no minors after 10 pm','early session','conflicting weekday deal times'],
     'weather-meal': ['actual party','A pub table, admission ticket and seat at a show are different products','does not establish what your room category includes'],
     'weather-bathing': ['checked October 29, 2026','Tourism’s official notice','October 13 to early November, 2026','does not confirm reopening','outdoor bathing','405 Spray Avenue','18-plus','facility-only access','Monday–Thursday subject to availability'],
-    'weather-outdoors': ['Canyon railings and forest cover are not weather shelters','scheduled December 11, 2026 end','Reopening remains unconfirmed','does not suggest another approach','town forecast alone'],
+    'weather-outdoors': ['Canyon railings and forest cover are not weather shelters','scheduled December 16, 2026 end','Reopening remains unconfirmed','does not suggest another approach','town forecast alone'],
     'weather-journey': ['separate destinations','Do not assume a seasonal bus runs in winter','lane, table, treatment and performance','door-to-door journey'],
   },
 };

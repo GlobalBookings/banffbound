@@ -43,7 +43,7 @@ const required = {
   'walk-lakes': ['2.3 km one way', 'does not establish a fully paved route', 'village, the lakeshore and the ski resort separate', 'day-use area and the route to Stewart Canyon', 'rough paving followed by natural trail', 'rock and root sections and exposure', 'washroom'],
   'walk-peyto': ['0.3 km barrier-free trail from the upper parking lot', 'restricted to accessible vehicles and buses', 'not every path from the main public parking area', 'summer-only viewing option', 'does not promise a cleared winter path', 'remote road journey'],
   'walk-journey': ['both directions', 'physical assistance', 'possible fit limits', 'driver may be unable to provide physical help', 'pre-purchased ticket for the regular service', 'companions subject to space', '2026 Alpine Start product had no accessible service', 'ended October 12, 2026', 'first-come, first-served and cannot be guaranteed', 'Moraine Lake has no accessible parking'],
-  'walk-winter': ['not a promise that it is cleared today', 'does not override a closure', 'October 29, 2026', 'issued October 13', 'including P1 parking and washrooms', 'scheduled December 11 end', 'Reopening is not confirmed here', 'not substitute an unfamiliar approach'],
+  'walk-winter': ['not a promise that it is cleared today', 'does not override a closure', 'December 14, 2026', 'issued October 13', 'including P1 parking and washrooms', 'scheduled December 16 end', 'Reopening is not confirmed here', 'not substitute an unfamiliar approach'],
   'walk-support': ['specific outing, venue, equipment', 'no free all-terrain chair loan', 'accessible indoor/outdoor heritage experience', 'do not establish access along Marsh Trail', '368 shallow stairs each way and is not wheelchair accessible', 'does not establish a step-free route'],
   'walk-booking': ['endpoint and approach', 'washroom, resting places', 'companions and equipment', 'not verified accessible-room inventory', 'broad destination searches', 'may earn a commission'],
   'walk-sources': ['Checked October 29, 2026', 'not a complete accessible-route inventory'],
@@ -117,7 +117,7 @@ for (const [from, to] of [
   ['driver may be unable to provide physical help', 'driver guarantees all physical help'], ['companions subject to space', 'unlimited guaranteed companions'],
   ['2026 Alpine Start product had no accessible service', '2026 Alpine Start product included accessible service'], ['ended October 12, 2026', 'operates all winter and 2027'],
   ['first-come, first-served and cannot be guaranteed', 'reserved and guaranteed'], ['Moraine Lake has no accessible parking', 'Moraine Lake has accessible parking'],
-  ['not a promise that it is cleared today', 'proof that it is cleared today'], ['does not override a closure', 'overrides a closure'], ['scheduled December 11 end', 'confirmed reopening December 11'], ['Reopening is not confirmed here', 'Reopening is confirmed here'],
+  ['not a promise that it is cleared today', 'proof that it is cleared today'], ['does not override a closure', 'overrides a closure'], ['scheduled December 16 end', 'confirmed reopening December 16'], ['Reopening is not confirmed here', 'Reopening is confirmed here'],
   ['no free all-terrain chair loan', 'a free all-terrain chair loan'], ['do not establish access along Marsh Trail', 'establish access along Marsh Trail'], ['368 shallow stairs each way and is not wheelchair accessible', 'a level wheelchair-accessible boardwalk'],
   ['not verified accessible-room inventory', 'verified accessible-room inventory'],
 ]) reject(from, html.replaceAll(from, to));

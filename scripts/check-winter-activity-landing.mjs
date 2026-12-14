@@ -441,7 +441,7 @@ function inspect(markup, scriptingEnabled=true) {
       if(['gyg-303298','gyg-285990'].includes(offer.id))assert.match(txt(preNotice),/usually unavailable/i);
       if(offer.needsCanyonCheck) {
         const notice=descendants.find(n=>klass(n,'card-access'));assert.ok(notice,'Affected card has closure notice');assert.ok(walk(notice).some(n=>n.tagName==='a'&&attr(n,'href')===d.winterActivityClosureSource),'Closure links to the actual current notice');
-        for(const marker of ['trail and day-use area closed from October 13','scheduled December 11, 2026','Reopening is not confirmed','confirm the route for your date before booking']) assert.ok(txt(notice).includes(marker),'Material access before booking: '+marker);
+        for(const marker of ['trail and day-use area closed from October 13','scheduled December 16, 2026','Reopening is not confirmed','confirm the route for your date before booking']) assert.ok(txt(notice).includes(marker),'Material access before booking: '+marker);
         assert.ok(notice.sourceCodeLocation.endOffset<=books[0].sourceCodeLocation.startOffset,'Closure notice must precede its product CTA');
       }
     }
