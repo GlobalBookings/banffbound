@@ -39,7 +39,7 @@ const sections = {
   'short-day-two':['winter tickets do not include Moraine Lake','unassessed ice crossing','closed to personal vehicles year-round','specified authorized exceptions','ski-resort Park and Ride','Alpine Start','2026 Parks lake-shuttle season ended October 12','replacement main outing','Do not automatically combine Lake Agnes'],
   'short-day-three':['closed for the 2026 season','officially open facility','not to walk or skate on the Bow River','Remove the original third-day card','If you are leaving'],
   'short-winter':['least experienced person','Non-participants','participant conditions','transfer inclusions and return'],
-  'short-backup':['scheduled December 16, 2026 end','not confirmed reopening','early November','Thursday-to-Monday','not hot-springs bathing'],
+  'short-backup':['scheduled December 16, 2026 end','not confirmed reopening','no Christmas Day opening','Thursday-to-Monday','not hot-springs bathing'],
   'short-book':['real people, nights and travel windows','missing costs left unknown','admission separately','may earn a commission']
 };
 const requiredInternal = ['/calgary-to-banff/','/book/banff-hotels/','/book/lake-louise-stays/','/winter-stays/','/trip-builder/','/trip-builder/?template=winter-nonski-3','/trip-builder/?template=first-timer-3','/learn-to-ski/#lesson-fit','/ski-day-planner/','/shuttle-reservations/','/book/banff-winter-activities/','/trip-cost/','/park-pass/','/blog/banff-first-time-tips/#first-visit-planner','/blog/rainy-day-banff/'];

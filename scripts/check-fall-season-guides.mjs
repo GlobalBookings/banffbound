@@ -45,7 +45,7 @@ const sections = {
     'fall-journey': ['2026 lake shuttles ended October 12','restricts personal vehicles on Moraine Lake Road year-round','2026/27 fall and winter reservation information','not a ride to the ski-resort Park and Ride','does not include later-fall Moraine Lake access','complete return'],
     'fall-days': ['A mountain day with one chosen objective','A town day for art, history and food','A viewing day with time to pause','A table, show ticket and return bus are separate arrangements'],
     'fall-weather': ['Historical averages do not describe your travel week','no universal mid-morning start that ensures a daylight finish','headlamp and emergency supplies','does not make a snow-covered summer hike suitable'],
-    'fall-notices': ['Checked October 29, 2026','October 13 to early November','does not confirm reopening','heritage site, not a substitute hot-pool booking','scheduled December 16, 2026 end','Reopening remains unconfirmed','June 25–September 19, 2027 as future dates'],
+    'fall-notices': ['Checked December 14, 2026','Christmas Day closure','Check actual operating status','heritage site, not a substitute hot-pool booking','scheduled December 16, 2026 end','Reopening remains unconfirmed','June 25–September 19, 2027 as future dates'],
     'fall-budget': ['travel days, accommodation nights, people and rooms','same party, dates, currency and coverage','Leave unknown rows unknown','affiliate link','commission','No fixed seasonal discount'],
   },
 };
