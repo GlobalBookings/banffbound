@@ -3409,7 +3409,7 @@ export const blogContent2: Record<string, string> = {
 
 <p>Book your summer stay on <a href="https://www.expedia.ca/Hotel-Search?destination=Banff%2C+Alberta&camref=1101l3MtWX" target="_blank" rel="noopener sponsored">Expedia</a> and reserve <a href="https://www.getyourguide.com/banff-l284/?partner_id=QW960HO" target="_blank" rel="noopener sponsored">guided hikes, tours, and activities</a> early — summer spots fill fast.</p>
 
-<div class="tip-box"><strong>Summer Tip:</strong> The Parks Canada shuttle to Moraine Lake is mandatory in peak season (June-October). Book your shuttle ticket on the Parks Canada website as soon as reservations open — they sell out within hours. Alternatively, arrive at the Moraine Lake parking lot before 6 AM to beat the shuttle system entirely.</div>
+<div class="tip-box"><strong>Summer Tip:</strong> Moraine Lake Road is closed to personal vehicles year-round. Choose the Parks shuttle or another authorised option and verify the operating season and return before travelling.</div>
 `,
   'fall-banff-itinerary': `
 <p>Fall in Banff is a secret that photographers and locals guard jealously. While summer crowds thin out, the <a href="/blog/fall-larch-season-banff">Larch Season in Banff: When & Where to See Golden</a> trees turn brilliant gold, the wildlife is active before winter, and the crisp mountain air makes every view sharper. This 3-day itinerary focuses on the best autumn experiences — golden larches, wildlife, and harvest dining.</p>
@@ -3992,7 +3992,7 @@ export const blogContent2: Record<string, string> = {
 
 <h2>Crowds & 2026 Visitor Management</h2>
 <ul>
-<li><strong>Banff:</strong> Over 4.4 million visitors in 2026. Timed entry system for Lake Louise requires advance booking (\`, CAD per vehicle, May-October). Moraine Lake shuttle mandatory on all summer days now — parking lot closes at 6 AM when full</li>
+<li><strong>Banff:</strong> Over 4.4 million visitors in 2026. Timed entry system for Lake Louise requires advance booking (\`, CAD per vehicle, May-October). Moraine Lake Road is closed to personal vehicles year-round; check authorised transport options</li>
 <li><strong>Jasper:</strong> About 2.8 million visitors — still significantly fewer. Even popular spots like Maligne Lake feel less crowded, though I recommend arriving before 9 AM in July and August</li>
 <li><strong>Verdict:</strong> If crowds bother you, Jasper remains the clear winner, though both parks now require more advance planning</li>
 </ul>

@@ -4087,7 +4087,7 @@ export const blogContent3: Record<string, string> = {
 
 <h2>Practical Planning and Logistics</h2>
 
-<p>Smart logistics separate good Banff trips from frustrating ones. Parking becomes the biggest challenge during peak season – Lake Louise parking fills by 6 AM on summer weekends, and Moraine Lake often reaches capacity by 5 AM. I recommend staying overnight near these locations if they're priorities, or visiting during shoulder seasons.</p>
+<p>Smart logistics separate good Banff trips from frustrating ones. Parking becomes the biggest challenge during peak season – Lake Louise lakeshore parking is limited, and Moraine Lake Road is closed to personal vehicles year-round. I recommend staying overnight near these locations if they're priorities, or visiting during shoulder seasons.</p>
 
 <p>Transportation options include the Roam Transit system, which connects Banff townsite to Lake Louise and Canmore. The service runs year-round with reduced winter schedules, and day passes cost \$5 CAD per adult. For visitors comparing to <strong>Jasper Alberta</strong>, Banff has significantly better public transportation infrastructure.</p>
 

@@ -3741,7 +3741,7 @@ export const blogContent: Record<string, string> = {
 
 <p>Within Banff National Park, the <strong>Roam Transit</strong> system provides public transportation between Banff, Canmore, and Lake Louise during peak seasons. Daily passes cost CAD \$5 for local routes, while regional routes to Lake Louise cost CAD \$10.</p>
 
-<p>Parking in Banff townsite costs CAD \$3 per hour, with daily maximums of CAD \$15. Lake Louise and Moraine Lake parking fills early (often by 6:00 AM in summer), making early morning visits or shuttle services essential during peak season.</p>
+<p>Parking in Banff townsite costs CAD \$3 per hour, with daily maximums of CAD \$15. Lake Louise lakeshore parking is limited. Moraine Lake Road is closed to personal vehicles year-round; arrange an authorised journey instead.</p>
 
 <h2>Planning Your Visit</h2>
 
@@ -9854,7 +9854,7 @@ export const blogContent: Record<string, string> = {
 
 <p>Book your summer stay on <a href="https://www.expedia.ca/Hotel-Search?destination=Banff%2C+Alberta&camref=1101l3MtWX" target="_blank" rel="noopener sponsored">Expedia</a> and reserve <a href="https://www.getyourguide.com/banff-l284/?partner_id=QW960HO" target="_blank" rel="noopener sponsored">guided hikes, tours, and activities</a> early — summer spots fill fast.</p>
 
-<div class="tip-box"><strong>Summer Tip:</strong> The Parks Canada shuttle to Moraine Lake is mandatory in peak season (June-October). Book your shuttle ticket on the Parks Canada website as soon as reservations open — they sell out within hours. Alternatively, arrive at the Moraine Lake parking lot before 6 AM to beat the shuttle system entirely.</div>
+<div class="tip-box"><strong>Summer Tip:</strong> Moraine Lake Road is closed to personal vehicles year-round. Choose the Parks shuttle or another authorised option and verify the operating season and return before travelling.</div>
 `,
 
   'fall-banff-itinerary': `
