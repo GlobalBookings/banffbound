@@ -53,7 +53,7 @@ const activityList = {
               <h3 id={`activity-title-${activity.id}`}>{activity.name}</h3>
               <p class="fit">{activity.fit}</p><p class="activity-description">{activity.description}</p>
               <p class="practical-note" id={`activity-note-${activity.id}`}>{activity.practicalNote}</p>
-              {offer?.needsCanyonCheck && <p class="card-access"><strong>Johnston Canyon closure — checked October 30, 2026:</strong> Parks lists the trail and day-use area closed from October 13 to a scheduled December 11, 2026. Reopening is not confirmed. Ask the operator to confirm the route for your date before booking. <a href={winterActivityClosureSource} target="_blank" rel="noopener">Current notice</a>.</p>}
+              {offer?.needsCanyonCheck && <p class="card-access"><strong>Johnston Canyon closure — checked December 14, 2026:</strong> Parks lists the trail and day-use area closed from October 13 to a scheduled December 16, 2026. Reopening is not confirmed. Ask the operator to confirm the route for your date before booking. <a href={winterActivityClosureSource} target="_blank" rel="noopener">Current notice</a>.</p>}
               <div class="activity-actions">
                 <a class="more-cta" href={activity.internalHref} target={activity.internalHref.startsWith('https://') ? '_blank' : undefined} rel={activity.internalHref.startsWith('https://') ? 'noopener' : undefined} aria-label={`${activity.informationLabel || 'Find out more'}: ${activity.name}`}>{activity.informationLabel || 'Find out more'}</a>
                 {offer && <a class="booking-cta" href={offer.bookingUrl} target="_blank" rel="noopener sponsored" aria-label={`${offer.cta}: ${activity.name}`} aria-describedby={`activity-note-${activity.id}`} data-landing-id={winterActivityLandingId} data-offer-id={offer.id} data-landing-placement="detail-card" data-paid-affiliate-campaign={winterActivityPaidCampaign} data-affiliate-target-path={new URL(offer.bookingUrl).pathname}>{offer.cta}</a>}
@@ -64,7 +64,7 @@ const activityList = {
         </li>;
       })}
     </ol>
-    <aside class="access-note"><strong>Johnston Canyon access — checked October 30, 2026:</strong> Parks Canada’s construction notice lists the trail and day-use area closed from October 13 to a scheduled December 11, 2026. This is not confirmation of reopening. For either canyon experience, confirm the route for your date before paying. <a href={winterActivityClosureSource} target="_blank" rel="noopener">Current Parks notice</a>.</aside>
+    <aside class="access-note"><strong>Johnston Canyon access — checked December 14, 2026:</strong> Parks Canada’s construction notice lists the trail and day-use area closed from October 13 to a scheduled December 16, 2026. This is not confirmation of reopening. <a href="https://roamtransit.com/schedules-routes/johnston-canyon-regional-route-9/" target="_blank" rel="noopener">Roam Route 9</a> is scheduled to resume December 19, with no Christmas Day service. For either canyon experience, confirm the route for your date before paying. <a href={winterActivityClosureSource} target="_blank" rel="noopener">Current Parks notice</a>.</aside>
   </section>
   <section class="landing-section" aria-labelledby="winter-planning-heading">
     <h2 id="winter-planning-heading">Plan the rest of your winter visit</h2>

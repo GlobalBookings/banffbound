@@ -78,7 +78,7 @@ const ACCESSIBILITY_SECTIONS = [
       "typical / minimum",
       "typical / maximum",
       "not cleared winter paths",
-      "scheduled end of December 11",
+      "scheduled end of December 16",
       "not confirmation of reopening"
     ],
     "links": [
@@ -409,7 +409,7 @@ const newReviewedSections={
   'banff-in-fall':[
     {id:'fall-base',markers:['Banff town','Lake Louise','Canmore','actual hotel'],links:['/towns/banff/','/towns/lake-louise/','/towns/canmore/']},
     {id:'fall-journey',markers:['year-round','Park and Ride','Moraine','2026'],links:['https://roamtransit.com/schedules-routes/lake-louise-banff-express-route-8x/','https://roamtransit.com/fares/reservations/winter-reservations/']},
-    {id:'fall-notices',markers:['October 13 to early November','does not confirm reopening','scheduled December 11, 2026 end','Reopening remains unconfirmed','June 25–September 19, 2027'],links:['https://parks.canada.ca/pn-np/ab/banff/sources-banff-springs','https://parks.canada.ca/pn-np/ab/banff/bulletins/06d4ef61-a3c9-4b65-8dfc-66d056252d6c','https://www.skibanff.com/sunshinemeadows']},
+    {id:'fall-notices',markers:['October 13 to early November','does not confirm reopening','scheduled December 16, 2026 end','Reopening remains unconfirmed','June 25–September 19, 2027'],links:['https://parks.canada.ca/pn-np/ab/banff/sources-banff-springs','https://parks.canada.ca/pn-np/ab/banff/bulletins/06d4ef61-a3c9-4b65-8dfc-66d056252d6c','https://www.skibanff.com/sunshinemeadows']},
     {id:'fall-budget',markers:['travel days, accommodation nights, people and rooms','Leave unknown rows unknown','No fixed seasonal discount'],links:['/trip-cost/']},
   ],
   'larch-valley-hike':[
@@ -446,7 +446,7 @@ const journeyReviewedSections={
     {id:'day-five',markers:['October 16–May 14 closed','weekly days and closure blocks'],links:['https://parks.canada.ca/lhn-nhs/ab/caveandbasin/visit/heures-hours','https://parks.canada.ca/lhn-nhs/ab/banff/visit/heures-hours']},
     {id:'day-six',markers:['limited services and no cellular coverage','Do not walk onto the Athabasca Glacier independently','hidden crevasses','A commercial glacier experience, when operating'],links:['/icefields-parkway-planner/','https://parks.canada.ca/pn-np/ab/jasper/activ/itineraires-itineraries/glacier-athabasca']},
     {id:'day-seven',markers:['rental return','does not protect a flight connection'],links:['/conditions/']},
-    {id:'week-booking',markers:['complete quotes','affiliate links','scheduled December 11, 2026 end','Reopening remains unconfirmed'],links:['/book/banff-hotels/','/book/lake-louise-stays/','/book/banff-winter-activities/','/blog/rainy-day-banff/#weather-bathing']},
+    {id:'week-booking',markers:['complete quotes','affiliate links','scheduled December 16, 2026 end','Reopening remains unconfirmed'],links:['/book/banff-hotels/','/book/lake-louise-stays/','/book/banff-winter-activities/','/blog/rainy-day-banff/#weather-bathing']},
   ],
   'rainy-day-banff':[
     {id:'weather-choice',markers:['An adult spa is not a family indoor substitute','a place to leave wet gear'],links:[]},
@@ -478,7 +478,7 @@ const journeyReviewedSections={
     {id:'rental-total',markers:['same party, currency, pickup and return times','per-person one-way','billed periods','taxes and mandatory fees','both airport transfers','Re-price the whole booking'],links:['/trip-cost/','/park-pass/']},
     {id:'pickup-driver',markers:['on-site and off-site companies','flight-delay procedure','age, licence, licence language','deposit hold','gravel-road permission','confirmed, merely requested','cannot be reserved and depend on availability at arrival','not a promise about all brands'],links:['https://www.yyc.com/transportation/car-rentals','https://www.enterprise.com/en/car-rental-locations/ca/ab/calgary-international-airport-c5ei.html']},
     {id:'winter-tire-rules',markers:['no blanket winter-tire mandate','November 1–March 31','snow- or ice-covered','Icefields Parkway','Banff–Windermere','Yoho','October 1–April 30','specified routes end March 31','current to September 30, 2026','older undated guidance','3.5 mm','Chains on summer tires do not substitute','does not shorten slippery-road stopping'],links:['https://www.alberta.ca/system/files/custom_downloaded_images/tr-swh-winter-tires.pdf','https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1126/section-40.html','https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/about-winter-tires']},
-    {id:'destination-access',markers:['closed to personal vehicles year-round','2026 season ended October 12','do not project it into winter or infer 2027 dates','Johnston Canyon is Roam Route 9; Lake Louise is Route 8X','approximately November 30','October 13–December 11, 2026','neither establishes a confirmed reopening','again for the return'],links:['/parking/','/shuttle-reservations/','/icefields-parkway-planner/','https://roamtransit.com/schedules-routes/johnston-canyon-regional-route-9/','https://roamtransit.com/schedules-routes/lake-louise-banff-express-route-8x/']},
+    {id:'destination-access',markers:['closed to personal vehicles year-round','2026 season ended October 12','do not project it into winter or infer 2027 dates','Johnston Canyon is Roam Route 9; Lake Louise is Route 8X','resuming December 19','October 13–December 16, 2026','neither establishes a confirmed reopening','again for the return'],links:['/parking/','/shuttle-reservations/','/icefields-parkway-planner/','https://roamtransit.com/schedules-routes/johnston-canyon-regional-route-9/','https://roamtransit.com/schedules-routes/lake-louise-banff-express-route-8x/']},
     {id:'return-car',markers:['advance booking at participating locations','different rates, drop or mileage charges','everyone and the luggage','record existing damage','until satisfactory check-in the next business day','actual branch and agreement'],links:['https://www.enterprise.ca/en/car-rental-faqs/canada-general/one-way-car-rental-policy.html','https://www.enterprise.ca/en/car-rental-faqs/canada-reservations/late-returns-policy.html']},
     {id:'rental-booking',markers:['not a car-rental offer','general catalogue','Do not assume every listing includes a transfer','affiliate links','may earn a commission'],links:['/book/banff-hotels/','/book/lake-louise-stays/']},
   ],
@@ -585,7 +585,7 @@ Object.assign(journeyReviewedSections,{
     {id:'short-day-one',markers:['indoor interpretation and a theatre','does not establish that every boardwalk is suitable'],links:['https://www.banffjaspercollection.com/attractions/banff-gondola/','/blog/banff-gondola-guide/','/eat-and-drink/#dining-finder']},
     {id:'short-day-two',markers:['winter tickets do not include Moraine Lake','not a route approval','closed to personal vehicles year-round','2026 Parks lake-shuttle season ended October 12','replacement main outing','Do not automatically combine Lake Agnes'],links:['https://roamtransit.com/fares/reservations/winter-reservations/','https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise','/shuttle-reservations/']},
     {id:'short-day-three',markers:['closed for the 2026 season','officially open facility','not to walk or skate on the Bow River','Remove the original third-day card','Do not insert a Jasper return drive'],links:['https://prod.banffjaspercollection.com/attractions/lake-minnewanka-cruise/location-hours/','https://banff.ca/110/Outdoor-Ice-Skating','/towns/canmore/','/icefields-parkway-planner/']},
-    {id:'short-backup',markers:['scheduled December 11, 2026 end','not confirmed reopening','October 13 to early November','October 16–May 14 Thursday-to-Monday','not hot-springs bathing'],links:['https://parks.canada.ca/pn-np/ab/banff/bulletins/06d4ef61-a3c9-4b65-8dfc-66d056252d6c','https://parks.canada.ca/pn-np/ab/banff/sources-banff-springs','https://parks.canada.ca/lhn-nhs/ab/caveandbasin/visit/heures-hours','/blog/rainy-day-banff/']},
+    {id:'short-backup',markers:['scheduled December 16, 2026 end','not confirmed reopening','October 13 to early November','October 16–May 14 Thursday-to-Monday','not hot-springs bathing'],links:['https://parks.canada.ca/pn-np/ab/banff/bulletins/06d4ef61-a3c9-4b65-8dfc-66d056252d6c','https://parks.canada.ca/pn-np/ab/banff/sources-banff-springs','https://parks.canada.ca/lhn-nhs/ab/caveandbasin/visit/heures-hours','/blog/rainy-day-banff/']},
     {id:'short-book',markers:['missing costs left unknown','may earn a commission','final total and cancellation terms'],links:['/trip-cost/','https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees','/park-pass/','/blog/banff-first-time-tips/#first-visit-planner']},
   ],
 });
@@ -834,7 +834,7 @@ Object.assign(journeyReviewedSections,{
       "markers": [
         "not a promise that it is cleared today",
         "including P1 parking and washrooms",
-        "scheduled December 11 end",
+        "scheduled December 16 end",
         "Reopening is not confirmed here",
         "not substitute an unfamiliar approach as an accessible workaround"
       ],

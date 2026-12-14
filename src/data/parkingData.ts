@@ -76,10 +76,10 @@ export const parkingLots: ParkingLot[] = [
   {
     id: 'johnston-canyon', name: 'Johnston Canyon Parking and Access', location: 'Castle Junction',
     summary: 'The current canyon closure check comes before any parking or bus plan. A timetable does not establish that the main trail or P1 is available.',
-    notice: 'Checked 29 October 2026: Parks lists main-trail/day-use/P1 remediation closure from 13 October, scheduled through 11 December. Roam 9 also posts a construction suspension with a different approximate end. Neither date confirms reopening or resumed service; check both sources.',
+    notice: 'Checked December 14, 2026: Parks lists main-trail/day-use/P1 remediation closure from 13 October, scheduled through 16 December. Roam Route 9 is scheduled to resume December 19, with no service December 25. Check both sources before going; the bus schedule does not confirm trail reopening.',
     parkingPlan: 'Use the designated open facility only when the relevant notice permits access. Do not treat highway shoulders, Castle Junction or another trailhead as authorised overflow or a short walking approach.',
     seasonAdvice: { winter: 'Check actual trail and P1 access, then traction, endpoint, daylight and transport. A seasonal ice-walk advertisement is not an open report.', summer: 'Check Route 9 and the current park notice before choosing the journey. An early arrival does not override a closure or reserve parking.', shoulder: 'Construction and seasonal service may change independently. Recheck both Parks and Roam for your exact date.' },
-    transitPlan: 'The relevant regional route is Roam 9, not Cave and Basin Route 4. At the review, Route 9 posted a construction suspension. Check the latest notice and timetable before relying on it.',
+    transitPlan: 'The relevant regional route is Roam 9, not Cave and Basin Route 4. Roam schedules Route 9 from December 19, with no service December 25. Check the latest notice and timetable before relying on it.',
     returnPlan: 'When access and service are available, match the chosen falls endpoint and group pace to the final return. Do not extend to the Ink Pots without a separate route and time plan.',
     vehicleNote: 'Parking restrictions and barriers govern all vehicle sizes. Do not wait or unload in a traffic lane or arrange an unverified roadside drop-off.',
     accessNote: 'The canyon has steps, slopes and narrow sections. Parking eligibility does not establish access along the trail; confirm the actual route and support needs.',

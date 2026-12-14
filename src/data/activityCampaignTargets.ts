@@ -121,7 +121,7 @@ export const activityBookingOffers: ActivityBookingOffer[] = [
       "https://banfftours.com/activities/johnston-canyon-icewalk/"
     ],
     "launchState": "held",
-    "seasonalNotice": "Checked 30 October 2026: Johnston Canyon trail and day-use area are closed from 13 October, with a scheduled end of 11 December. This is not confirmed reopening. Check current access and ask the operator about the route for your date.",
+    "seasonalNotice": "Checked December 14, 2026: Johnston Canyon trail and day-use area are closed from 13 October, with a scheduled end of 16 December. This is not confirmed reopening. Check current access and ask the operator about the route for your date.",
     "holdReason": "Johnston Canyon closure; verify reopening and actual operator route before enabling ads."
   },
   {
@@ -134,7 +134,7 @@ export const activityBookingOffers: ActivityBookingOffer[] = [
       "https://www.radventurescanada.com/day-tours/winter-wonderland/"
     ],
     "launchState": "held",
-    "seasonalNotice": "The advertised Johnston Canyon stop is affected by the dated closure through a scheduled 11 December 2026. Confirm the actual route and departure. Skating and snowshoeing are not guaranteed.",
+    "seasonalNotice": "The advertised Johnston Canyon stop is affected by the dated closure through a scheduled 16 December 2026. Confirm the actual route and departure. Skating and snowshoeing are not guaranteed.",
     "holdReason": "Johnston Canyon closure affects advertised route; confirm operator alternative and access before ads."
   },
   {

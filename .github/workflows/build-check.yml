@@ -107,6 +107,7 @@ jobs:
           node scripts/check-wildlife-safety.mjs
           node scripts/check-lake-planning.mjs
           node scripts/check-parking-planning.mjs
+          node scripts/check-december-booking-refresh.mjs
           node scripts/check-build-provenance.mjs
           node research/check-hotel-directory-quality-2026-10-29.mjs
           node research/check-rental-planning-2026-10-29.mjs

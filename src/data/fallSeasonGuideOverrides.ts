@@ -131,7 +131,7 @@ ${renderFaqs('fall-larch-season-banff')}
 
 <h2 id="fall-notices">Read seasonal notices before choosing the backup</h2>
 <p><strong>Checked October 29, 2026:</strong> <a href="${sources.springs}" target="_blank" rel="noopener">Banff Upper Hot Springs</a> listed maintenance closure from October 13 to early November. That estimated window does not confirm reopening. Use the <a href="/wellness/">warm-up guide</a> to compare other cultural or separately booked options; Cave and Basin is a heritage site, not a substitute hot-pool booking.</p>
-<p>The <a href="${sources.canyon}" target="_blank" rel="noopener">Johnston Canyon trail/day-use and P1 closure</a> began October 13, with a scheduled December 11, 2026 end. Reopening remains unconfirmed here. Check the <a href="${sources.bulletins}" target="_blank" rel="noopener">current notices</a> rather than treating the canyon as an always-open bad-weather fallback.</p>
+<p>The <a href="${sources.canyon}" target="_blank" rel="noopener">Johnston Canyon trail/day-use and P1 closure</a> began October 13, with a scheduled December 16, 2026 end. Reopening remains unconfirmed here. Check the <a href="${sources.bulletins}" target="_blank" rel="noopener">current notices</a> rather than treating the canyon as an always-open bad-weather fallback.</p>
 <p>The <a href="${sources.sunshine}" target="_blank" rel="noopener">Sunshine Meadows operator</a> marked summer 2026 closed and published June 25–September 19, 2027 as future dates. Each attraction, rental, restaurant and winter resort has its own season; a general destination calendar cannot confirm all of them.</p>
 
 <h2 id="fall-budget">Compare the whole holiday using current quotes</h2>
