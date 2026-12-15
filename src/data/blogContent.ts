@@ -3443,7 +3443,7 @@ export const blogContent: Record<string, string> = {
 
 <h3>2. Sky Bistro</h3>
 <p><strong>Cuisine:</strong> Elevated Canadian | <strong>Price:</strong> \$\$\$\$ | <strong>Location:</strong> Summit of Sulphur Mountain (Banff Gondola)</p>
-<p>Dining 2,281 metres above sea level with panoramic views of six mountain ranges — <strong>Sky Bistro</strong> is one of the most unique restaurant experiences in Canada. The menu features Alberta beef tenderloin (\$58), wild Pacific salmon (\$42), and locally-inspired appetizers, all while you gaze out over the Bow Valley. Reservations are mandatory and book weeks ahead. Gondola admission is included with your dinner reservation. Book your gondola ride on <a href="https://www.getyourguide.com/banff-l284/banff-gondola-admission-ticket-t556595/?partner_id=QW960HO" target="_blank" rel="noopener sponsored">GetYourGuide</a>.</p>
+<p><strong>Sky Bistro</strong> is at the Sulphur Mountain summit. Check the current menu, table reservation and gondola admission separately; a dining reservation does not establish which ride package you have. <a href="https://www.getyourguide.com/banff-l284/banff-banff-gondola-admission-ticket-t256607/?partner_id=QW960HO" target="_blank" rel="noopener sponsored">Find out more about Gondola admission</a>. A Gondola ticket alone does not reserve a restaurant table.</p>
 
 <h3>3. Juniper Bistro</h3>
 <p><strong>Cuisine:</strong> Pacific Northwest | <strong>Price:</strong> \$\$\$ | <strong>Location:</strong> Juniper Hotel, Mt. Norquay Road</p>

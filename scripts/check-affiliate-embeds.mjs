@@ -133,7 +133,7 @@ vm.runInNewContext(tourBuild.outputFiles[0].text, tourContext);
 const { featuredTours, categories } = tourContext.module.exports;
 assert.equal(featuredTours.length, 6); assert.equal(categories.length, 6);
 for (const record of [...featuredTours, ...categories]) assert.equal(new URL(record.gygUrl ?? record.url).searchParams.get('partner_id'), 'QW960HO');
-assert.ok(featuredTours[0].gygUrl.includes('t113074/')); assert.ok(featuredTours[2].gygUrl.includes('t441813/'));
+assert.ok(featuredTours[0].gygUrl.includes('t738880/')); assert.ok(featuredTours[2].gygUrl.includes('t916190/'));
 for (const tour of featuredTours) { assert.ok(tour.linkLabel); for (const removed of ['price', 'rating', 'duration']) assert.equal(tour[removed], undefined); }
 assert.ok(!/free cancellation|skip-the-line|Top Rated|From \$/.test(pages[1]));
 assert.ok(pages[3].includes('365 days') && pages[3].includes('localStorage') && pages[3].includes('bb-cookie-consent') && pages[3].includes('Privacy choices'));

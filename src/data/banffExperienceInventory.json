@@ -2863,6 +2863,34 @@
     {
       "productId": "667890",
       "reason": "Quarantined after live review: current Badlands heading and inclusions contradict retained Banff itinerary paragraphs. Do not promote an unconfirmed route."
+    },
+    {
+      "productId": "1159238",
+      "reason": "Live check on 14 December 2026: product redirects to a general GetYourGuide destination page without its own activity booking form. Withheld until the exact product is available again."
+    },
+    {
+      "productId": "842599",
+      "reason": "Live check on 14 December 2026: product redirects to a general GetYourGuide destination page without its own activity booking form. Withheld until the exact product is available again."
+    },
+    {
+      "productId": "945735",
+      "reason": "Live check on 14 December 2026: product redirects to a general GetYourGuide destination page without its own activity booking form. Withheld until the exact product is available again."
+    },
+    {
+      "productId": "1010159",
+      "reason": "Live check on 14 December 2026: the former activity URL opens a general destination or missing-product page without its own booking form. Withheld until the exact product is available again."
+    },
+    {
+      "productId": "1140913",
+      "reason": "Live check on 14 December 2026: the former activity URL opens a general destination or missing-product page without its own booking form. Withheld until the exact product is available again."
+    },
+    {
+      "productId": "1494997",
+      "reason": "Live check on 14 December 2026: the former activity URL opens a general destination or missing-product page without its own booking form. Withheld until the exact product is available again."
+    },
+    {
+      "productId": "227326",
+      "reason": "Live check on 14 December 2026: the former activity URL opens a general destination or missing-product page without its own booking form. Withheld until the exact product is available again."
     }
   ]
 }
