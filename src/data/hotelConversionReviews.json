@@ -319,5 +319,2530 @@
         "url": "https://www.expedia.ca/Banff-Hotels-Banff-Voyager-Inn.h891386.Hotel-Information"
       }
     ]
+  },
+  "storm-mountain-lodge": {
+    "facts": {
+      "name": "Storm Mountain Lodge Cabins & Dining",
+      "area": "Castle Junction",
+      "type": "Lodge",
+      "address": "Highway 93 South, Banff National Park, Alberta; outside Banff town",
+      "description": "Historic log cabins and lodge dining off Highway 93 South in Banff National Park, outside Banff town. Cabins do not have kitchens, and the operator prohibits indoor and outdoor cooking. Plan the stay around confirmed dining service and opening nights.",
+      "overview": "Storm Mountain is a cabin-and-dining stay rather than a self-catering resort. The operator lists wood-burning fireplaces and explains that cabins do not have WiFi, televisions, telephones, fridges or coffee makers. Its remote setting and steep winter driveway require a specific arrival and meal plan.",
+      "highlights": [
+        "Historic log cabins",
+        "Lodge dining and lounge",
+        "No kitchens or cooking",
+        "Highway 93 South location",
+        "Dogs by prior arrangement",
+        "Check reduced-season opening nights"
+      ],
+      "roomFeatures": [
+        "Log cabin categories",
+        "Wood-burning fireplaces",
+        "No kitchens; indoor and outdoor cooking prohibited",
+        "Operator lists no cabin WiFi, TV or telephone",
+        "Operator lists no cabin fridge or coffee maker"
+      ],
+      "amenities": [
+        "Lodge dining room and lounge",
+        "Hiker lunches and take-out-in-cabin options: confirm service",
+        "Cabin fireplaces",
+        "Selected dog arrangements: confirm directly"
+      ],
+      "policies": "Confirm the cabin category, party, dog approval, cancellation terms and meal arrangements directly. The operator accepts dogs under its conditions rather than the former blanket no-pets claim. It warns that the driveway is steep and can be snow packed in winter.",
+      "dining": "The lodge advertises dining-room, lounge, hiker-lunch and take-out-in-cabin service. Confirm which meals operate on your nights. Cabins do not support self-catering, and cooking is prohibited.",
+      "facilityNote": "Winter opening days matter: the operator lists a Monday-to-Thursday closure. Friday\u2013Sunday cabin offers were verified; confirm meals and the steep winter driveway before arrival.",
+      "image": "https://stormmountainlodge.com/wp-content/uploads/2022/03/CTA_Cabins_01c.png",
+      "images": [
+        "https://stormmountainlodge.com/wp-content/uploads/2022/03/CTA_Cabins_01c.png"
+      ],
+      "checkedOn": "2026-10-29",
+      "nearbyAttractions": [
+        "Highway 93 South corridor",
+        "Castle Junction: separate road journey",
+        "Banff and Lake Louise: separate town journeys"
+      ],
+      "officialUrl": "https://stormmountainlodge.com/logcabins/",
+      "coordinateStatus": "unavailable",
+      "coordinateNote": "No source-documented directory map point is published. Confirm the exact address and arrival directions directly.",
+      "lat": null,
+      "lng": null,
+      "expediaUrl": "https://www.expedia.ca/Castle-Junction-Hotels-Storm-Mountain-Lodge-Cabins-Dining.h12637578.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Official cabin facilities",
+        "url": "https://stormmountainlodge.com/logcabins/"
+      },
+      {
+        "label": "Official home and seasonal schedule",
+        "url": "https://stormmountainlodge.com/"
+      },
+      {
+        "label": "Official location and schedule",
+        "url": "https://stormmountainlodge.com/contact/"
+      },
+      {
+        "label": "Official dining information",
+        "url": "https://stormmountainlodge.com/cuisine/"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "12637578",
+      "primaryUrl": "https://www.expedia.ca/Castle-Junction-Hotels-Storm-Mountain-Lodge-Cabins-Dining.h12637578.Hotel-Information",
+      "alternatives": [
+        "castle-mountain-chalets",
+        "baker-creek-by-basecamp",
+        "lake-louise-inn"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://stormmountainlodge.com/logcabins/"
+    }
+  },
+  "malcolm-hotel": {
+    "facts": {
+      "name": "The Malcolm Hotel",
+      "area": "Canmore",
+      "type": "Hotel",
+      "address": "321 Spring Creek Drive, Canmore, Alberta T1W 0H9",
+      "description": "A hotel at 321 Spring Creek Drive in Canmore, with a rooftop outdoor pool and hot tubs. Room categories differ in outlook, balcony, bathing fixtures and pet eligibility. The Premium Double Queen has a wet bar and mini-fridge, not a full kitchen; compare it with a condo-style stay when cooking is a priority.",
+      "overview": "Malcolm suits a hotel-and-restaurant stay close to Spring Creek and town services, while a full-kitchen apartment is a different choice. Its Premium Double Queen looks north toward the creek and Lady MacDonald, with a private balcony and walk-in rain shower. That specific category does not accept pets. Other categories have different views and bathing fixtures, so reserve the actual room rather than extrapolating from a photograph. The operator currently flags construction of a future sister hotel; ask about the effect on your dates.",
+      "highlights": [
+        "Spring Creek base in Canmore",
+        "Rooftop heated outdoor pool and hot tubs",
+        "Premium Double Queen: balcony and wet bar, not a full kitchen",
+        "Stirling Grill & Lounge and Pulse Coffee Bar",
+        "Current nearby sister-property construction notice"
+      ],
+      "roomFeatures": [
+        "Malcolm Premium Double Queen: two queen beds and private balcony",
+        "That category lists a wet bar and mini-fridge, not a full kitchen",
+        "Premium Double Queen has a walk-in rain shower and does not accept pets",
+        "Mountain View Premium King and Royal King are different categories",
+        "Views, sofa beds and soaker tubs depend on the exact category"
+      ],
+      "amenities": [
+        "Rooftop heated outdoor swimming pool",
+        "Rooftop outdoor hot tubs: weather and maintenance can affect operation",
+        "Fitness facilities",
+        "Stirling Grill & Lounge",
+        "Pulse Coffee Bar"
+      ],
+      "policies": "Confirm a pet-eligible room directly; Premium Double Queen is explicitly not pet friendly. Ask about the specific access features, current parking terms and booking conditions.",
+      "dining": "Stirling Grill & Lounge and Pulse Coffee Bar are the published hotel food-and-drink choices. Confirm hours, reservations and the actual rate\u2019s meal inclusions.",
+      "facilityNote": "Checked 29 October 2026: the hotel publishes nearby construction of the future Alexander Boutique Hotel & Spa and asks guests to discuss impacts. Outdoor pool/hot-tub operation is weather-dependent; do not infer availability from the amenity listing.",
+      "image": "https://image-tc.galaxy.tf/wijpeg-5sb5iyup3yalrh0zk09lpd3sn/malcolm-premium-double-queen_standard.jpg?crop=44%2C0%2C712%2C534",
+      "images": [
+        "https://image-tc.galaxy.tf/wijpeg-5sb5iyup3yalrh0zk09lpd3sn/malcolm-premium-double-queen_standard.jpg?crop=44%2C0%2C712%2C534"
+      ],
+      "checkedOn": "2026-10-29",
+      "nearbyAttractions": [
+        "Spring Creek and central Canmore",
+        "Banff town: separate regional journey",
+        "Ski areas: confirm pickup and return from Canmore"
+      ],
+      "officialUrl": "https://www.malcolmhotel.ca/",
+      "coordinateStatus": "source-verified",
+      "coordinateSource": "https://www.malcolmhotel.ca/",
+      "coordinateCheckedOn": "2026-10-29",
+      "coordinateNote": "Malcolm Hotel Hotel structured data, naming 321 Spring Creek Drive. This is the publisher\u2019s named property locator, not entrance, accessible-route or parking directions; confirm arrival directly.",
+      "lat": 51.08664,
+      "lng": -115.35123,
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-The-Malcolm-Hotel-By-CLIQUE.h19460361.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Official address and current construction notice",
+        "url": "https://www.malcolmhotel.ca/"
+      },
+      {
+        "label": "Premium Double Queen: balcony, equipment and no-pets restriction",
+        "url": "https://www.malcolmhotel.ca/Stay/rooms/malcolm-premium-double-queen"
+      },
+      {
+        "label": "Official rooftop facilities and weather restrictions",
+        "url": "https://www.malcolmhotel.ca/Stay/amenities"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "19460361",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-The-Malcolm-Hotel-By-CLIQUE.h19460361.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://www.malcolmhotel.ca/"
+    }
+  },
+  "post-hotel-spa": {
+    "facts": {
+      "name": "Post Hotel & Spa",
+      "area": "Lake Louise",
+      "type": "Hotel",
+      "address": "200 Pipestone Road, Lake Louise, Alberta T0L 1E0",
+      "description": "A hotel at 200 Pipestone Road in Lake Louise village, separate from the lakeshore. Post and Premier rooms, family suites and lofts offer different sleeping arrangements; some categories face the railway side. An indoor saltwater pool, whirlpool and spa support a hotel-based stay, with ski-area and lakeshore shuttles arranged separately from airport travel.",
+      "overview": "Post Hotel offers a village base with a restaurant and spa rather than immediate lakeshore access. Choose the room side as well as the category: the official rooms page distinguishes its preferred back-lawn outlook from railway-side rooms by the parking area, where trains may be heard. Family lofts introduce stairs, while the Family Suite has a separate bedroom, daybed and wet bar. A wet bar or mini-fridge does not establish a full kitchen. Airport transport must be booked separately.",
+      "highlights": [
+        "Lake Louise village location",
+        "Preferred-side and railway-side room choices",
+        "Family Suite and Family Loft are different layouts",
+        "Indoor saltwater pool and whirlpool",
+        "Ski-area and lakeshore shuttles: confirm actual times"
+      ],
+      "roomFeatures": [
+        "Post and Premier rooms with specified king, queen or double-bed configurations",
+        "Preferred-side versus railway-side rooms: confirm the selected outlook",
+        "Family Loft layouts use an upstairs sleeping area",
+        "Family Suite: separate bedroom, daybed, wet bar and mini-fridge",
+        "Fireplace, balcony and bathing fixtures depend on the category"
+      ],
+      "amenities": [
+        "Indoor saltwater swimming pool",
+        "Whirlpool, steam room and fitness facilities",
+        "Temple Mountain Spa: treatments/admission arranged separately",
+        "Dining Room and Sir Norman Lounge",
+        "Hotel ski-area and lakeshore shuttles: ask the front desk for current arrangements"
+      ],
+      "policies": "The current FAQ describes selected dog-friendly rooms booked directly by telephone; other pets are not permitted under that policy. Confirm the allocated room, stairs and the actual rate\u2019s deposit/cancellation terms.",
+      "dining": "The hotel publishes its Dining Room and Sir Norman Lounge. Reserve meals and compare actual rate inclusions; no dining award, cellar size or included meal is assumed here.",
+      "facilityNote": "Use the current Post Hotel & Spa listing at 200 Pipestone Road. Its former Expedia property ID has been replaced with the verified current listing.",
+      "image": "https://posthotel.com/images/_imagesize590x490/Premier-1-king-hero.jpg",
+      "images": [
+        "https://posthotel.com/images/_imagesize590x490/Premier-1-king-hero.jpg"
+      ],
+      "checkedOn": "2026-10-29",
+      "nearbyAttractions": [
+        "Lake Louise village services",
+        "Lake Louise lakeshore: ask about the hotel shuttle",
+        "Lake Louise Ski Area: confirm seasonal pickup and return"
+      ],
+      "officialUrl": "https://posthotel.com/stay/rooms",
+      "coordinateStatus": "source-verified",
+      "coordinateSource": "https://posthotel.com/",
+      "coordinateCheckedOn": "2026-10-29",
+      "coordinateNote": "Post Hotel Hotel structured data, naming 200 Pipestone Road. This is the publisher\u2019s named property locator, not entrance, accessible-route or parking directions; confirm arrival directly.",
+      "lat": 51.4264491,
+      "lng": -116.1812834,
+      "expediaUrl": "https://www.expedia.ca/Lake-Louise-Hotels-Post-Hotel-Spa.h96312517.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Official rooms and railway-side distinction",
+        "url": "https://posthotel.com/stay/rooms"
+      },
+      {
+        "label": "Official Family Suite and Family Loft layouts",
+        "url": "https://posthotel.com/stay/family-suites"
+      },
+      {
+        "label": "Official pool, spa and facilities",
+        "url": "https://posthotel.com/amenities"
+      },
+      {
+        "label": "Official dog-room policy and transfer FAQ",
+        "url": "https://posthotel.com/faqs"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "96312517",
+      "primaryUrl": "https://www.expedia.ca/Lake-Louise-Hotels-Post-Hotel-Spa.h96312517.Hotel-Information",
+      "alternatives": [
+        "lake-louise-inn",
+        "mountaineer-lodge",
+        "fairmont-chateau-lake-louise"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://posthotel.com/stay/rooms"
+    }
+  },
+  "hi-lake-louise-alpine-centre": {
+    "facts": {
+      "name": "HI-Lake Louise Alpine Centre",
+      "area": "Lake Louise",
+      "type": "Hostel",
+      "address": "203 Village Road, Lake Louise, Alberta",
+      "description": "A year-round hostel at 203 Village Road in Lake Louise village, with shared rooms, private and family categories, communal kitchens and Bill Peyto\u2019s Caf\u00e9. The village, lakeshore and ski resort are separate locations; plan transfers for each outing.",
+      "overview": "HI Lake Louise offers both shared accommodation and private room categories. Check the exact bathroom description: an ensuite WC does not establish that the room has a private shower. Families should confirm bed layout, any loft access and the hostel\u2019s age rules before choosing a room. Communal kitchens, a lounge and equipment storage support a self-catering stay; a village address does not put the hostel at the lake or on the ski slopes.",
+      "highlights": [
+        "Shared and private room categories",
+        "Communal kitchens",
+        "Bill Peyto\u2019s Caf\u00e9",
+        "Fireplace lounge",
+        "Ski storage and waxing room",
+        "Family rooms: check age and bed requirements"
+      ],
+      "roomFeatures": [
+        "Shared 4\u20136-bed room categories",
+        "Private and family room categories",
+        "Some categories are labelled Ensuite WC: confirm shower arrangements",
+        "Confirm bed layout and access needs with the hostel",
+        "Lockers and luggage storage"
+      ],
+      "amenities": [
+        "Communal kitchens",
+        "Bill Peyto\u2019s Caf\u00e9",
+        "Fireplace lounge",
+        "Ski storage and waxing room",
+        "Laundry facilities: charges apply",
+        "WiFi and parking",
+        "Sauna: confirm availability"
+      ],
+      "policies": "The primary booker must be at least 18. Guests under 18 must travel with a parent or guardian; children 12 and under require a private room or privatized dorm. Pets are not accepted; the published terms except certified guide or service dogs. Direct bookings receive the member rate, with membership included. Cancellation rules depend on the booking channel and selected rate.",
+      "dining": "Bill Peyto\u2019s Caf\u00e9 is at the hostel, and shared kitchens support self-catering. Check current caf\u00e9 hours and what your selected booking includes.",
+      "facilityNote": "Confirm the precise room, bathroom, bed access and family eligibility before paying. Ask the hostel and transport operator about the current ski shuttle; do not assume it serves the lakeshore or Moraine Lake. The former Expedia property link returned an error on 14 December 2026. Search stays opens Lake Louise alternatives; use the official hostel site for this hostel\u2019s rooms.",
+      "image": "/images/hotels/hi-lake-louise-official-exterior-2026-10-28.webp",
+      "images": [
+        "/images/hotels/hi-lake-louise-official-exterior-2026-10-28.webp",
+        "/images/hotels/hi-lake-louise-official-lounge-2026-10-28.webp"
+      ],
+      "checkedOn": "2026-10-28",
+      "nearbyAttractions": [
+        "Lake Louise village",
+        "Lake Louise lakeshore: arrange onward transport",
+        "Lake Louise Ski Resort: confirm seasonal transport",
+        "Moraine Lake: seasonal access arrangements"
+      ],
+      "officialUrl": "https://hihostels.ca/en/hostels/hi-lake-louise",
+      "checkIn": "From 4:00 PM",
+      "checkOut": "Before 11:00 AM",
+      "coordinateStatus": "unavailable",
+      "coordinateNote": "No source-documented directory map point is published. Confirm the exact address and arrival directions directly.",
+      "lat": null,
+      "lng": null
+    },
+    "sources": [
+      {
+        "label": "Official property information",
+        "url": "https://hihostels.ca/en/hostels/hi-lake-louise"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": null,
+      "primaryUrl": null,
+      "alternatives": [
+        "lake-louise-inn",
+        "mountaineer-lodge",
+        "fairmont-chateau-lake-louise"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://hihostels.ca/en/hostels/hi-lake-louise"
+    }
+  },
+  "douglas-fir-resort": {
+    "facts": {
+      "name": "Douglas Fir Resort and Chalets",
+      "area": "Tunnel Mountain",
+      "type": "Resort",
+      "address": "525 Tunnel Mountain Drive, Banff, Alberta",
+      "description": "Condo-style accommodation on Tunnel Mountain Drive with studios, condos, lofts, A-frame chalets and specialty suites. Kitchens and fireplaces are central features, but layouts differ. The guest waterpark has a dated maintenance closure; confirm facility status before booking.",
+      "overview": "Choose the room category before comparing rates: a studio, loft, condo and A-frame chalet have different sleeping arrangements and access. The resort advertises kitchens, an indoor play area and a waterpark for registered guests. It is above Banff town on Tunnel Mountain Drive, rather than on Banff Avenue. Local Roam guest passes do not establish transport to every ski hill, Lake Louise or an airport.",
+      "highlights": [
+        "Studios, condos, lofts and chalets",
+        "Kitchens: check selected layout",
+        "Fireplace type varies by unit",
+        "Guest waterpark: check maintenance notice",
+        "Indoor play area",
+        "Banff local Roam guest passes"
+      ],
+      "roomFeatures": [
+        "Studios, condos, lofts, A-frame chalets and specialty suites",
+        "Kitchens: confirm equipment in the selected category",
+        "Wood, gas or electric fireplaces depending on category",
+        "Loft categories have an upper sleeping area: confirm stair access",
+        "WiFi",
+        "Playpens on request for children up to age 3; the FAQ says no cribs"
+      ],
+      "amenities": [
+        "Guest waterpark with two waterslides and wading pool: check closure notice",
+        "Indoor and outdoor hot tubs: confirm current access",
+        "Indoor play area",
+        "Fitness room: check with the front desk",
+        "Common barbecue area",
+        "Banff local Roam guest passes",
+        "Assigned underground parking for main-lodge units; confirm other unit parking",
+        "Limited dog-friendly outside condos: advance phone approval required"
+      ],
+      "policies": "Book dog-friendly condos by phone in advance; the official policy allows a maximum of two dogs in approved outside units, with charges and conditions. Ordinary online room inventory does not establish pet acceptance. Check the selected rate\u2019s deposit and cancellation terms. Children 17 and under must be supervised in the waterpark by an adult aged at least 18.",
+      "dining": "Use the kitchen in the selected unit for self-catering, and check which cooking equipment is included. The resort also lists common barbecue facilities; check seasonal availability and current restrictions.",
+      "facilityNote": "Checked 28 October 2026: the official waterpark page advertises a 26\u201330 October maintenance closure; Expedia identifies the closure year as 2026. Confirm reopening and which pools, hot tubs and slides are operating for your dates. The separate guest-pool FAQ also says closed. Published waterpark hours vary between official pages, so ask the resort for the current schedule.",
+      "image": "/images/hotels/douglas-fir-official-winter-exterior-2026-10-28.jpg",
+      "images": [
+        "/images/hotels/douglas-fir-official-winter-exterior-2026-10-28.jpg",
+        "/images/hotels/douglas-fir-official-room-2026-10-28.jpg"
+      ],
+      "checkedOn": "2026-10-28",
+      "nearbyAttractions": [
+        "Tunnel Mountain area",
+        "Banff town centre: local transport or drive",
+        "Hoodoos viewpoints: check route conditions"
+      ],
+      "officialUrl": "https://douglasfir.com/",
+      "checkIn": "From 4:00 PM",
+      "checkOut": "Before 11:00 AM",
+      "coordinateStatus": "unavailable",
+      "coordinateNote": "No source-documented directory map point is published. Confirm the exact address and arrival directions directly.",
+      "lat": null,
+      "lng": null,
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-Douglas-Fir-Resort-And-Chalets.h904421.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Official property information",
+        "url": "https://douglasfir.com/"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "904421",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-Douglas-Fir-Resort-And-Chalets.h904421.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://douglasfir.com/"
+    }
+  },
+  "stoneridge-mountain-resort": {
+    "facts": {
+      "name": "Stoneridge Mountain Resort",
+      "area": "Canmore",
+      "type": "Resort",
+      "address": "30 Lincoln Park, Canmore, Alberta",
+      "description": "A condo-style suite resort at 30 Lincoln Park in Canmore with one-, two- and three-bedroom categories. The operator lists kitchens, in-suite laundry, an outdoor heated pool, hot tub and outdoor dry sauna. Confirm the selected suite and current facility access.",
+      "overview": "Compare suite layouts and the beds, bathrooms, kitchen and laundry needed by your group. The advertised pool and hot tub are outdoors, and operation still requires a date-specific check. Canmore is a separate town base with its own outward and return journey to Banff-area ski resorts.",
+      "highlights": [
+        "Canmore suite resort",
+        "One-, two- and three-bedroom categories",
+        "Kitchens and in-suite laundry",
+        "Outdoor heated pool and hot tub",
+        "Outdoor dry sauna",
+        "Black Dog Caf\u00e9"
+      ],
+      "roomFeatures": [
+        "One-, two- and three-bedroom suite categories",
+        "Kitchens",
+        "In-suite washer and dryer",
+        "Living areas and fireplace",
+        "Balcony or patio: confirm category",
+        "Confirm exact beds and bathrooms"
+      ],
+      "amenities": [
+        "Outdoor heated pool and hot tub: check current operation",
+        "Outdoor dry sauna",
+        "Black Dog Caf\u00e9",
+        "Underground parking: confirm current terms",
+        "WiFi",
+        "Elevator access: confirm specific mobility requirements"
+      ],
+      "policies": "The official FAQ says pets are not permitted in suites. Discuss any assistance-animal or access requirement directly. Confirm parking, facility access and the selected rate's payment/cancellation terms.",
+      "dining": "The operator lists Black Dog Caf\u00e9 and suite kitchens. Check current caf\u00e9 hours and rate inclusions; meals are not assumed to be included.",
+      "facilityNote": "The official airport-transfer information points to a Coast Hotel stop rather than a reserved Stoneridge pickup. Confirm the final connection, resort transport and return. Outdoor pool, hot-tub and sauna listings do not guarantee operation in all weather.",
+      "image": "https://www.stoneridgeresort.ca/wp-content/uploads/2023/02/Stoneridge-Mountain-Resort_Exterior-1-1.jpg",
+      "images": [
+        "https://www.stoneridgeresort.ca/wp-content/uploads/2023/02/Stoneridge-Mountain-Resort_Exterior-1-1.jpg"
+      ],
+      "checkedOn": "2026-10-29",
+      "nearbyAttractions": [
+        "Canmore",
+        "Banff National Park: separate journey",
+        "Local outings: check the current route and access"
+      ],
+      "officialUrl": "https://www.stoneridgeresort.ca/amenities/",
+      "checkIn": "From 4 PM",
+      "checkOut": "Before 11 AM",
+      "coordinateStatus": "unavailable",
+      "coordinateNote": "No source-documented directory map point is published. Confirm the exact address and arrival directions directly.",
+      "lat": null,
+      "lng": null,
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Stoneridge-Mountain-Resort.h3762622.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Official suites and facilities",
+        "url": "https://www.stoneridgeresort.ca/amenities/"
+      },
+      {
+        "label": "Official address, transport and FAQ",
+        "url": "https://www.stoneridgeresort.ca/contact-us/"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "3762622",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Stoneridge-Mountain-Resort.h3762622.Hotel-Information",
+      "alternatives": [
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.stoneridgeresort.ca/amenities/"
+    }
+  },
+  "copperstone-resort": {
+    "facts": {
+      "name": "Copperstone Resort",
+      "area": "Bow Valley",
+      "type": "Resort",
+      "address": "250 2nd Avenue, Dead Man\u2019s Flats, Alberta",
+      "description": "Condo-style suites at 250 2nd Avenue in Dead Man\u2019s Flats, a separate hamlet outside Canmore. The operator lists one- and two-bedroom layouts with kitchens and in-suite laundry, plus an outdoor hot tub. The former Canmore riverside and indoor-pool claims were not substantiated.",
+      "overview": "Copperstone is a Dead Man\u2019s Flats base rather than a Canmore town-centre hotel. Compare the exact suite, kitchen, laundry, parking and bed arrangement for your party. The operator lists an outdoor hot tub and fitness facilities; do not infer an indoor swimming pool from the former record.",
+      "highlights": [
+        "Dead Man\u2019s Flats address",
+        "One- and two-bedroom suite categories",
+        "Kitchens",
+        "In-suite laundry",
+        "Outdoor hot tub",
+        "Arrange onward transport"
+      ],
+      "roomFeatures": [
+        "One- and two-bedroom suite categories",
+        "Kitchen and living area",
+        "Electric fireplace as listed by the operator",
+        "In-suite laundry",
+        "Sofa-bed arrangements: check selected suite"
+      ],
+      "amenities": [
+        "Outdoor hot tub: confirm current operation",
+        "Fitness centre",
+        "Outdoor barbecue area",
+        "Underground parking: confirm space and clearance",
+        "WiFi as listed by the operator"
+      ],
+      "policies": "Ask for the exact suite, current pet allocation and written terms. The official site promotes designated pet-friendly units and also marks some inventory No Pets Allowed. Confirm parking, arrival instructions, fees and cancellation for the booking.",
+      "dining": "The suite kitchens support self-catering. Confirm the actual equipment and obtain groceries for your stay; no property-wide restaurant or included breakfast is asserted.",
+      "facilityNote": "Corrected location: Dead Man\u2019s Flats, not downtown Canmore. The old retained Canmore map point is removed because it conflicts with the official address. No sourced replacement point or property shuttle is assumed; arrange the complete journey.",
+      "image": "https://d199a9u7yadple.cloudfront.net/copperstoneresort/index/bg-season-winter.1673284912376.jpg",
+      "images": [
+        "https://d199a9u7yadple.cloudfront.net/copperstoneresort/index/bg-season-winter.1673284912376.jpg"
+      ],
+      "checkedOn": "2026-10-29",
+      "nearbyAttractions": [
+        "Dead Man\u2019s Flats",
+        "Canmore: separate journey",
+        "Banff National Park: arrange onward transport"
+      ],
+      "officialUrl": "https://www.copperstoneresort.com/",
+      "coordinateStatus": "unavailable",
+      "coordinateNote": "No source-documented directory map point is published. Confirm the exact address and arrival directions directly.",
+      "lat": null,
+      "lng": null,
+      "expediaUrl": "https://www.expedia.ca/Dead-Mans-Flats-Hotels-Copperstone-Resort.h2236824.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Official address and suite facilities",
+        "url": "https://www.copperstoneresort.com/"
+      },
+      {
+        "label": "Official contact details",
+        "url": "https://www.copperstoneresort.com/contact-us"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "2236824",
+      "primaryUrl": "https://www.expedia.ca/Dead-Mans-Flats-Hotels-Copperstone-Resort.h2236824.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.copperstoneresort.com/"
+    }
+  },
+  "canmore-inn-suites": {
+    "facts": {
+      "name": "Canmore Inn & Suites",
+      "area": "Canmore",
+      "type": "Inn",
+      "address": "1402 Bow Valley Trail, Canmore, Alberta T1W 1N6",
+      "description": "A hotel at 1402 Bow Valley Trail in Canmore, with an indoor pool, waterslide and hot tub. Standard hotel rooms and larger railway-side suites have different sleeping arrangements. The suite kitchenettes are described with a mini-fridge, microwave and coffee maker; they are not verified full kitchens.",
+      "overview": "Canmore Inn gives a hotel-room alternative to a full-kitchen condo. Compare a Deluxe Queen or King room with the Family Suite\u2019s two kings, sofa bed and two bathrooms, or the Carriage Suite\u2019s connected bedrooms with four queens. The official suite descriptions list convenience-appliance kitchenettes, so a cooking-led stay should verify equipment before booking. Several larger categories are explicitly railway-side. The hotel\u2019s current home page limits included hot breakfast to its Bed & Breakfast rate; do not assume a provider rate includes it.",
+      "highlights": [
+        "1402 Bow Valley Trail, Canmore",
+        "Indoor pool, waterslide and hot tub",
+        "Railway-side suites: compare the room outlook",
+        "Family and connected Carriage suites have different layouts",
+        "Breakfast inclusion depends on the selected rate"
+      ],
+      "roomFeatures": [
+        "Deluxe Two Queen and Deluxe King with hide-a-bed categories",
+        "Family Suite Railway Side: two kings, sofa bed and two bathrooms",
+        "Carriage Suite Railway Side: connected bedrooms with four queens and two bathrooms",
+        "Suite kitchenettes list mini-fridge, microwave and coffee maker; no full kitchen established",
+        "Accessible Two Double Room lists lower beds and an accessible shower: confirm the exact features",
+        "Pet-Friendly Deluxe Two Queen is a separate allocated category"
+      ],
+      "amenities": [
+        "Indoor swimming pool with waterslide",
+        "Hot tub",
+        "Fitness room",
+        "On-site breakfast restaurant: inclusion depends on rate",
+        "Guest parking: confirm oversized-vehicle arrangements"
+      ],
+      "policies": "Reserve a designated pet-friendly room in advance. Confirm the required shower/access features, railway-side outlook, actual kitchenette equipment and the terms of the chosen rate.",
+      "dining": "Breakfast is served on site. The current official home page includes it with the direct Bed & Breakfast rate; compare the exact provider offer rather than treating breakfast as universal.",
+      "facilityNote": "The provider URL remains a Canmore destination search, not a property-specific booking. Official room pages distinguish railway-side suites and convenience-appliance kitchenettes. No fixed drive time, universal Canmore saving or pool-admission guarantee is assumed.",
+      "image": "https://www.explorecanmore.ca/content/uploads/atis/2026/06/6a0b75c16472fcb3229b992660a45082228e30e2-4000x2252-2-scaled.jpg",
+      "images": [
+        "https://www.explorecanmore.ca/content/uploads/atis/2026/06/6a0b75c16472fcb3229b992660a45082228e30e2-4000x2252-2-scaled.jpg"
+      ],
+      "checkedOn": "2026-10-29",
+      "nearbyAttractions": [
+        "Central Canmore shops and restaurants",
+        "Banff town: separate regional journey",
+        "Ski areas and lakes: arrange transport independently"
+      ],
+      "officialUrl": "https://www.canmoreinn.com/rooms/",
+      "coordinateStatus": "unavailable",
+      "coordinateNote": "No source-documented directory map point is published. Confirm the exact address and arrival directions directly.",
+      "lat": null,
+      "lng": null,
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Canmore-Inn-Suites.h27348412.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Official hotel rooms, railway-side suites and equipment",
+        "url": "https://www.canmoreinn.com/rooms/"
+      },
+      {
+        "label": "Official indoor pool, waterslide and facilities",
+        "url": "https://www.canmoreinn.com/amenities/"
+      },
+      {
+        "label": "Current official breakfast-rate and pet-room distinctions",
+        "url": "https://www.canmoreinn.com/"
+      },
+      {
+        "label": "Official destination-tourism address and property image",
+        "url": "https://www.explorecanmore.ca/listings/canmore-inn-suites-449/"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "27348412",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Canmore-Inn-Suites.h27348412.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.canmoreinn.com/rooms/"
+    }
+  },
+  "rundle-mountain-lodge": {
+    "facts": {
+      "name": "Rundle Mountain Lodge",
+      "area": "Canmore",
+      "type": "Lodge",
+      "address": "1723 Bow Valley Trail, Canmore, Alberta",
+      "description": "A Canmore lodge at 1723 Bow Valley Trail with standard rooms, selected kitchenette or cabin categories and a family condo. The official site lists an indoor pool and coin laundry. An in-room hot tub belongs to the Jacuzzi Suite category; it is not a verified shared outdoor hot tub.",
+      "overview": "Compare the room category as well as the total quote. A standard room includes a mini-fridge and coffee maker, while selected kitchenette rooms add cooking equipment; the appliances differ by category. The lodge advertises an indoor pool, WiFi, coin laundry and designated pet-friendly rooms. Canmore is a separate town from Banff, so confirm your ski transport and any pickup stop before booking.",
+      "highlights": [
+        "Canmore location",
+        "Indoor pool: confirm current availability",
+        "Kitchenette categories available",
+        "Family condo category",
+        "Coin laundry",
+        "Designated pet-friendly rooms: confirm first"
+      ],
+      "roomFeatures": [
+        "Standard queen and two-queen room categories",
+        "Mini-fridge and coffee maker",
+        "WiFi",
+        "Selected kitchenette categories: appliances vary",
+        "Jacuzzi Suite: in-room hot tub, not a shared facility",
+        "Family condo: separate bedroom and cooktop"
+      ],
+      "amenities": [
+        "Indoor pool: confirm current operating status",
+        "WiFi",
+        "Coin laundry",
+        "Outdoor picnic area",
+        "Designated pet-friendly rooms: charges and approval may apply"
+      ],
+      "policies": "Ask the lodge to approve a pet-friendly room before booking and confirm current charges. Confirm arrival hours, late-arrival arrangements, access needs and parking directly. Cancellation and payment conditions depend on the selected rate and booking channel.",
+      "dining": "For self-catering, book a category whose listed appliances meet your needs; some have only a cooktop and others list a stove and oven. Confirm current meal options and inclusions rather than assuming breakfast is provided.",
+      "facilityNote": "The official site lists an indoor pool and a Jacuzzi Suite with its own hot tub; it does not substantiate the former shared outdoor-hot-tub claim. Request the exact room layout, cooking equipment, pet acceptance and access arrangements. Property photos here are identified images from the official Travel Alberta listing; the lodge\u2019s own image server could not be fetched during this review.",
+      "image": "/images/hotels/rundle-mountain-travel-alberta-entrance-2026-10-28.jpg",
+      "images": [
+        "/images/hotels/rundle-mountain-travel-alberta-entrance-2026-10-28.jpg",
+        "/images/hotels/rundle-mountain-travel-alberta-courtyard-2026-10-28.jpg"
+      ],
+      "checkedOn": "2026-10-28",
+      "nearbyAttractions": [
+        "Canmore town centre",
+        "Banff National Park: arrange onward transport",
+        "Grassi Lakes: check current trail conditions"
+      ],
+      "officialUrl": "https://rundlemountain.com/",
+      "coordinateStatus": "unavailable",
+      "coordinateNote": "No source-documented directory map point is published. Confirm the exact address and arrival directions directly.",
+      "lat": null,
+      "lng": null,
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Rundle-Mountain-Lodge.h4371137.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Official property information",
+        "url": "https://rundlemountain.com/"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "4371137",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Rundle-Mountain-Lodge.h4371137.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://rundlemountain.com/"
+    }
+  },
+  "hi-castle-mountain-hostel": {
+    "facts": {
+      "name": "HI-Castle Mountain Hostel",
+      "area": "Castle Junction",
+      "type": "Hostel",
+      "address": "Highway 1A and Highway 93 South, Banff National Park, Alberta",
+      "description": "HI Castle Mountain Wilderness Hostel at Highway 1A and Highway 93 South offers a shared 14-bed room category, a communal kitchen and fireside lounge. It has a seasonal operating calendar with winter stays, rather than a summer-only schedule.",
+      "overview": "Choose this hostel for a shared wilderness-hostel stay and plan the practical details before arrival. The official page lists a kitchen, linens, barbecue and campfire facilities, with outdoor use subject to restrictions. Ask directly about water, bathing, connectivity, group eligibility and the full transport arrangement.",
+      "highlights": [
+        "Shared 14-bed room category",
+        "Communal kitchen",
+        "Wood-stove lounge",
+        "Castle Junction road location",
+        "Seasonal calendar includes winter stays",
+        "Fixed check-in windows; confirm arrival"
+      ],
+      "roomFeatures": [
+        "Shared 14-bed room category",
+        "Linens listed by the operator",
+        "Confirm bathing and access arrangements",
+        "Confirm connectivity and group booking requirements"
+      ],
+      "amenities": [
+        "Communal kitchen",
+        "Fireside lounge",
+        "Barbecue and campfire facilities: subject to current restrictions",
+        "Tourist information"
+      ],
+      "policies": "HI says arrivals outside the published check-in hours cannot be accommodated. Confirm family/group booking, animal policy, access needs and cancellation directly. Check the wilderness calendar for the exact date rather than assuming continuous operation.",
+      "dining": "Plan self-catering with the communal kitchen and bring the food you need. Confirm current food supplies and opening hours in the surrounding area rather than relying on an on-site restaurant.",
+      "facilityNote": "Checked 29 October 2026: HI's calendar lists a seasonal closure from 12 October through 5 November 2026, followed by date-specific winter opening patterns. This does not establish a completed reopening or availability. The former 36-room/bed and summer-only claims were removed.",
+      "image": "https://images.trvl-media.com/lodging/11000000/10080000/10071500/10071430/b4b1e8e3.jpg?impolicy=resizecrop&rw=297&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/11000000/10080000/10071500/10071430/b4b1e8e3.jpg?impolicy=resizecrop&rw=297&ra=fit"
+      ],
+      "checkedOn": "2026-10-29",
+      "nearbyAttractions": [
+        "Castle Junction",
+        "Banff and Lake Louise: separate journeys",
+        "Bow Valley Parkway: check access"
+      ],
+      "officialUrl": "https://hihostels.ca/en/hostels/hi-castle-mountain",
+      "checkIn": "May\u2013September: 5\u201310 PM; October\u2013April: 5\u20139 PM",
+      "checkOut": "10 AM",
+      "coordinateStatus": "unavailable",
+      "coordinateNote": "No source-documented directory map point is published. Confirm the exact address and arrival directions directly.",
+      "lat": null,
+      "lng": null,
+      "expediaUrl": "https://www.expedia.ca/Castle-Junction-Hotels-HI-Castle-Mountain-Hostel.h10071430.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Official hostel information",
+        "url": "https://hihostels.ca/en/hostels/hi-castle-mountain"
+      },
+      {
+        "label": "HI wilderness operating calendar",
+        "url": "https://hihostels.ca/en/wilderness/calendar"
+      },
+      {
+        "label": "Named hostel listing and exterior gallery",
+        "url": "https://www.expedia.ca/Castle-Junction-Hotels-HI-Castle-Mountain-Hostel.h10071430.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "10071430",
+      "primaryUrl": "https://www.expedia.ca/Castle-Junction-Hotels-HI-Castle-Mountain-Hostel.h10071430.Hotel-Information",
+      "alternatives": [
+        "castle-mountain-chalets",
+        "baker-creek-by-basecamp",
+        "lake-louise-inn"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://hihostels.ca/en/hostels/hi-castle-mountain"
+    }
+  },
+  "cathedral-mountain-lodge": {
+    "facts": {
+      "name": "Cathedral Mountain Lodge",
+      "area": "Yoho National Park",
+      "type": "Lodge",
+      "address": "1 Yoho Valley Road, Field, British Columbia",
+      "description": "A summer-season log-cabin lodge at 1 Yoho Valley Road near Field in Yoho National Park, British Columbia. It is separate from Lake Louise village and the ski resort. Cabin types, loft access and family eligibility vary; the lodge is not a year-round winter base.",
+      "overview": "The operator lists Premier Cabins, Premier Cabins with Lofts, and Cathedral King and Twin Cabins. Its FAQ describes a late-May to early-October season. Plan the stay around the booked operating dates, cabin layout, meals and road transport rather than a generic Lake Louise hotel label.",
+      "highlights": [
+        "Yoho National Park, BC",
+        "Summer seasonal operation",
+        "Log-cabin categories",
+        "Selected ladder-loft cabins",
+        "Riverside Dining Room",
+        "No regular lodge shuttle"
+      ],
+      "roomFeatures": [
+        "Premier, Premier Loft, Cathedral King and Cathedral Twin categories",
+        "Fireplace and bathroom equipment: confirm category",
+        "Premier Loft has pine-ladder access",
+        "Confirm bed arrangement and child eligibility",
+        "WiFi is listed; cell service varies"
+      ],
+      "amenities": [
+        "Riverside Dining Room",
+        "Lodge-guest breakfast as listed by the operator",
+        "WiFi as advertised",
+        "Cabin and riverside common areas"
+      ],
+      "policies": "The official FAQ says the lodge is no longer pet-friendly. It identifies Premier Loft cabins for families with children aged eight or older; confirm the party and category before booking. Check seasonal dates and the selected rate's cancellation terms.",
+      "dining": "The Riverside Dining Room is in the main lodge and dinner requires a reservation. The FAQ lists breakfast for lodge guests. Confirm the meals and package inclusions for your selected stay.",
+      "facilityNote": "Summer seasonal property: the official FAQ lists late May to early October, rather than a winter operating season. It says there is no regular shuttle to/from the lodge. Seasonal sister-property canoe/shuttle arrangements are separate, conditional benefits, not a lodge transfer.",
+      "image": "https://www.cathedralmountainlodge.com/wp-content/uploads/2025/07/CML-Gallery-Home-428x241.webp",
+      "images": [
+        "https://www.cathedralmountainlodge.com/wp-content/uploads/2025/07/CML-Gallery-Home-428x241.webp"
+      ],
+      "checkedOn": "2026-10-29",
+      "nearbyAttractions": [
+        "Field and Yoho National Park",
+        "Lake Louise: separate journey across the provincial border",
+        "Seasonal sightseeing: check roads and operating dates"
+      ],
+      "officialUrl": "https://www.cathedralmountainlodge.com/frequently-asked-questions/",
+      "checkIn": "From 4 PM",
+      "checkOut": "Before 11 AM",
+      "coordinateStatus": "unavailable",
+      "coordinateNote": "No source-documented directory map point is published. Confirm the exact address and arrival directions directly.",
+      "lat": null,
+      "lng": null
+    },
+    "sources": [
+      {
+        "label": "Official seasons, transport and eligibility FAQ",
+        "url": "https://www.cathedralmountainlodge.com/frequently-asked-questions/"
+      },
+      {
+        "label": "Official cabin categories",
+        "url": "https://www.cathedralmountainlodge.com/accommodation/"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": null,
+      "primaryUrl": null,
+      "alternatives": [
+        "emerald-lake-lodge",
+        "lake-louise-inn",
+        "baker-creek-by-basecamp"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://www.cathedralmountainlodge.com/frequently-asked-questions/"
+    }
+  },
+  "best-western-banff": {
+    "facts": {
+      "name": "Best Western Plus Banff International Lodge",
+      "area": "Downtown Banff",
+      "type": "Hotel",
+      "address": "453 Marten Street, Banff, AB, T1L 1E6",
+      "description": "A Marten Street hotel close to the Banff Avenue town centre. Queen, king and two-queen categories make it a practical starting point for comparing conventional hotel rooms.",
+      "overview": "A Marten Street hotel close to the Banff Avenue town centre. Queen, king and two-queen categories make it a practical starting point for comparing conventional hotel rooms. Refrigerator and microwave categories are different from a suite with a full kitchen. Match the selected beds and bathroom to your party, then check the current renovation notice and which shared facilities are operating.",
+      "highlights": [],
+      "roomFeatures": [
+        "Standard Room, 2 Queen Beds, Non Smoking, Refrigerator & Microwave",
+        "King Room",
+        "Standard Room, 1 Queen Bed, Non Smoking, Refrigerator & Microwave",
+        "Standard Room, 1 King Bed, Non Smoking, Refrigerator & Microwave"
+      ],
+      "amenities": [
+        "Indoor pool",
+        "Housekeeping",
+        "Air conditioning",
+        "Refrigerator",
+        "Free WiFi in public areas"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Expedia displays an October\u2013May renovation notice. Confirm affected areas and the actual dates before relying on the pool or other facilities.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/7000000/6910000/6908800/6908788/9924c82d.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/7000000/6910000/6908800/6908788/9924c82d.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-Best-Western-Plus-Siding-29-Lodge.h6908788.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.bestwestern.com/en_US/book/hotels-in-banff/best-western-plus-banff-international-lodge/propertyCode.61028.html"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Banff-Hotels-Best-Western-Plus-Siding-29-Lodge.h6908788.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "6908788",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-Best-Western-Plus-Siding-29-Lodge.h6908788.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.bestwestern.com/en_US/book/hotels-in-banff/best-western-plus-banff-international-lodge/propertyCode.61028.html"
+    }
+  },
+  "banff-inn": {
+    "facts": {
+      "name": "Banff Inn",
+      "area": "Downtown Banff",
+      "type": "Inn",
+      "address": "501 Banff Ave, Banff, AB, T1L1A9",
+      "description": "A Banff Avenue hotel with conventional double, king and two-queen rooms. It suits travellers who want a hotel base along the main avenue rather than a self-catering condo.",
+      "overview": "A Banff Avenue hotel with conventional double, king and two-queen rooms. It suits travellers who want a hotel base along the main avenue rather than a self-catering condo. Compare the standard, deluxe and premium room descriptions carefully; extra floor space does not establish a separate bedroom or kitchen. The operator lists a hot tub, sauna and steam room. Confirm current operation and arrange airport or ski transport separately.",
+      "highlights": [],
+      "roomFeatures": [
+        "Standard Room, 2 Double Beds",
+        "Deluxe Room, 1 King Bed",
+        "Deluxe Room, 2 Queen Beds",
+        "Premium Room, 2 Queen Beds"
+      ],
+      "amenities": [
+        "Hot tub on site",
+        "Bar and lounge",
+        "Restaurant",
+        "Extra beds",
+        "Electric vehicle charging point"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Use 501 Banff Avenue for arrival. Check room access, parking and the rate\u2019s breakfast and cancellation terms.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/1000000/930000/921300/921232/d5ac9789.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/1000000/930000/921300/921232/d5ac9789.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-Banff-Inn.h921232.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://banffinn.com/rooms/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Banff-Hotels-Banff-Inn.h921232.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "921232",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-Banff-Inn.h921232.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://banffinn.com/rooms/"
+    }
+  },
+  "dorothy-motel": {
+    "facts": {
+      "name": "The Dorothy Motel",
+      "area": "Downtown Banff",
+      "type": "Motel",
+      "address": "250 Marmot Crescent, Banff, Alberta",
+      "description": "The Dorothy is a motel at 250 Marmot Crescent, near the Banff Avenue approach to town. Its king and two-queen categories offer a simpler stay with in-room snack-making equipment.",
+      "overview": "The Dorothy is a motel at 250 Marmot Crescent, near the Banff Avenue approach to town. Its king and two-queen categories offer a simpler stay with in-room snack-making equipment. Choose the bed layout before comparing rates. A mini-fridge and microwave do not make a full kitchen. The operator describes guest access to Hotel Canoe & Suites\u2019 rooftop hot pools; that is a separate property, so check the journey and access arrangements.",
+      "highlights": [],
+      "roomFeatures": [
+        "Superior Hotel Room With 2 Queens (bh2q)",
+        "Superior Room, 2 Queen Beds",
+        "Superior Room, 1 King Bed",
+        "Superior Hotel Room With King Bed (bhk)"
+      ],
+      "amenities": [
+        "Housekeeping",
+        "Air conditioning",
+        "Self-parking included",
+        "Refrigerator",
+        "Free WiFi in public areas"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Confirm check-in instructions and the location of any shared facilities. The former Marten Street address is not used here.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/4000000/3750000/3743300/3743231/da45e645_edited_ea2d.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/4000000/3750000/3743300/3743231/da45e645_edited_ea2d.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-The-Dorothy-Motel.h3743231.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://dorothymotel.com/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Banff-Hotels-The-Dorothy-Motel.h3743231.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "3743231",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-The-Dorothy-Motel.h3743231.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://dorothymotel.com/"
+    }
+  },
+  "red-carpet-inn": {
+    "facts": {
+      "name": "Red Carpet Inn",
+      "area": "Downtown Banff",
+      "type": "Inn",
+      "address": "425 Banff Ave, Banff, AB, T1L1B6",
+      "description": "Red Carpet Inn is a Banff Avenue hotel offering standard and superior king or two-queen room categories. It is useful for a town stay with restaurants and shops along the avenue.",
+      "overview": "Red Carpet Inn is a Banff Avenue hotel offering standard and superior king or two-queen room categories. It is useful for a town stay with restaurants and shops along the avenue. Compare the precise room, bed arrangement and included equipment rather than treating superior as a guaranteed view or kitchen. The current listing includes a hot tub; confirm its operation and arrange meals and regional transport independently.",
+      "highlights": [],
+      "roomFeatures": [
+        "Standard Room, 1 King Bed",
+        "Standard Room, 2 Queen Beds",
+        "Superior Room, 2 Queen Beds",
+        "Standard Room 2 Queens (jst2q)"
+      ],
+      "amenities": [
+        "Hot tub on site",
+        "Extra beds",
+        "Housekeeping",
+        "Air conditioning",
+        "Self-parking included"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "The address is 425 Banff Avenue. Read parking, pet eligibility and cancellation rules for the room actually offered.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/2000000/1120000/1115300/1115246/0caccfc8.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/2000000/1120000/1115300/1115246/0caccfc8.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-Red-Carpet-Inn.h1115246.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://banffredcarpet.com/rooms/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Banff-Hotels-Red-Carpet-Inn.h1115246.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "1115246",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-Red-Carpet-Inn.h1115246.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://banffredcarpet.com/rooms/"
+    }
+  },
+  "kenrick-hotel": {
+    "facts": {
+      "name": "The Kenrick Hotel",
+      "area": "Downtown Banff",
+      "type": "Hotel",
+      "address": "419 Banff Ave, Banff, AB, T1L 1A7",
+      "description": "The Kenrick is the reimagined High Country Inn at 419 Banff Avenue. Ground-floor and mountain-view room categories provide different stays; a view must be named in the booked room.",
+      "overview": "The Kenrick is the reimagined High Country Inn at 419 Banff Avenue. Ground-floor and mountain-view room categories provide different stays; a view must be named in the booked room. Compare standard two-queen rooms with the superior and premium categories and any larger suite. The operator\u2019s Nora Pool and The Fat Ox dining are separate decisions from the bed layout. Check current facility access, restaurant reservations and selected rate inclusions.",
+      "highlights": [],
+      "roomFeatures": [
+        "Standard Room, 2 Queen Beds, Ground Floor",
+        "Superior Room, 1 King Bed, Mountain View",
+        "Superior Room, 2 Queen Beds, Mountain View",
+        "Premium Room, 1 King Bed, Mountain View"
+      ],
+      "amenities": [
+        "Indoor pool",
+        "Restaurant",
+        "Housekeeping",
+        "Air conditioning",
+        "Self-parking included"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "This is 419 Banff Avenue, not the King Edward Hotel\u2019s 137 Banff Avenue address. Confirm the exact category and full quote.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/1000000/800000/794000/793902/5fcaacb5.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/1000000/800000/794000/793902/5fcaacb5.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-The-Kenrick-Hotel.h793902.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://thekenrickhotel.com/stay/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Banff-Hotels-The-Kenrick-Hotel.h793902.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "793902",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-The-Kenrick-Hotel.h793902.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://thekenrickhotel.com/stay/"
+    }
+  },
+  "king-edward-hotel": {
+    "facts": {
+      "name": "King Edward Hotel",
+      "area": "Downtown Banff",
+      "type": "Hotel",
+      "address": "137 Banff Ave, Banff, AB, T1L1A6",
+      "description": "A historic downtown hotel at 137 Banff Avenue. The operator publishes twin, queen and deluxe king room choices for travellers who want a central room rather than a resort complex.",
+      "overview": "A historic downtown hotel at 137 Banff Avenue. The operator publishes twin, queen and deluxe king room choices for travellers who want a central room rather than a resort complex. The official site explicitly says the historic building has no air conditioning. Discuss stairs and required access features directly, and check the allocated room rather than assuming a historic hotel has modern resort facilities. Compare the nearby alternatives below if the named hotel has no suitable rooms.",
+      "highlights": [],
+      "roomFeatures": [],
+      "amenities": [
+        "Housekeeping",
+        "Parking available",
+        "Free WiFi in public areas",
+        "Bathtub",
+        "Pet-friendly"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "No bookable Expedia room offer was verified in the sampled date checks. The official hotel link and clearly named alternatives are provided separately.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/3000000/2900000/2900000/2899948/fc34ee3c.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/3000000/2900000/2900000/2899948/fc34ee3c.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-King-Edward-Hotel.h2899948.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.kingedwardhotel-banff.com/rooms"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Banff-Hotels-King-Edward-Hotel.h2899948.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "2899948",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-King-Edward-Hotel.h2899948.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://www.kingedwardhotel-banff.com/rooms"
+    }
+  },
+  "johnston-canyon-lodge": {
+    "facts": {
+      "name": "Johnston Canyon Lodge and Bungalows",
+      "area": "Bow Valley",
+      "type": "Lodge",
+      "address": "Hwy 1A, Box 875, 25km west of Banff, Johnston Canyon, AB, T1L1A9",
+      "description": "Seasonal cabins and bungalows beside Johnston Canyon on the Bow Valley Parkway. This is a summer accommodation choice, separate from whether the canyon trail itself is open in winter.",
+      "overview": "Seasonal cabins and bungalows beside Johnston Canyon on the Bow Valley Parkway. This is a summer accommodation choice, separate from whether the canyon trail itself is open in winter. The operator distinguishes studios, cottages, family layouts and larger bungalows. Some have kitchenettes or a full kitchen; fireplace type, stairs and sleeping arrangements vary. Compare the actual category and plan groceries, meals and transport for a Parkway stay.",
+      "highlights": [],
+      "roomFeatures": [
+        "Studio, 1 Queen Bed",
+        "Standard Cabin, 1 Queen Bed, Terrace",
+        "Classic Cottage, 1 Queen Bed, Terrace",
+        "Family Cabin, Multiple Beds"
+      ],
+      "amenities": [
+        "Bistro",
+        "Deck or patio",
+        "Barbecue grill",
+        "Full breakfast for a fee",
+        "Self-parking included"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "The lodge operates from May to early October and closes for winter. A June 2027 room offer was verified; that does not establish winter accommodation.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/3000000/2180000/2178100/2178026/b302e452.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/3000000/2180000/2178100/2178026/b302e452.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Johnston-Canyon-Hotels-Johnston-Canyon-Resort.h2178026.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://johnstoncanyon.com/accommodation/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Johnston-Canyon-Hotels-Johnston-Canyon-Resort.h2178026.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "2178026",
+      "primaryUrl": "https://www.expedia.ca/Johnston-Canyon-Hotels-Johnston-Canyon-Resort.h2178026.Hotel-Information",
+      "alternatives": [
+        "castle-mountain-chalets",
+        "baker-creek-by-basecamp",
+        "lake-louise-inn"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://johnstoncanyon.com/accommodation/"
+    }
+  },
+  "everwild-canmore": {
+    "facts": {
+      "name": "Everwild Canmore Hotel",
+      "area": "Canmore",
+      "type": "Hotel",
+      "address": "1 Silvertip Trail, Canmore, AB, T1W 2Z7",
+      "description": "Everwild Canmore Hotel is at 1 Silvertip Trail. Its king, two-queen and suite categories offer a hotel base near Canmore, with spa visits treated as a separate booking decision.",
+      "overview": "Everwild Canmore Hotel is at 1 Silvertip Trail. Its king, two-queen and suite categories offer a hotel base near Canmore, with spa visits treated as a separate booking decision. The current merchant categories explicitly include room-only and spa-not-included rates. A hotel reservation does not automatically include the Nordic thermal experience, a massage or every shared facility. Select the actual beds and pet category, then compare any spa package separately.",
+      "highlights": [],
+      "roomFeatures": [
+        "Double Queen Room (No Pets, Spa Not Included)",
+        "King Room (No Pets, Spa Not Included)",
+        "King Suite Pet Friendly (room Only Rate)",
+        "Double Queen Room (Pet Friendly, Spa Not Included)"
+      ],
+      "amenities": [
+        "Hot tub on site",
+        "Bistro",
+        "Air conditioning",
+        "Cooked-to-order breakfast for a fee",
+        "Free WiFi in public areas"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Use 1 Silvertip Trail for arrival. Spa admission, treatment reservations and room charges must be checked separately.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/1000000/120000/117500/117479/28592cbc.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/1000000/120000/117500/117479/28592cbc.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Everwild-Canmore-Hotel.h117479.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.stayeverwild.com/canmore/stay/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Everwild-Canmore-Hotel.h117479.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "117479",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Everwild-Canmore-Hotel.h117479.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.stayeverwild.com/canmore/stay/"
+    }
+  },
+  "mystic-springs-chalets": {
+    "facts": {
+      "name": "Mystic Springs Chalets & Hot Pools",
+      "area": "Canmore",
+      "type": "Chalets",
+      "address": "140 Kananaskis Way, Canmore, AB, T1W2X2",
+      "description": "Mystic Springs is a chalet-condominium complex at 140 Kananaskis Way in Canmore. Compare the individual unit and its manager rather than assuming every booking has identical equipment and services.",
+      "overview": "Mystic Springs is a chalet-condominium complex at 140 Kananaskis Way in Canmore. Compare the individual unit and its manager rather than assuming every booking has identical equipment and services. The named Expedia listing did not return room offers in the sampled check. If booking an independently managed chalet, confirm its bedrooms, stairs, kitchen equipment, check-in contact and access to the shared pool or hot tub. The alternatives below are separate, currently bookable properties.",
+      "highlights": [],
+      "roomFeatures": [],
+      "amenities": [
+        "Hot tub on site",
+        "Outdoor pool",
+        "Patio",
+        "Arcade/game room",
+        "Air conditioning"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Building facilities and an individual unit\u2019s access are different questions. Confirm them with the actual booking manager.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/1000000/920000/913100/913099/ffaa4c1d.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/1000000/920000/913100/913099/ffaa4c1d.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Mystic-Springs-Chalets-Hot-Pools.h913099.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://canmoreproperties.ca/buildings/mystic-springs-canmore/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Mystic-Springs-Chalets-Hot-Pools.h913099.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "913099",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Mystic-Springs-Chalets-Hot-Pools.h913099.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://canmoreproperties.ca/buildings/mystic-springs-canmore/"
+    }
+  },
+  "banff-centre-hotel": {
+    "facts": {
+      "name": "Banff Centre for Arts and Creativity",
+      "area": "Downtown Banff",
+      "type": "Hotel",
+      "address": "107 Tunnel Mountain Dr, Banff, AB, T1L 1H5",
+      "description": "Banff Centre\u2019s accommodation is on its arts campus above town, with Lloyd Hall and the Professional Development Centre identified in its hotel information. It is a campus stay, not a Banff Avenue hotel.",
+      "overview": "Banff Centre\u2019s accommodation is on its arts campus above town, with Lloyd Hall and the Professional Development Centre identified in its hotel information. It is a campus stay, not a Banff Avenue hotel. Confirm which building and room you are reserving, the reception point and the route to performances, dining or fitness facilities. Work out the full journey back from town and any separate airport transfer. If campus inventory does not suit your dates, compare the named town hotels below.",
+      "highlights": [],
+      "roomFeatures": [],
+      "amenities": [
+        "Hot tub on site",
+        "Bar and lounge",
+        "Indoor pool",
+        "Bistro",
+        "Buffet breakfast for a fee"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "The current Expedia property identity is Banff Centre for Arts and Creativity. Campus facilities and programmes are not automatic booking inclusions.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/134000000/133870000/133866300/133866205/53ee99e5.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/134000000/133870000/133866300/133866205/53ee99e5.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-Banff-Centre-For-Arts-And-Creativity.h133866205.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.banffcentre.ca/stay-banff-centre"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Banff-Hotels-Banff-Centre-For-Arts-And-Creativity.h133866205.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "133866205",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-Banff-Centre-For-Arts-And-Creativity.h133866205.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://www.banffcentre.ca/stay-banff-centre"
+    }
+  },
+  "banff-beaver-cabins": {
+    "facts": {
+      "name": "Banff Beaver Cabins",
+      "area": "Downtown Banff",
+      "type": "Chalets",
+      "address": "220 Beaver Street, Banff, Alberta",
+      "description": "Garden-style cabins and suites in downtown Banff, one block from the main street. The operator describes furnished one- and two-bedroom choices with private bathrooms and kitchenettes.",
+      "overview": "Garden-style cabins and suites in downtown Banff, one block from the main street. The operator describes furnished one- and two-bedroom choices with private bathrooms and kitchenettes. Choose a particular named cabin or suite, then check the beds, cooking equipment and living space; those features vary. Book the cabins through the official operator when available. The hotel alternatives below are separately named properties, useful when you need a different room layout or dates.",
+      "highlights": [],
+      "roomFeatures": [
+        "Named one- and two-bedroom cabins and suites",
+        "Private bathrooms",
+        "Kitchenette equipment: confirm the named unit"
+      ],
+      "amenities": [],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "No matching bookable Expedia property was verified. The official cabin booking route is kept separate from affiliate hotel alternatives.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://www.banffbeavercabins.com/wp-content/uploads/2014/03/fox_cabin.jpg",
+      "images": [
+        "https://www.banffbeavercabins.com/wp-content/uploads/2014/03/fox_cabin.jpg"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.banffbeavercabins.com/cabins/"
+      },
+      {
+        "label": "Official accommodation and reservations",
+        "url": "https://www.banffbeavercabins.com/availability-reservations/"
+      },
+      {
+        "label": "Official cabin location and address",
+        "url": "https://www.banffbeavercabins.com/location/"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": null,
+      "primaryUrl": null,
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://www.banffbeavercabins.com/cabins/"
+    }
+  },
+  "basecamp-suites-banff": {
+    "facts": {
+      "name": "Basecamp Suites Banff",
+      "area": "Downtown Banff",
+      "type": "Hotel",
+      "address": "101, 316 Marten St, Banff, AB, T1L 1E6",
+      "description": "Apartment-style suites at 101, 316 Marten Street in central Banff. One-, two- and larger-bedroom categories suit travellers comparing separate sleeping space and cooking facilities.",
+      "overview": "Apartment-style suites at 101, 316 Marten Street in central Banff. One-, two- and larger-bedroom categories suit travellers comparing separate sleeping space and cooking facilities. Check the actual bedroom count, bathrooms and sofa-bed arrangement rather than relying on a maximum-guest label. The operator lists full kitchens and rooftop hot tubs; it also publishes weather and cleaning restrictions for the tubs. Connected parkade parking is separately operated and subject to availability.",
+      "highlights": [],
+      "roomFeatures": [
+        "Apartment, 1 Bedroom",
+        "Apartment, 2 Bedrooms"
+      ],
+      "amenities": [
+        "Kitchen",
+        "Air conditioning",
+        "Refrigerator",
+        "Self-parking available",
+        "Free WiFi in public areas"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Hot tubs can close for cleaning or extreme cold. Confirm parking arrangements, vehicle clearance and your selected suite\u2019s access.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/75000000/74890000/74883800/74883714/fd918176.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/75000000/74890000/74883800/74883714/fd918176.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-Basecamp-Suites-Banff.h74883714.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.basecampresorts.com/banffsuites/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Banff-Hotels-Basecamp-Suites-Banff.h74883714.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "74883714",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-Basecamp-Suites-Banff.h74883714.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.basecampresorts.com/banffsuites/"
+    }
+  },
+  "elkhorn-lodge": {
+    "facts": {
+      "name": "Elkhorn Lodge",
+      "area": "Downtown Banff",
+      "type": "Lodge",
+      "address": "124 Spray Avenue, Banff, Alberta",
+      "description": "A small lodge and cabin accommodation option on Spray Avenue, south of the Bow River. Compare the room or cabin itself rather than assuming a large hotel\u2019s facilities or reception service.",
+      "overview": "A small lodge and cabin accommodation option on Spray Avenue, south of the Bow River. Compare the room or cabin itself rather than assuming a large hotel\u2019s facilities or reception service. Use the official operator to check the named unit, beds, bathroom, cooking equipment and arrival arrangements. The town-centre crossing and full return journey matter when choosing this side of Banff. If the lodge cannot accommodate your dates, the clearly labelled hotel alternatives below have separate booking links.",
+      "highlights": [],
+      "roomFeatures": [
+        "Cabin and lodge-room choices: confirm the actual unit"
+      ],
+      "amenities": [],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "The verified lodge address is 124 Spray Avenue. No matching bookable Expedia listing was verified in this review.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://imagedelivery.net/hhccmJNm2MEzUoqzHnAo9g/da4118fc-88e7-4054-1c92-a1b3057cb100/w=9999",
+      "images": [
+        "https://imagedelivery.net/hhccmJNm2MEzUoqzHnAo9g/da4118fc-88e7-4054-1c92-a1b3057cb100/w=9999"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.elkhornlodgebanff.com/"
+      },
+      {
+        "label": "Official accommodation and reservations",
+        "url": "https://www.banff.ca/485/Elkhorn-Lodge"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": null,
+      "primaryUrl": null,
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://www.elkhornlodgebanff.com/"
+    }
+  },
+  "banff-international-hostel": {
+    "facts": {
+      "name": "Banff International Hostel",
+      "area": "Downtown Banff",
+      "type": "Hostel",
+      "address": "449 Banff Ave, Banff, AB, T1L 1A6",
+      "description": "A hostel at 449 Banff Avenue with shared dorm beds and selected private accommodation. A dorm-bed booking and a private studio are different products, even when they appear on the same provider page.",
+      "overview": "A hostel at 449 Banff Avenue with shared dorm beds and selected private accommodation. A dorm-bed booking and a private studio are different products, even when they appear on the same provider page. Read the exact occupancy and bathroom description before choosing. The operator describes dorm lockers, mini-fridges and bathrooms within the room; sharing arrangements still depend on the selected category. Confirm age rules, linen, check-in and storage with the hostel rather than applying another hostel\u2019s policies.",
+      "highlights": [],
+      "roomFeatures": [
+        "Economy Studio Suite",
+        "1 bed in a 6-9 co-ed dorm room",
+        "Bed in a 4 bed co-ed dorm room",
+        "Bed in a female 4-6 dorm room"
+      ],
+      "amenities": [
+        "Arcade/game room",
+        "Kitchenette",
+        "Barbecue grill",
+        "Housekeeping",
+        "Self-parking included"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Book the number of individual beds or the private room actually required. Check co-ed and female-dorm labels before paying.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/7000000/6290000/6282800/6282725/ce8525f7.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/7000000/6290000/6282800/6282725/ce8525f7.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Banff-Hotels-Banff-International-Hostel.h6282725.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.banffinternationalhostel.com/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Banff-Hotels-Banff-International-Hostel.h6282725.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "6282725",
+      "primaryUrl": "https://www.expedia.ca/Banff-Hotels-Banff-International-Hostel.h6282725.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.banffinternationalhostel.com/"
+    }
+  },
+  "rundle-chalets": {
+    "facts": {
+      "name": "Rundle Chalets",
+      "area": "Downtown Banff",
+      "type": "Chalets",
+      "address": "1100 Harvie Heights Road, Harvie Heights, AB, T1W2W2",
+      "description": "Rundle Chalets is in Harvie Heights between Canmore and the Banff park entrance. It offers a cabin-style base outside both town centres, with cooking facilities depending on the chosen category.",
+      "overview": "Rundle Chalets is in Harvie Heights between Canmore and the Banff park entrance. It offers a cabin-style base outside both town centres, with cooking facilities depending on the chosen category. Compare the actual cabin\u2019s beds, kitchen equipment, bathroom and outdoor access. A scenic setting does not establish walking access to restaurants or an activity pickup. Plan groceries and the full outward and return journey before choosing a cabin, then match the exact property address on the booking.",
+      "highlights": [],
+      "roomFeatures": [
+        "Basic Cabin (Standard Studio Cabin)",
+        "Cabin, 1 Bedroom, Mountain View",
+        "Cabin, 2 Bedrooms"
+      ],
+      "amenities": [
+        "Room service",
+        "Kitchenette",
+        "Barbecue grill",
+        "Self-parking included",
+        "Refrigerator"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "This is Rundle Chalets in Harvie Heights, separate from Rundle Mountain Lodge on Bow Valley Trail in Canmore.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/5000000/4320000/4316300/4316261/9015d5a2.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/5000000/4320000/4316300/4316261/9015d5a2.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Harvie-Heights-Hotels-Rundle-Chalets.h4316261.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://koon.ca/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Harvie-Heights-Hotels-Rundle-Chalets.h4316261.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "4316261",
+      "primaryUrl": "https://www.expedia.ca/Harvie-Heights-Hotels-Rundle-Chalets.h4316261.Hotel-Information",
+      "alternatives": [
+        "moose-hotel-suites",
+        "tunnel-mountain-resort",
+        "canalta-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://koon.ca/"
+    }
+  },
+  "rocky-mountain-ski-lodge": {
+    "facts": {
+      "name": "Rocky Mountain Ski Lodge",
+      "area": "Canmore",
+      "type": "Lodge",
+      "address": "1711 Bow Valley Trail, Canmore, AB, T1W 1L7",
+      "description": "A Bow Valley Trail property with standard hotel rooms, kitchen-equipped rooms, apartments and cottages. It suits travellers who want to compare a simple room with a self-catering layout.",
+      "overview": "A Bow Valley Trail property with standard hotel rooms, kitchen-equipped rooms, apartments and cottages. It suits travellers who want to compare a simple room with a self-catering layout. The official room guide distinguishes a studio, one-bedroom apartment, loft apartment and two-bedroom choices. A loft introduces stairs, and kitchen equipment depends on the named category. Choose beds and cooking facilities first, then check parking, pet allocation and the complete journey to your ski area.",
+      "highlights": [],
+      "roomFeatures": [
+        "Hotel Room 2 Queen Beds",
+        "One Bedroom Apartment",
+        "Hotel Room 1 Queen",
+        "Hotel Room Queen, Twin"
+      ],
+      "amenities": [
+        "Hot tub on site",
+        "Playground on site",
+        "Housekeeping",
+        "Air conditioning",
+        "Barbecue grill"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "The property name does not mean ski-in/ski-out accommodation. Lift tickets and transport to ski resorts are separate arrangements.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/1000000/40000/35700/35649/3a010517.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/1000000/40000/35700/35649/3a010517.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Rocky-Mountain-Ski-Lodge.h35649.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://canmoreskilodge.com/rooms/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Rocky-Mountain-Ski-Lodge.h35649.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "35649",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Rocky-Mountain-Ski-Lodge.h35649.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://canmoreskilodge.com/rooms/"
+    }
+  },
+  "canmore-rocky-mountain-inn": {
+    "facts": {
+      "name": "Canmore Rocky Mountain Inn",
+      "area": "Canmore",
+      "type": "Inn",
+      "address": "1719 Bow Valley Trail, Canmore, AB, T1W1L7",
+      "description": "A hotel at 1719 Bow Valley Trail with economy, standard and premium room choices. Compare the specific balcony, fireplace and mountain-view descriptions rather than assuming they apply to every room.",
+      "overview": "A hotel at 1719 Bow Valley Trail with economy, standard and premium room choices. Compare the specific balcony, fireplace and mountain-view descriptions rather than assuming they apply to every room. The operator lists mini-fridges, microwaves and coffee makers in several conventional room categories; those are different from a full kitchen. Premium room descriptions add a gas fireplace, while larger suites have their own layouts. Select the actual beds and bathing arrangements, then compare the final quote.",
+      "highlights": [],
+      "roomFeatures": [
+        "Economy Room, 2 Queen Beds",
+        "Standard Double Room, 2 Queen Beds, Balcony",
+        "Standard Double Room, 2 Queen Beds, Mountain View",
+        "Premium Room, 2 Queen Beds, Patio"
+      ],
+      "amenities": [
+        "Breakfast for a fee",
+        "Extra beds",
+        "Free cribs/infant beds",
+        "Electric vehicle charging point",
+        "Air conditioning"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "A mountain-view option must be named in the selected category. Check breakfast, parking and cancellation terms for your rate.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/7000000/6950000/6941300/6941250/693b2257.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/7000000/6950000/6941300/6941250/693b2257.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Canmore-Rocky-Mountain-Inn.h6941250.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://canmorerockymountaininn.com/rooms"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Canmore-Rocky-Mountain-Inn.h6941250.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "6941250",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Canmore-Rocky-Mountain-Inn.h6941250.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://canmorerockymountaininn.com/rooms"
+    }
+  },
+  "northwinds-hotel-canmore": {
+    "facts": {
+      "name": "Northwinds Hotel Canmore",
+      "area": "Canmore",
+      "type": "Hotel",
+      "address": "1600 2nd Ave, Canmore, AB, T1W 1M8",
+      "description": "Northwinds Hotel Canmore is a Bow Valley Trail hotel operated by Basecamp. King, two-queen and larger room combinations provide different bed arrangements for a Canmore stay.",
+      "overview": "Northwinds Hotel Canmore is a Bow Valley Trail hotel operated by Basecamp. King, two-queen and larger room combinations provide different bed arrangements for a Canmore stay. Compare the actual number of rooms and beds instead of treating a family category as a separate apartment. A hotel name or photograph does not establish kitchen equipment, pet eligibility or a particular view. Check arrival instructions and arrange regional transport and the final return independently.",
+      "highlights": [],
+      "roomFeatures": [
+        "Deluxe King Room (No Pets)",
+        "King Room (Pet Friendly)",
+        "Double Queen Room (No Pets)",
+        "Deluxe Double Queen Room ( No Pets)"
+      ],
+      "amenities": [
+        "Restaurant",
+        "Air conditioning",
+        "Self-parking included",
+        "24/7 front desk",
+        "Free WiFi in public areas"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Use the named Northwinds Hotel Canmore listing; other Northwinds locations are separate properties.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/77000000/76410000/76403900/76403873/1bf2185a.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/77000000/76410000/76403900/76403873/1bf2185a.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Northwinds-Hotel-By-Basecamp.h76403873.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://basecampresorts.com/contact/northwindscanmore/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Northwinds-Hotel-By-Basecamp.h76403873.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "76403873",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Northwinds-Hotel-By-Basecamp.h76403873.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://basecampresorts.com/contact/northwindscanmore/"
+    }
+  },
+  "chateau-canmore": {
+    "facts": {
+      "name": "Chateau Canmore",
+      "area": "Canmore",
+      "type": "Resort",
+      "address": "1718 Bow Valley Trail, Canmore, AB, T1W 2X3",
+      "description": "Chateau Canmore is a Bow Valley Trail hotel with suite-style room categories. A sleeping area, sofa bed and fireplace can be configured differently between the named room choices.",
+      "overview": "Chateau Canmore is a Bow Valley Trail hotel with suite-style room categories. A sleeping area, sofa bed and fireplace can be configured differently between the named room choices. The operator warns that king suites can be open-plan or have a private room and that not all have a fireplace. Compare the actual beds, kitchen equipment and bathroom before choosing. Confirm shared facilities and their operating hours rather than relying on a general resort description.",
+      "highlights": [],
+      "roomFeatures": [
+        "Premium Duplex, 1 King Bed with Sofa bed",
+        "Executive Suite, 1 Bedroom",
+        "Superior Suite",
+        "Standard Suite"
+      ],
+      "amenities": [
+        "Hot tub on site",
+        "Indoor pool",
+        "Bar and lounge",
+        "Restaurant",
+        "Room service"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "A king-suite label does not guarantee a separate bedroom or fireplace. Check the particular category and complete quote.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/1000000/20000/11400/11392/9a352371.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/1000000/20000/11400/11392/9a352371.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Quality-Resort-Chateau-Canmore.h11392.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.chateaucanmore.com/rooms"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Quality-Resort-Chateau-Canmore.h11392.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "11392",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Quality-Resort-Chateau-Canmore.h11392.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.chateaucanmore.com/rooms"
+    }
+  },
+  "silver-creek-lodge": {
+    "facts": {
+      "name": "Silver Creek Lodge",
+      "area": "Canmore",
+      "type": "Lodge",
+      "address": "1818 Mountain Ave, Canmore, AB, T1W3M3",
+      "description": "Silver Creek Lodge at 1818 Mountain Avenue offers hotel rooms and one- or two-bedroom condo suites. The room-versus-suite distinction matters when comparing cooking facilities and living space.",
+      "overview": "Silver Creek Lodge at 1818 Mountain Avenue offers hotel rooms and one- or two-bedroom condo suites. The room-versus-suite distinction matters when comparing cooking facilities and living space. The operator describes full kitchens and in-suite laundry in many suites, rather than every hotel room. Choose the exact bedroom count and equipment, and confirm spa treatments, dining and shared facilities separately. Ask for after-hours arrival instructions if you will reach Canmore outside reception hours.",
+      "highlights": [],
+      "roomFeatures": [
+        "Deluxe Room, 1 King Bed",
+        "Suite, 1 Bedroom",
+        "Suite, 2 Bedrooms"
+      ],
+      "amenities": [
+        "Full-service spa",
+        "Restaurant",
+        "On-site health club",
+        "Air conditioning",
+        "Self-parking included"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "A deluxe hotel room is not the same product as a kitchen-equipped condo suite. Confirm front-desk arrangements before a late arrival.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/3000000/2460000/2459400/2459395/848f8cad.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/3000000/2460000/2459400/2459395/848f8cad.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Silver-Creek-Lodge.h2459395.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.silvercreekcanmore.ca/canmore_hotels_suites_accommodations.htm"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Silver-Creek-Lodge.h2459395.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "2459395",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Silver-Creek-Lodge.h2459395.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.silvercreekcanmore.ca/canmore_hotels_suites_accommodations.htm"
+    }
+  },
+  "grande-rockies-resort": {
+    "facts": {
+      "name": "Grande Rockies Resort - Bellstar Hotels & Resorts",
+      "area": "Canmore",
+      "type": "Resort",
+      "address": "901 Mountain St, Canmore, AB, T1W0C9",
+      "description": "Grande Rockies has condo-style suites in the main resort building and separately offered hotel-room accommodation. The address alone does not establish the same facilities or operator for every booking.",
+      "overview": "Grande Rockies has condo-style suites in the main resort building and separately offered hotel-room accommodation. The address alone does not establish the same facilities or operator for every booking. Bellstar currently describes managed one- and two-bedroom suites with kitchens and fireplaces. The merchant also lists guest rooms explicitly marked no pool access. Confirm the building, unit manager, kitchen, laundry and actual facility admission before comparing the rate with a suite in the main building.",
+      "highlights": [],
+      "roomFeatures": [
+        "Guest Room, 1 King Bed (no pool access)",
+        "Guest Room, 2 Double Beds (no pool access)",
+        "Suite, 1 King Bed with Sofa bed",
+        "Mountain View One Bedroom King Suite"
+      ],
+      "amenities": [
+        "Bar and lounge",
+        "Restaurant",
+        "On-site fitness centre",
+        "Air conditioning",
+        "Self-parking included"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Room categories marked no pool access must not be sold as pool-inclusive resort suites. Verify the exact building and facilities.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/4000000/3200000/3197700/3197694/435b6e5d.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/4000000/3200000/3197700/3197694/435b6e5d.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Grande-Rockies-Resort-Bellstar-Hotels-Resorts.h3197694.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.granderockies.com/accommodations/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Grande-Rockies-Resort-Bellstar-Hotels-Resorts.h3197694.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "3197694",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Grande-Rockies-Resort-Bellstar-Hotels-Resorts.h3197694.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.granderockies.com/accommodations/"
+    }
+  },
+  "georgetown-inn": {
+    "facts": {
+      "name": "The Georgetown Inn",
+      "area": "Canmore",
+      "type": "Inn",
+      "address": "1101 Bow Valley Trail, Canmore, AB, T1W1N4",
+      "description": "A small Bow Valley Trail inn with individually styled rooms and an on-site pub. The official room guide distinguishes economical Windsor rooms from larger categories with different bathing and fireplace features.",
+      "overview": "A small Bow Valley Trail inn with individually styled rooms and an on-site pub. The official room guide distinguishes economical Windsor rooms from larger categories with different bathing and fireplace features. Compare a named room\u2019s beds, stairs, bath and outlook. A romantic image or suite label does not promise the same features in every category. Arrange a pet-friendly room directly where required and compare the restaurant opening hours with your arrival and meal plans.",
+      "highlights": [],
+      "roomFeatures": [],
+      "amenities": [
+        "Bar and lounge",
+        "Restaurant",
+        "Playground on site",
+        "Full breakfast for a fee",
+        "Extra beds"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "The sampled Expedia dates did not return a room offer. Check the official inn or compare the separately named alternatives below.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/3000000/2300000/2292900/2292862/63c44e3b.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/3000000/2300000/2292900/2292862/63c44e3b.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-The-Georgetown-Inn.h2292862.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://georgetowninn.ca/rooms_and_suites.htm"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-The-Georgetown-Inn.h2292862.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "2292862",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-The-Georgetown-Inn.h2292862.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://georgetowninn.ca/rooms_and_suites.htm"
+    }
+  },
+  "drake-inn": {
+    "facts": {
+      "name": "The Drake Inn",
+      "area": "Canmore",
+      "type": "Inn",
+      "address": "909 Railway Ave, Canmore, AB, T1W1P3",
+      "description": "A Railway Avenue inn in downtown Canmore, close to the town\u2019s shops and restaurants. Two-queen, king and creekside categories offer different bed arrangements and outlooks.",
+      "overview": "A Railway Avenue inn in downtown Canmore, close to the town\u2019s shops and restaurants. Two-queen, king and creekside categories offer different bed arrangements and outlooks. The current merchant room names explicitly identify no-air-conditioning categories and different pet rules. Read those labels carefully, then confirm the outlook, access and possible pub or street activity for the allocated room. A mountain-view category is separate from a general downtown stay.",
+      "highlights": [],
+      "roomFeatures": [
+        "Three Sister Standard Two Queen, No AC/Pets Upon Request",
+        "Three Sisters King Supreme (No Pets/No Ac)",
+        "Mountain View Creekside - Two Queen (No Pets, No AC)"
+      ],
+      "amenities": [
+        "Bar and lounge",
+        "Restaurant",
+        "Housekeeping",
+        "Self-parking included",
+        "Refrigerator"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Do not assume air conditioning or pet access: the offered category\u2019s labels and the operator\u2019s confirmation control.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/4000000/3460000/3450400/3450381/42e37396.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/4000000/3460000/3450400/3450381/42e37396.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-The-Drake-Inn.h3450381.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://drakeinn.ca/stay"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-The-Drake-Inn.h3450381.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "3450381",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-The-Drake-Inn.h3450381.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://drakeinn.ca/stay"
+    }
+  },
+  "sunset-resorts-canmore": {
+    "facts": {
+      "name": "Sunset Resorts Canmore and Spa",
+      "area": "Canmore",
+      "type": "Resort",
+      "address": "104 - 1151 Sidney St, Canmore, AB, T1W3G1",
+      "description": "A furnished-suite resort at 1151 Sidney Street in Canmore. Compare the precise unit and booking manager, including the bedrooms, bathrooms and arrival arrangements.",
+      "overview": "A furnished-suite resort at 1151 Sidney Street in Canmore. Compare the precise unit and booking manager, including the bedrooms, bathrooms and arrival arrangements. A resort-wide description does not guarantee the same kitchen, fireplace or shared-facility admission in every privately managed suite. Ask which pool, hot tub or spa services the selected booking includes and where they are located. If the named resort has no suitable inventory, compare the clearly identified properties below.",
+      "highlights": [],
+      "roomFeatures": [],
+      "amenities": [
+        "Full-service spa",
+        "Restaurant",
+        "Arcade/game room",
+        "Extra beds",
+        "Housekeeping"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "The verified address is 104\u20131151 Sidney Street. Confirm the exact unit and manager before arranging check-in.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/2000000/1300000/1293300/1293268/97279c1c.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/2000000/1300000/1293300/1293268/97279c1c.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Sunset-Resorts-Canmore-And-Spa.h1293268.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.travelalberta.com/listings/sunset-resorts-canmore-11265"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Sunset-Resorts-Canmore-And-Spa.h1293268.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "1293268",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Sunset-Resorts-Canmore-And-Spa.h1293268.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://www.travelalberta.com/listings/sunset-resorts-canmore-11265"
+    }
+  },
+  "lady-macdonald-country-inn": {
+    "facts": {
+      "name": "The Lady MacDonald Country Inn",
+      "area": "Canmore",
+      "type": "B&B",
+      "address": "1201 Bow Valley Trail, Canmore, AB, T1W 1P5",
+      "description": "A Bow Valley Trail inn with individually named rooms and family layouts. The room name matters: floor, view, air conditioning and bathroom features vary.",
+      "overview": "A Bow Valley Trail inn with individually named rooms and family layouts. The room name matters: floor, view, air conditioning and bathroom features vary. Compare the operator\u2019s Three Sisters, Castle Mountain and queen-room descriptions with the actual offered category. A fireplace or jetted bath is specific to a room, not a property-wide promise. Check stair access, cooling, bed layout and breakfast terms before choosing a named room for a special stay.",
+      "highlights": [],
+      "roomFeatures": [
+        "Mystic, family suite, 2nd floor, no A/C",
+        "Vermilion, 1 Queen Bed, 1st floor, no A/C, deck",
+        "Cascade, 1 Queen Bed, 2nd floor, A/C, Mountain View",
+        "Mount Temple, family suite, 2nd floor, no A/C"
+      ],
+      "amenities": [
+        "Hot tub on site",
+        "Full-service spa",
+        "Arcade/game room",
+        "Housekeeping",
+        "Self-parking included"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "Several merchant categories explicitly say no air conditioning. Match the floor and access needs to the room actually booked.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/9000000/8650000/8647600/8647566/1e9238ab.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/9000000/8650000/8647600/8647566/1e9238ab.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-The-Lady-MacDonald-Country-Inn.h8647566.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.ladymacdonald.com/rooms"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-The-Lady-MacDonald-Country-Inn.h8647566.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "8647566",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-The-Lady-MacDonald-Country-Inn.h8647566.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://www.ladymacdonald.com/rooms"
+    }
+  },
+  "windtower-lodge-suites": {
+    "facts": {
+      "name": "Windtower Lodge and Suites",
+      "area": "Canmore",
+      "type": "Lodge",
+      "address": "160 Kananaskis Way, Canmore, AB, T1W 3E2",
+      "description": "Windtower is a condominium building at 160 Kananaskis Way. Visitors should compare the individual suite and its manager rather than assume the former hotel-style listing represents a single operating hotel.",
+      "overview": "Windtower is a condominium building at 160 Kananaskis Way. Visitors should compare the individual suite and its manager rather than assume the former hotel-style listing represents a single operating hotel. Check the unit\u2019s beds, bathroom, cooking equipment, access, parking and arrival contact directly. Historic listings can describe a restaurant, gym or housekeeping that is not included with an independently managed unit. The nearby alternatives below are separate named properties with verified booking offers.",
+      "highlights": [],
+      "roomFeatures": [],
+      "amenities": [],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "This is a building-and-unit guide. A current property-wide hotel booking operation was not verified; shared services are not promised.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/1000000/920000/915200/915182/ff883807.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/1000000/920000/915200/915182/ff883807.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Windtower-Lodge-And-Suites.h915182.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://canmoreproperties.ca/buildings/windtower-lodge-canmore/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Windtower-Lodge-And-Suites.h915182.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "scope": "location-only",
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "915182",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Windtower-Lodge-And-Suites.h915182.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://canmoreproperties.ca/buildings/windtower-lodge-canmore/"
+    }
+  },
+  "summit-grande-rockies": {
+    "facts": {
+      "name": "The Summit at Grande Rockies",
+      "area": "Canmore",
+      "type": "Resort",
+      "address": "901 Mountain Street, Canmore, AB, T1W 0C9",
+      "description": "The Summit name appears on an older Grande Rockies accommodation listing at 901 Mountain Street. Treat it as a specific unit or operator choice, rather than a guarantee that every Grande Rockies booking is a penthouse.",
+      "overview": "The Summit name appears on an older Grande Rockies accommodation listing at 901 Mountain Street. Treat it as a specific unit or operator choice, rather than a guarantee that every Grande Rockies booking is a penthouse. Current Bellstar information describes managed suites in the main building and separate hotel-room accommodation. Check the exact operator, number of bedrooms, roof terrace or hot tub and facility access with the actual unit. The options below include the current main-resort listing as a separate, clearly named choice.",
+      "highlights": [],
+      "roomFeatures": [],
+      "amenities": [],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "No current Summit room offer was verified. Standard Grande Rockies rooms are labelled separately and do not promise a Summit penthouse.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/12000000/11690000/11680200/11680164/fcca120e.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/12000000/11690000/11680200/11680164/fcca120e.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-The-Summit-At-Grande-Rockies.h11680164.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.granderockies.com/accommodations/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-The-Summit-At-Grande-Rockies.h11680164.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "scope": "location-only",
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "11680164",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-The-Summit-At-Grande-Rockies.h11680164.Hotel-Information",
+      "alternatives": [
+        "grande-rockies-resort",
+        "stoneridge-mountain-resort",
+        "silver-creek-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://www.granderockies.com/accommodations/"
+    }
+  },
+  "bear-bison-inn": {
+    "facts": {
+      "name": "A Bear and Bison Inn",
+      "area": "Canmore",
+      "type": "B&B",
+      "address": "705 Benchlands Trail, Canmore, AB, T1W 3G9",
+      "description": "A Bear and Bison Inn is at 705 Benchlands Trail, offering individually styled king-room accommodation and a separate wedding or event setting.",
+      "overview": "A Bear and Bison Inn is at 705 Benchlands Trail, offering individually styled king-room accommodation and a separate wedding or event setting. The operator distinguishes Travellers and Honeymoon categories. Compare the chosen room\u2019s bed, bath, balcony and outlook, and confirm meal service and any event-related arrangements. A wedding package, breakfast description or photograph does not establish the inclusions of every ordinary room rate.",
+      "highlights": [],
+      "roomFeatures": [],
+      "amenities": [
+        "Restaurant",
+        "Room service",
+        "Arcade/game room",
+        "Air conditioning",
+        "Self-parking included"
+      ],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "No Expedia room offer was verified on the sampled dates. The official inn and separately named hotel alternatives are linked below.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/37000000/36890000/36880200/36880124/33e2c329.jpg?impolicy=resizecrop&rw=598&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/37000000/36890000/36880200/36880124/33e2c329.jpg?impolicy=resizecrop&rw=598&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-A-Bear-And-Bison-Inn.h36880124.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://abearandbisoninn.com/theinn/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-A-Bear-And-Bison-Inn.h36880124.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "photoNote": "Photograph from a source-reviewed gallery at the linked operator or named-property listing. This shows the property or building, not an available room offer; the bookable alternatives below are separately named.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "alternatives",
+      "propertyId": "36880124",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-A-Bear-And-Bison-Inn.h36880124.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "The named property has no verified affiliate room offer in this review. Compare the separate, bookable alternatives below or check directly with the operator.",
+      "officialUrl": "https://abearandbisoninn.com/theinn/"
+    }
+  },
+  "banff-gate-mountain-lodge": {
+    "facts": {
+      "name": "Banff Gate Mountain Resort",
+      "area": "Bow Valley",
+      "type": "Lodge",
+      "address": "302 George Biggy Sr. Road, Dead Man\u2019s Flats, Alberta",
+      "description": "Banff Gate Mountain Resort is a cabin resort on George Biggy Sr. Road in Dead Man\u2019s Flats. It is a different base from Harvie Heights or a downtown Canmore hotel.",
+      "overview": "Banff Gate Mountain Resort is a cabin resort on George Biggy Sr. Road in Dead Man\u2019s Flats. It is a different base from Harvie Heights or a downtown Canmore hotel. The operator describes cabins with equipped kitchens, a barbecue deck, linen and towels. Compare the exact sleeping layout and plan the complete journey for groceries, restaurants and activity pickups. The resort publishes annual aquatic maintenance, so a winter cabin reservation should not be treated as a promise of pool access.",
+      "highlights": [],
+      "roomFeatures": [
+        "Cabins with equipped kitchens",
+        "Barbecue deck: confirm the selected cabin"
+      ],
+      "amenities": [],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "January aquatic maintenance: the operator gives 4\u201314 January 2027, while Expedia displays a longer 4\u201324 January window. Confirm reopening. Ordinary pets are not accepted under the operator\u2019s current policy.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/6000000/5910000/5900900/5900828/3b993197.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/6000000/5910000/5900900/5900828/3b993197.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+      ],
+      "expediaUrl": "https://www.expedia.ca/Canmore-Hotels-Banff-Gate-Mountain-Resort.h5900828.Hotel-Information?camref=1101l3MtWX"
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://banffgate.com/"
+      },
+      {
+        "label": "Named Expedia listing and room categories",
+        "url": "https://www.expedia.ca/Canmore-Hotels-Banff-Gate-Mountain-Resort.h5900828.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "property",
+      "propertyId": "5900828",
+      "primaryUrl": "https://www.expedia.ca/Canmore-Hotels-Banff-Gate-Mountain-Resort.h5900828.Hotel-Information",
+      "alternatives": [
+        "stoneridge-mountain-resort",
+        "northwinds-hotel-canmore",
+        "silver-creek-lodge"
+      ],
+      "notice": "Open the named property and select your exact dates, party and room.",
+      "officialUrl": "https://banffgate.com/"
+    }
+  },
+  "kicking-horse-mountain-lodge": {
+    "facts": {
+      "name": "Kicking Horse stays: compare Golden hotels",
+      "area": "Golden & Kicking Horse",
+      "type": "Lodge",
+      "address": "Golden, British Columbia: compare the three separate addresses below",
+      "description": "Compare actual Golden hotel bases for a trip to Kicking Horse. This page is an accommodation comparison, not a claim that a single hotel called Kicking Horse Mountain Lodge exists.",
+      "overview": "Compare actual Golden hotel bases for a trip to Kicking Horse. This page is an accommodation comparison, not a claim that a single hotel called Kicking Horse Mountain Lodge exists. Town hotels and on-mountain lodges lead to different journeys. The three options below are in Golden\u2019s town area, with their own street addresses and room choices; they are not ski-in/ski-out lodging. Arrange the drive or transfer to Kicking Horse and the complete return, then compare the exact beds, meals, parking and rate conditions.",
+      "highlights": [],
+      "roomFeatures": [],
+      "amenities": [],
+      "policies": "Confirm the selected room or unit, arrival instructions, access requirements, pet allocation and the actual booking rate\u2019s payment and cancellation terms.",
+      "facilityNote": "These are separately named Golden hotels. A hotel booking does not include ski tickets, mountain transport or a Kicking Horse village room.",
+      "checkedOn": "2026-12-14",
+      "nearbyAttractions": [],
+      "image": "https://images.trvl-media.com/lodging/1000000/580000/578900/578852/aba3bb32.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+      "images": [
+        "https://images.trvl-media.com/lodging/1000000/580000/578900/578852/aba3bb32.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+      ]
+    },
+    "sources": [
+      {
+        "label": "Current operator or location information",
+        "url": "https://www.tourismgolden.com/accommodations"
+      },
+      {
+        "label": "Golden hotel booking comparison",
+        "url": "https://www.expedia.ca/Golden-Hotels-Prestige-Inn-Golden.h578852.Hotel-Information"
+      }
+    ],
+    "photoReviewed": true,
+    "scope": "location-only",
+    "photoNote": "Pictured: Prestige Golden Hotel, one of the three town-based choices below. This page is a hotel comparison, not a single lodge.",
+    "bookingReview": {
+      "checkedOn": "2026-12-14",
+      "mode": "comparison",
+      "propertyId": null,
+      "primaryUrl": null,
+      "alternatives": [],
+      "notice": "Compare three real Golden town hotels for your Kicking Horse trip. Mountain transport and lift tickets are separate.",
+      "officialUrl": "https://www.tourismgolden.com/accommodations",
+      "externalChoices": [
+        {
+          "id": "golden-prestige",
+          "name": "Prestige Golden Hotel",
+          "url": "https://www.expedia.ca/Golden-Hotels-Prestige-Inn-Golden.h578852.Hotel-Information?camref=1101l3MtWX",
+          "address": "1049 Trans Canada Highway North, Golden, BC, V0A 1H2",
+          "image": "https://images.trvl-media.com/lodging/1000000/580000/578900/578852/aba3bb32.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+          "imageAlt": "Exterior photograph from the Prestige Golden Hotel gallery.",
+          "description": "A Golden town hotel on Trans Canada Highway North. Compare conventional rooms, accessible categories and the selected dining or pool arrangements. Travel to the mountain separately."
+        },
+        {
+          "id": "golden-holiday-inn",
+          "name": "Holiday Inn Express Golden-Kicking Horse by IHG",
+          "url": "https://www.expedia.ca/Golden-Hotels-Holiday-Inn-Express-Golden-Kicking-Horse.h6539129.Hotel-Information?camref=1101l3MtWX",
+          "address": "1120 14th Street North, Golden, BC, V0A 1H0",
+          "image": "https://images.trvl-media.com/lodging/7000000/6540000/6539200/6539129/f678fb1f.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+          "imageAlt": "A hotel entrance with stone facade, large windows, and a covered entrance area.",
+          "description": "A Golden town base on 14th Street North, with standard king, two-queen and accessible categories. Check the actual breakfast and room terms; Kicking Horse transport is separate."
+        },
+        {
+          "id": "golden-best-western",
+          "name": "Best Western Mountainview Inn",
+          "url": "https://www.expedia.ca/Golden-Hotels-Best-Western-Mountainview-Inn.h41330.Hotel-Information?camref=1101l3MtWX",
+          "address": "1024 11th Street N, Golden, BC, V0A1H0",
+          "image": "https://images.trvl-media.com/lodging/1000000/50000/41400/41330/f616e2f4.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+          "imageAlt": "A room in the Best Western Mountainview Inn gallery; confirm the selected category.",
+          "description": "A town hotel on 11th Street North. Compare the exact queen-bed or accessible category, fridge and microwave equipment, and included breakfast before planning the mountain journey."
+        }
+      ]
+    }
   }
 }

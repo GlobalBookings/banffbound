@@ -20,8 +20,15 @@ const primaryImage = galleryImages[0];
 const hasCoordinates = Number.isFinite(hotel.lat) && Number.isFinite(hotel.lng) && Math.abs(hotel.lat) <= 90 && Math.abs(hotel.lng) <= 180;
 const hasSourcedCoordinates = hasCoordinates && hotel.coordinateStatus === 'source-verified' && typeof hotel.coordinateSource === 'string' && hotel.coordinateSource.startsWith('https://');
 const isDestinationSearch = /\/Hotel-Search(?:[/?#]|$)/i.test(hotel.expediaUrl);
-const bookingLabel = isDestinationSearch ? 'Search stays' : hotel.sourceStatus === 'reviewed' ? 'Book now' : 'Find out more';
-const bookingNote = isDestinationSearch
+const bookingReview = hotel.bookingReview;
+const needsAlternatives = Boolean(bookingReview && bookingReview.mode !== 'property');
+const bookingHref = needsAlternatives ? '#booking-options' : hotel.expediaUrl;
+const bookingOptions = bookingReview?.externalChoices || (bookingReview?.alternatives || []).flatMap(slug => {
+  const choice = hotels.find(candidate => candidate.slug === slug);
+  return choice ? [{ id: choice.slug, name: choice.name, url: hotelBookingDestinations[choice.slug] || choice.expediaUrl, address: choice.address || '', image: choice.image, imageAlt: `Source-reviewed photograph of ${choice.name}`, description: choice.description }] : [];
+});
+const bookingLabel = needsAlternatives ? 'Find out more' : isDestinationSearch ? 'Search stays' : hotel.sourceStatus === 'reviewed' ? 'Book now' : 'Find out more';
+const bookingNote = needsAlternatives ? bookingReview!.notice : isDestinationSearch
   ? 'This opens destination search results, which can include other properties. Confirm the exact property, address and unit, then compare the selected room and final total.'
   : 'Confirm the property address, selected room, final total and booking terms with the provider. Read current guest reviews there before choosing.';
 // Legacy descriptions can contain undated prices as well as the old rate fields.
@@ -114,7 +121,7 @@ const hotelSchema = hotelDirectorySchema(hotel);
         <span class="badge">{hotel.sourceStatusLabel}</span>
         <h1>{hotel.name}</h1>
         <div class="hero-meta">
-          <span>{hotel.sourceStatus === 'unreviewed' ? 'Stored classification: ' : ''}{hotel.type}</span>
+          <span>{hotel.sourceStatus === 'unreviewed' ? 'Stored classification: ' : ''}{bookingReview?.mode === 'comparison' ? 'Stay comparison' : hotel.type}</span>
           <span class="hero-sep">·</span>
           <span>Editorial budget tier: {hotel.priceRange}</span>
         </div>
@@ -128,13 +135,26 @@ const hotelSchema = hotelDirectorySchema(hotel);
   <div class="booking-strip" data-landing-page="banff-hotels" data-content-id={hotel.slug} data-content-type="hotel-guide">
     <div class="container booking-strip-inner">
       <div class="booking-strip-price">
-        <span class="strip-label">{isDestinationSearch ? 'Destination search: confirm the exact property or unit' : 'Check your dates for a current total quote'}</span>
+        <span class="strip-label">{needsAlternatives ? 'Compare the separately named booking options below' : isDestinationSearch ? 'Destination search: confirm the exact property or unit' : 'Check your dates for a current total quote'}</span>
       </div>
-      <a href={hotel.expediaUrl} target="_blank" rel="noopener sponsored" class="btn hotel-booking-cta" data-landing-id="banff-hotels" data-offer-id={hotel.slug} data-content-id={hotel.slug} data-content-type="hotel-guide" data-landing-placement="property-top">
+      <a href={bookingHref} target={needsAlternatives ? undefined : "_blank"} rel={needsAlternatives ? undefined : "noopener sponsored"} class="btn hotel-booking-cta" data-landing-id="banff-hotels" data-offer-id={needsAlternatives ? undefined : hotel.slug} data-content-id={hotel.slug} data-content-type="hotel-guide" data-landing-placement="property-top">
         {bookingLabel} →
       </a>
     </div>
   </div>
+
+  {needsAlternatives && <section class="booking-alternatives container" id="booking-options" aria-labelledby="booking-options-heading">
+    <h2 id="booking-options-heading">{bookingReview?.mode === 'comparison' ? 'Compare Golden hotels for Kicking Horse' : 'Compare bookable alternatives'}</h2>
+    <p class="alternatives-context">{bookingReview!.notice} These are separate properties; choose the actual hotel, dates and room with Expedia.</p>
+    {bookingReview?.mode === 'alternatives' && bookingReview.officialUrl && <p>For {hotel.name} itself, <a href={bookingReview.officialUrl} target="_blank" rel="noopener">find out more from the operator or location source ↗</a>.</p>}
+    <div class="alternatives-grid">{bookingOptions.map(choice => <article class="alternative-stay">
+      {choice.image && <img src={choice.image} alt={choice.imageAlt} width="640" height="400" loading="lazy" />}
+      <div class="alternative-copy"><h3>{choice.name}</h3><p class="alternative-address">{choice.address}</p><p>{choice.description}</p>
+        <a class="btn hotel-booking-cta" href={choice.url} target="_blank" rel="noopener sponsored" data-landing-id="banff-hotels" data-offer-id={choice.id} data-content-id={hotel.slug} data-content-type="hotel-guide" data-landing-placement="property-alternative" aria-label={`Book ${choice.name} on Expedia, opens in a new tab`}>Book now ↗</a>
+      </div>
+    </article>)}</div>
+    <p class="booking-note">Affiliate links: BanffBound may earn a commission from qualifying bookings. Booking routes checked {bookingReview!.checkedOn}; room availability and inclusions depend on your selected dates and party.</p>
+  </section>}
 
   <!-- Main content -->
   <section class="section">
@@ -258,8 +278,8 @@ const hotelSchema = hotelDirectorySchema(hotel);
         <!-- Sidebar -->
         <div class="hotel-sidebar">
           <div class="booking-card">
-            <div class="booking-price">{isDestinationSearch ? 'Search stays in the area' : ['unreviewed', 'former-name'].includes(hotel.sourceStatus) ? 'Check the provider identity' : 'Get a quote for your dates'}</div>
-            <a href={hotel.expediaUrl} target="_blank" rel="noopener sponsored" class="btn hotel-booking-cta booking-btn" data-landing-id="banff-hotels" data-offer-id={hotel.slug} data-content-id={hotel.slug} data-content-type="hotel-guide" data-landing-placement="property-sidebar">
+            <div class="booking-price">{needsAlternatives ? 'Compare the named alternatives' : isDestinationSearch ? 'Search stays in the area' : ['unreviewed', 'former-name'].includes(hotel.sourceStatus) ? 'Check the provider identity' : 'Get a quote for your dates'}</div>
+            <a href={bookingHref} target={needsAlternatives ? undefined : "_blank"} rel={needsAlternatives ? undefined : "noopener sponsored"} class="btn hotel-booking-cta booking-btn" data-landing-id="banff-hotels" data-offer-id={needsAlternatives ? undefined : hotel.slug} data-content-id={hotel.slug} data-content-type="hotel-guide" data-landing-placement="property-sidebar">
               {bookingLabel} →
             </a>
             <p class="booking-note">{bookingNote} Affiliate link: BanffBound may earn a commission if you book.</p>
@@ -268,7 +288,7 @@ const hotelSchema = hotelDirectorySchema(hotel);
           <div class="sidebar-card">
             <h3>Directory summary</h3>
             <div class="fact-row"><span>Source status</span><span>{hotel.sourceStatusLabel}</span></div>
-            <div class="fact-row"><span>{hotel.sourceStatus === 'unreviewed' ? 'Stored type' : 'Type'}</span><span>{hotel.type}</span></div>
+            <div class="fact-row"><span>{hotel.sourceStatus === 'unreviewed' ? 'Stored type' : 'Type'}</span><span>{bookingReview?.mode === 'comparison' ? 'Stay comparison' : hotel.type}</span></div>
             <div class="fact-row"><span>{hotel.sourceStatus === 'unreviewed' ? 'Stored area' : 'Area'}</span><span>{hotel.area}</span></div>
             <div class="fact-row"><span>Editorial budget tier</span><span>{hotel.priceRange}</span></div>
             {hotel.totalRooms && <div class="fact-row"><span>Rooms</span><span>{hotel.totalRooms}</span></div>}
@@ -335,8 +355,8 @@ const hotelSchema = hotelDirectorySchema(hotel);
       </div>
     </section>
   )}
-  {!isDestinationSearch && hotel.sourceStatus === 'reviewed' && <aside class="hotel-mobile-booking" aria-label="Quick hotel booking">
-    <a class="hotel-booking-cta" href={hotel.expediaUrl} target="_blank" rel="noopener sponsored" aria-label={`Book ${hotel.name} on Expedia (opens in a new tab)`} data-landing-id="banff-hotels" data-offer-id={hotel.slug} data-content-id={hotel.slug} data-content-type="hotel-guide" data-landing-placement="property-mobile">Book now <span aria-hidden="true">↗</span></a>
+  {(bookingReview || (!isDestinationSearch && hotel.sourceStatus === 'reviewed')) && <aside class="hotel-mobile-booking" aria-label="Quick hotel booking">
+    <a class="hotel-booking-cta" href={bookingHref} target={needsAlternatives ? undefined : "_blank"} rel={needsAlternatives ? undefined : "noopener sponsored"} aria-label={needsAlternatives ? `Compare booking alternatives for ${hotel.name}` : `Book ${hotel.name} on Expedia (opens in a new tab)`} data-landing-id="banff-hotels" data-offer-id={needsAlternatives ? undefined : hotel.slug} data-content-id={hotel.slug} data-content-type="hotel-guide" data-landing-placement="property-mobile">{bookingLabel} <span aria-hidden="true">↗</span></a>
   </aside>}
 
 </BaseLayout>
@@ -657,6 +677,7 @@ const hotelSchema = hotelDirectorySchema(hotel);
   .hotel-booking-cta { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 56px; padding: .85rem 1.4rem; border: 0; border-radius: 4px; background: #b34d23; color: #fff !important; font-size: 1.1rem; font-weight: 800; text-decoration: none; text-align: center; }
   .hotel-booking-cta:hover { background: #923b1b; }
   .hotel-booking-cta:focus-visible { outline: 3px solid #e8b659; outline-offset: 4px; }
+  .booking-alternatives{padding-top:2rem;padding-bottom:2rem;scroll-margin-top:100px}.booking-alternatives h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:.7rem}.alternatives-context{max-width:850px;line-height:1.7}.alternatives-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin-top:1.5rem}.alternative-stay{border:1px solid #d9e0d4;border-radius:12px;overflow:hidden;background:#fff}.alternative-stay img{width:100%;height:190px;object-fit:cover;display:block}.alternative-copy{padding:1.2rem}.alternative-copy h3{font-size:1.2rem;line-height:1.3}.alternative-copy p{line-height:1.65;font-size:.9rem}.alternative-address{font-size:.78rem!important;color:#52624c}.alternative-copy .btn{display:block;text-align:center;margin-top:1rem}.booking-alternatives .booking-note{margin-top:1rem}@media(max-width:800px){.alternatives-grid{grid-template-columns:1fr}.alternative-stay{display:grid;grid-template-columns:minmax(100px,.65fr) minmax(0,1.4fr)}.alternative-stay img{height:100%;min-height:220px}.alternative-copy{padding:1rem}}@media(max-width:430px){.alternative-stay{display:block}.alternative-stay img{height:180px;min-height:0}}
   .hotel-mobile-booking { display: none; }
   .facility-confirmation details { font-size: .85rem; }
   .facility-confirmation summary { cursor: pointer; font-weight: 600; }

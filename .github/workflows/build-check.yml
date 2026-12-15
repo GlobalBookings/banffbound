@@ -103,6 +103,7 @@ jobs:
           node scripts/check-consent.mjs
           node scripts/check-affiliate-embeds.mjs
           node scripts/check-hotel-conversions.mjs
+          node scripts/check-held-booking-pages.mjs
           node scripts/check-wildlife-planning.mjs
           node scripts/check-wildlife-safety.mjs
           node scripts/check-lake-planning.mjs
@@ -132,3 +133,4 @@ jobs:
         run: |
           npm run audit:site
           node scripts/check-hotel-conversions.mjs --built
+          node scripts/check-held-booking-pages.mjs --built

@@ -22,12 +22,12 @@ let assertions = 0;
 const check = (condition, message) => { assertions++; if (!condition) throw new Error(message); };
 const digest = data => createHash('sha256').update(data).digest('hex');
 for (const [file,hash] of Object.entries({
-  'src/data/hotels.ts':'3795bc52ae37122c4727f0ecece217505e0765bb364d31058ed770108b7df510',
-  'src/data/hotelDirectory.ts':'64f85e3b92d2458e9aba8d50ef0c21d64f0a96501464f4ee1852aeaf6a49cfc1',
+  'src/data/hotels.ts':'0239d954ef3c9e960e6f4fe50af09c4eabbac34ad8702432eeff096c36dc2845',
+  'src/data/hotelDirectory.ts':'e39952a3b535f602b3f6ec3ba30a1ee58cce0c85092ff078182b2bbef14086c4',
   'src/pages/hotel-directory/index.astro':'1125c296d95b40f218c4dad2f2a7af9dbbfc861bdd8a65677be7ba60a396dacf',
-  'src/pages/hotel-directory/[slug].astro':'5e38792e77083f2c7ff16c6f9fd9bd93b32295882a3945df0c7cf323d6a316ed',
+  'src/pages/hotel-directory/[slug].astro':'b035b24f5334bff3f9953b5feea60635f8c5d6699420eb48b03d1d2fa890785a',
 })) check(digest(restorePriorHotelSource(file, read(file)))===hash,'Frozen directory foundation changed during landing work: '+file);
-// December 14: two broken merchant IDs replaced with clearly labelled Lake Louise searches.
+// December 14: sourced booking reviews and explicit alternative cards are covered by check-held-booking-pages.mjs.
 const expected = [
   ['moose-hotel-suites', '14703440', '345 Banff'],
   ['mount-royal-hotel', '688930', '138 Banff'],

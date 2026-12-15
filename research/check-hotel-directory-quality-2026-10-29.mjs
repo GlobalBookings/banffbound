@@ -34,7 +34,8 @@ check(royalPublic.sourceLinks.filter(s => s.url === royalFaq.url).length === 1 &
 const priorRawRecord = h => h.slug === royalSlug ? { ...h, policies: royalOldPolicy } : h;
 const priorPublicRecord = h => h.slug === royalSlug ? { ...h, policies: royalOldPolicy, sourceLinks: h.sourceLinks.filter(s => s.url !== royalFaq.url) } : h;
 // 14 December 2026: these merchant IDs returned Expedia error pages. Retain the
-// sourced profiles, explicitly label alternative searches and withhold their ads.
+// archived raw profiles remain intact; the dated conversion overlay now provides
+// the current Post property ID and separately named alternatives for the hostel.
 for (const slug of ['post-hotel-spa', 'hi-lake-louise-alpine-centre']) {
   const hotel = hotels.find(h => h.slug === slug);
   const destination = new URL(hotel.expediaUrl);
@@ -47,20 +48,20 @@ const previousTwelve = ['moose-hotel-suites','mount-royal-hotel','tunnel-mountai
 check(digest(previousTwelve.map(slug => hotels.find(h => h.slug === slug))) === 'a48a3be53fb6bd32e009211084f5611260ee58ee873ffa3c9e1707134d025bd4', 'Previously reviewed twelve facts/photos/coordinates changed');
 const priorTwentyFour = ["fairmont-banff-springs", "rimrock-banff", "moose-hotel-suites", "tunnel-mountain-resort", "mount-royal-hotel", "sunshine-mountain-lodge", "castle-mountain-chalets", "storm-mountain-lodge", "blackstone-mountain-lodge", "fairmont-chateau-lake-louise", "lake-louise-inn", "baker-creek-by-basecamp", "hi-lake-louise-alpine-centre", "emerald-lake-lodge", "douglas-fir-resort", "falcon-crest-lodge", "stoneridge-mountain-resort", "copperstone-resort", "rundle-mountain-lodge", "hi-castle-mountain-hostel", "cathedral-mountain-lodge", "banff-boundary-lodge", "inns-of-banff", "banff-international-hotel"];
 check(digest(priorTwentyFour.map(slug => hotels.find(h => h.slug === slug))) === '437f4f4a32e6624852946ce5ff437f41fbfb19bfb03ea7205f0bf4d61e2ca7c1', 'Prior 24 raw records changed');
-check(digest(priorTwentyFour.map(slug => directoryHotels.find(h => h.slug === slug))) === 'f1dbc68b4fbc07d78c9cb4c0bfedfc3a0894a9c878d158f2f1f945a85d67f493', 'Prior 24 source scopes/facts/GPS changed');
+check(digest(priorTwentyFour.map(slug => directoryHotels.find(h => h.slug === slug))) === 'e697a3c29aa55e78ba67feff06e933346e14366217dd6d924455b2f95c6bcf04', 'Prior 24 source scopes/facts/GPS changed');
 const priorThirtyEight = ["fairmont-banff-springs", "rimrock-banff", "moose-hotel-suites", "hotel-canoe-suites", "otter-hotel", "fox-hotel-suites", "banff-caribou-lodge-spa", "banff-park-lodge", "buffalo-mountain-lodge", "tunnel-mountain-resort", "elk-avenue-hotel", "royal-canadian-lodge", "brewster-mountain-lodge", "peaks-hotel-suites", "banff-aspen-lodge", "banff-ptarmigan-inn", "canalta-lodge", "mount-royal-hotel", "charltons-banff", "sunshine-mountain-lodge", "castle-mountain-chalets", "storm-mountain-lodge", "blackstone-mountain-lodge", "fairmont-chateau-lake-louise", "lake-louise-inn", "baker-creek-by-basecamp", "hi-lake-louise-alpine-centre", "emerald-lake-lodge", "douglas-fir-resort", "falcon-crest-lodge", "stoneridge-mountain-resort", "copperstone-resort", "rundle-mountain-lodge", "hi-castle-mountain-hostel", "cathedral-mountain-lodge", "banff-boundary-lodge", "inns-of-banff", "banff-international-hotel"];
 check(digest(priorThirtyEight.map(slug => priorRawRecord(hotels.find(h => h.slug === slug)))) === 'b7ee4dd3d37c31985d3359a2505a54236f1ff6e58bd127ebb5aac1488ff04e56', 'Prior 38 raw facts/photos/GPS changed');
-check(digest(priorThirtyEight.map(slug => priorPublicRecord(directoryHotels.find(h => h.slug === slug)))) === '4428c0decc9369cf45791bdba3d8884898eae313a116c81729a8050f5c960899', 'Prior 38 public scopes/facts/GPS changed');
+check(digest(priorThirtyEight.map(slug => priorPublicRecord(directoryHotels.find(h => h.slug === slug)))) === '53ca2eb4a6a8409ff94c9c9f3baf86fc84bfada1752b0586a5cc75d4b7e0c4fd', 'Prior 38 public scopes/facts/GPS changed');
 check(digest(hotels.filter(h => !regionalHotelReviewSlugs.includes(h.slug)).map(priorRawRecord)) === 'd726d56f2724c03e46d16f5581ee2f9aac27aed3464f528534dc93d9a9751772', 'A record outside the current 14 changed');
-const statuses = { reviewed:56, 'location-only':1, 'former-name':2, unreviewed:36 };
+const statuses = { reviewed:83, 'location-only':4, 'former-name':2, unreviewed:6 };
 for (const [status,count] of Object.entries(statuses)) check(directoryHotels.filter(h => h.sourceStatus === status).length === count, 'Source status count mismatch: '+status);
-check(unreviewedHotelDirectorySlugs.size === 36 && directoryHotels.filter(h => isHotelDirectoryIndexable(h.slug)).length === 59, 'Indexability coverage mismatch');
+check(unreviewedHotelDirectorySlugs.size === 6 && directoryHotels.filter(h => isHotelDirectoryIndexable(h.slug)).length === 89, 'Indexability coverage mismatch');
 check(!isHotelDirectoryIndexable('made-up-property') && !isHotelDirectoryIndexable('banff-boundary-lodge?query=1'), 'Unknown slug became indexable');
-check(directoryHotels.filter(h => h.image).length === 55, 'Unexpected public property-image coverage');
+check(directoryHotels.filter(h => h.image).length === 86, 'Unexpected public property-image coverage');
 let precisePoints = 0;
 for (const hotel of directoryHotels) {
   const raw = hotels.find(h => h.slug === hotel.slug);
-  check(hotel.name === (JSON.parse(read('src/data/hotelConversionReviews.json'))[hotel.slug]?.facts.name || raw.name) && hotel.expediaUrl === raw.expediaUrl, 'Projection changed identity or provider target');
+  check(hotel.name === (JSON.parse(read('src/data/hotelConversionReviews.json'))[hotel.slug]?.facts.name || raw.name) && hotel.expediaUrl === (JSON.parse(read('src/data/hotelConversionReviews.json'))[hotel.slug]?.facts.expediaUrl || raw.expediaUrl), 'Projection changed identity or provider target');
   check(new URL(hotel.expediaUrl).searchParams.get('camref') === '1101l3MtWX', 'Affiliate ID changed');
   check(hotel.reviewScore === undefined && hotel.reviewCount === undefined && hotel.guestLoves === undefined && !/\$\s*\d/.test(hotel.avgPrice), 'Unverified review/rate field exposed');
   const schema = hotelDirectorySchema(hotel), json = JSON.stringify(schema);
@@ -91,7 +92,7 @@ const springs = directoryHotels.find(h => h.slug === 'fairmont-banff-springs');
 check(springs.totalRooms === 724 && springs.checkOut === 'By 12:00 PM' && springs.area === 'Spray Avenue' && springs.roomFeatures.some(f => f.includes('roll-in')), 'Banff Springs category/count/checkout correction regressed');
 const rimrock = directoryHotels.find(h => h.slug === 'rimrock-banff');
 check(rimrock.area === 'Sulphur Mountain' && !/Marriott|Eden|Primrose|Larkspur|343|2023/.test(JSON.stringify(rimrock)) && rimrock.roomFeatures.some(f => f.includes('hotel view')) && rimrock.description.includes('October 2026'), 'Rimrock operator/location/category/opening correction regressed');
-const poison = directoryHotel({...hotels.find(h => h.slug === 'banff-inn'),checkedOn:'2099-01-01',officialUrl:'https://example.com',amenities:['Guaranteed spa'],image:'https://example.com/hotel.jpg',coordinateStatus:'indicative',lat:51,lng:-115});
+const poison = directoryHotel({...hotels.find(h => h.slug === 'skoki-lodge'),slug:'unreviewed-poison-fixture',checkedOn:'2099-01-01',officialUrl:'https://example.com',amenities:['Guaranteed spa'],image:'https://example.com/hotel.jpg',coordinateStatus:'indicative',lat:51,lng:-115});
 check(poison.sourceStatus === 'unreviewed' && !poison.image && !poison.amenities.length && poison.lat === null, 'An arbitrary date/provider URL promoted a legacy record');
 const copper = directoryHotels.find(h => h.slug === 'copperstone-resort');
 check(copper.area === 'Bow Valley' && copper.address.includes('Dead Man') && copper.coordinateStatus === 'unavailable' && !copper.amenities.some(a => /indoor pool/i.test(a)), 'Copperstone location/facility correction regressed');
@@ -147,7 +148,7 @@ check(town('coast-canmore-hotel').amenities.some(a => /Paid parking/.test(a)), '
 check(town('basecamp-lodge-canmore').roomFeatures.some(f => /not pet friendly/.test(f)) && !town('basecamp-lodge-canmore').amenities.some(a => /pool/i.test(a)), 'Basecamp Lodge category/facility distinction missing');
 check(town('lamphouse-canmore').address.startsWith('610 8 Street') && /no change rooms/.test(town('lamphouse-canmore').facilityNote), 'Lamphouse address/hot-tub distinction missing');
 check(town('pocaterra-inn-waterslide').roomFeatures.some(f => /no air conditioning/.test(f)) && !/three.storey/i.test(JSON.stringify(town('pocaterra-inn-waterslide'))), 'Pocaterra category/synthetic slide-height correction missing');
-check(town('canmore-inn-suites').providerDestination === 'Canmore, Alberta' && town('canmore-inn-suites').highlights.some(f => /depends on the selected rate/.test(f)), 'Canmore Inn provider/breakfast distinction missing');
+check(town('canmore-inn-suites').expediaUrl.includes('.h27348412.Hotel-Information') && town('canmore-inn-suites').highlights.some(f => /depends on the selected rate/.test(f)), 'Canmore Inn provider/breakfast distinction missing');
 
 const index = read('src/pages/hotel-directory/index.astro'), detail = read('src/pages/hotel-directory/[slug].astro');
 class Element {
@@ -169,19 +170,19 @@ function setup(query='') {
   return{ids,cards,markers,visible,map,scripts:head.children,timers,shown:()=>cards.filter(c=>c.style.display!=='none'),choose(id,value){ids[id].value=value;ids[id].fire(id==='search-input'?'input':'change');},load(){window.L=leaflet;head.children.at(-1).onload();}};
 }
 const ui=setup();check(ui.shown().length===95&&!ui.ids.filters.hidden,'Complete default discovery grid/controls missing');
-ui.choose('source-filter','reviewed');check(ui.shown().length===56,'Reviewed source filter wrong');
-ui.choose('area-filter','Canmore');check(ui.shown().length===12,'Combined reviewed/Canmore filter wrong');
+ui.choose('source-filter','reviewed');check(ui.shown().length===83,'Reviewed source filter wrong');
+ui.choose('area-filter','Canmore');check(ui.shown().length===25,'Combined reviewed/Canmore filter wrong');
 ui.ids['clear-filters'].fire('click');check(ui.shown().length===95&&ui.ids['source-filter'].value==='all','Reset incomplete');
 ui.choose('source-filter','location-only');ui.ids['map-view-btn'].fire('click');ui.ids['map-view-btn'].fire('click');check(ui.scripts.length===1,'Duplicate map load request');ui.load();
 check(ui.markers.length===11&&ui.visible.size===1&&ui.map.fitted.length===1,'Map source/filter contract wrong');
 const boundary=[...ui.visible][0];check(boundary.popup.children.every(c=>c.tagName!=='img')&&boundary.popup.children.some(c=>c.textContent==='Property photo unavailable'),'Boundary popup uses false photo');
-ui.choose('source-filter','unreviewed');check(ui.shown().length===36&&ui.visible.size===0,'Legacy source filter exposes pins or loses discovery records');
+ui.choose('source-filter','unreviewed');check(ui.shown().length===6&&ui.visible.size===0,'Legacy source filter exposes pins or loses discovery records');
 ui.choose('source-filter','former-name');check(ui.shown().length===2&&ui.visible.size===0,'Former-name filter wrong');
 ui.ids['clear-filters'].fire('click');ui.choose('search-input','Copperstone');check(ui.shown().length===1&&ui.visible.size===0,'Copperstone query has wrong point/results');
 ui.ids['clear-filters'].fire('click');ui.choose('area-filter','Spray Avenue');check(ui.shown().length===1&&ui.visible.size===1,'Spray Avenue area filter/pin mismatch');
 ui.choose('area-filter','Sulphur Mountain');check(ui.shown().length===1&&ui.visible.size===1,'Sulphur Mountain area filter/pin mismatch');
 ui.ids['grid-view-btn'].fire('click');ui.ids['map-view-btn'].fire('click');check(ui.scripts.length===1&&ui.ids['map-view-btn'].attributes['aria-pressed']==='true','Map toggles reload or lose accessibility state');
-const valid=setup('?source=reviewed&area=Canmore');check(valid.shown().length===12,'Source/area URL filters broken');
+const valid=setup('?source=reviewed&area=Canmore');check(valid.shown().length===25,'Source/area URL filters broken');
 const strip=setup('?source=reviewed&area=Banff%20Avenue%20hotel%20strip');check(strip.shown().length===12,'Banff Avenue strip source/area filter broken');
 const invalid=setup('?source=unknown&area=nowhere&price=free&type=Boat');check(invalid.shown().length===95,'Invalid URL filters alter results');
 const failure=setup();failure.ids['map-view-btn'].fire('click');const obsolete=failure.scripts[0];obsolete.onerror();check(failure.ids['hotel-grid'].style.display===''&&failure.ids['map-status'].textContent.includes('could not load'),'Map failure hides grid');
@@ -194,4 +195,4 @@ check(detail.includes('noindex={!isHotelDirectoryIndexable(hotel.slug)}'),'Unrev
 check(index.includes('<noscript>')&&index.includes('hotels.map(hotel =>')&&index.includes('hidden>'),'Complete no-JS discovery content missing');
 check(index.includes('data-source={hotel.sourceStatus}')&&index.includes('source-filter'),'Source-status controls missing');
 check(detail.includes('hotelDirectorySchema(hotel)')&&detail.includes('sourceLinks.map'),'Shared safe schema/source contract bypassed');
-console.log(JSON.stringify({assertions,discoveryRecords:95,indexableDetails:59,noindexDetails:36,reviewedFacts:56,locationOnly:1,formerNameHistories:2,newPropertyReviewsThisPhase:14,sourceMapPoints:11,propertyPhotoProfiles:55,protectedPriorScopes:38,identityHash:digest(hotels.map(h=>[h.slug,h.name,h.expediaUrl])),compilerDiagnostics:0},null,2));
+console.log(JSON.stringify({assertions,discoveryRecords:95,indexableDetails:89,noindexDetails:6,reviewedFacts:83,locationOnly:4,formerNameHistories:2,newPropertyReviewsThisPhase:14,sourceMapPoints:11,propertyPhotoProfiles:86,protectedPriorScopes:38,identityHash:digest(hotels.map(h=>[h.slug,h.name,h.expediaUrl])),compilerDiagnostics:0},null,2));
