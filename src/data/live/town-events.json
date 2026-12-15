@@ -1,29 +1,18 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-14T06:08:18.980Z",
+  "retrievedAt": "2026-12-15T04:36:04.762Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-14T06:08:18.951Z",
-      "sourceUpdatedAt": "2026-12-14T06:08:18.000Z",
-      "sourceUpdatedAtText": "Sun, 13 Dec 2026 23:08:18 -0700",
+      "retrievedAt": "2026-12-15T04:36:04.750Z",
+      "sourceUpdatedAt": "2026-12-15T04:36:04.000Z",
+      "sourceUpdatedAtText": "Mon, 14 Dec 2026 21:36:04 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
       "items": [
-        {
-          "title": "Banff Christmas Market",
-          "link": "https://banff.ca/Calendar.aspx?EID=35563",
-          "description": "The 2026 Banff Christmas Market is a magical holiday experience that blends the charm of a traditional European market with the breathtaking beauty of the Canadian Rocky Mountains. With more than 200 artisan vendors, 15 days of holiday magic, live music, an outdoor fire lounge, Santa’s House and Wor",
-          "publishedAt": "2026-11-18T22:31:22.000Z",
-          "startDate": "2026-11-19",
-          "endDate": "2026-12-13",
-          "dates": "November 19, 2026 - December 13, 2026",
-          "times": "12:00 AM - 11:59 PM",
-          "location": "Banff, AB T1L 1A1"
-        },
         {
           "title": "CPKC Holiday Train",
           "link": "https://banff.ca/Calendar.aspx?EID=35566",
@@ -62,9 +51,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-14T06:08:18.977Z",
-      "sourceUpdatedAt": "2026-12-14T06:08:18.000Z",
-      "sourceUpdatedAtText": "Sun, 13 Dec 2026 23:08:18 -0700",
+      "retrievedAt": "2026-12-15T04:36:04.760Z",
+      "sourceUpdatedAt": "2026-12-15T04:36:04.000Z",
+      "sourceUpdatedAtText": "Mon, 14 Dec 2026 21:36:04 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -104,12 +93,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1938",
           "description": "The Town of Banff has installed six new electric vehicle (EV) charging stalls in the downtown Bear Street Parkade to help residents and visitors charge while working, shopping, accessing services and enjoying downtown Banff.",
           "publishedAt": "2026-11-19T16:59:26.000Z"
-        },
-        {
-          "title": "Banff Christmas Market — Nov. 19–Dec. 13",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1937",
-          "description": "The 20256Banff Christmas Market is a magical holiday experience that blends the charm of a traditional Eropean market with the breathtaking beauty of the Canadian Rocky Mountains.",
-          "publishedAt": "2026-11-18T22:34:00.000Z"
         }
       ]
     }
