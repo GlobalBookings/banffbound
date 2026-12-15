@@ -22,11 +22,12 @@ let assertions = 0;
 const check = (condition, message) => { assertions++; if (!condition) throw new Error(message); };
 const digest = data => createHash('sha256').update(data).digest('hex');
 for (const [file,hash] of Object.entries({
-  'src/data/hotels.ts':'23d0fa31a7bfbe8ff33183eaa382e84cb7a61273e7f4ba24161dbde3bc862c07',
+  'src/data/hotels.ts':'3795bc52ae37122c4727f0ecece217505e0765bb364d31058ed770108b7df510',
   'src/data/hotelDirectory.ts':'64f85e3b92d2458e9aba8d50ef0c21d64f0a96501464f4ee1852aeaf6a49cfc1',
   'src/pages/hotel-directory/index.astro':'1125c296d95b40f218c4dad2f2a7af9dbbfc861bdd8a65677be7ba60a396dacf',
   'src/pages/hotel-directory/[slug].astro':'5e38792e77083f2c7ff16c6f9fd9bd93b32295882a3945df0c7cf323d6a316ed',
 })) check(digest(restorePriorHotelSource(file, read(file)))===hash,'Frozen directory foundation changed during landing work: '+file);
+// December 14: two broken merchant IDs replaced with clearly labelled Lake Louise searches.
 const expected = [
   ['moose-hotel-suites', '14703440', '345 Banff'],
   ['mount-royal-hotel', '688930', '138 Banff'],

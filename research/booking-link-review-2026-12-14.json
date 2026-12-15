@@ -1,0 +1,56 @@
+{
+  "reviewedOn": "2026-12-14",
+  "scope": "Native merchant identity, booking forms and sampled winter availability; not a complete re-review of every property facility or a live inventory feed.",
+  "method": "Checked published booking URLs in Chrome. Provider bot checks were allowed to clear normally; security-check and initial loading screens were not treated as unavailable products.",
+  "unavailableHotelTargets": [
+    {
+      "slug": "post-hotel-spa",
+      "retiredExpediaPropertyId": "35663"
+    },
+    {
+      "slug": "hi-lake-louise-alpine-centre",
+      "retiredExpediaPropertyId": "7700312"
+    }
+  ],
+  "hotelResolution": "Removed the stale generated referrals. Both profiles now explicitly open affiliate Lake Louise alternatives and explain that the named property must be booked through its official site.",
+  "removedOperatorOptions": [
+    "842599",
+    "945735",
+    "1159238",
+    "227326",
+    "1494997",
+    "1010159",
+    "1140913"
+  ],
+  "operatorResolution": "Retain catalogue identities with explicit exclusions, remove retired options from every guide; no replacement page is invented for a retired product.",
+  "legacyLinkCorrections": [
+    {
+      "retiredProductId": "113074",
+      "currentProductId": "738880",
+      "note": "Itinerary and winter alternatives checked; Ice Explorer and Skywalk tickets are separate."
+    },
+    {
+      "retiredProductId": "441813",
+      "currentProductId": "916190",
+      "note": "Lake Minnewanka and stargazing outing; no sunset or aurora guarantee."
+    },
+    {
+      "retiredProductId": "556595",
+      "currentProductId": "256607",
+      "note": "Current Gondola admission product. Restaurant tables and dining inclusions require a separate check."
+    }
+  ],
+  "sampleHotelDates": [
+    [
+      "2026-12-20",
+      "2026-12-22"
+    ],
+    [
+      "2027-01-10",
+      "2027-01-12"
+    ]
+  ],
+  "sampleActivityDates": "December 18-22, 2026; the Castle food experience first displayed a January 22, 2027 departure. A two-adult party was needed for the sampled helicopter offer.",
+  "availabilityLimit": "An offer observed during review does not guarantee later availability. Guests still select their exact date, party, room, pickup and terms with the merchant.",
+  "affiliateChecks": "Generated Expedia referrals retain camref 1101l3MtWX and creativeref 1011l87781. A native generated link resolved to the named Moose property with Expedia/Partnerize affiliate parameters. Activity referrals retain partner_id QW960HO."
+}

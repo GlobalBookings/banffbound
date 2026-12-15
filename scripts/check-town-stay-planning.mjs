@@ -12,8 +12,9 @@ const model = await import(`data:text/javascript;base64,${Buffer.from(bundle.out
 const { canmoreStayExamples: examples, normaliseCanmoreStayFilters: normalise, buildCanmoreStayPlan: plan } = model;
 const ids = ['lamphouse-canmore', 'malcolm-hotel', 'basecamp-lodge-canmore', 'blackstone-mountain-lodge', 'stoneridge-mountain-resort', 'copperstone-resort'];
 // Hotel conversion scope re-reviewed 27 November 2026; see check-hotel-conversions.mjs.
+// December 14: two broken merchant IDs replaced with clearly labelled Lake Louise searches.
 const frozenFiles = {
-  'src/data/hotels.ts': '23d0fa31a7bfbe8ff33183eaa382e84cb7a61273e7f4ba24161dbde3bc862c07',
+  'src/data/hotels.ts': '3795bc52ae37122c4727f0ecece217505e0765bb364d31058ed770108b7df510',
   'src/data/hotelDirectory.ts': '64f85e3b92d2458e9aba8d50ef0c21d64f0a96501464f4ee1852aeaf6a49cfc1',
   'src/pages/hotel-directory/index.astro': '1125c296d95b40f218c4dad2f2a7af9dbbfc861bdd8a65677be7ba60a396dacf',
   'src/pages/hotel-directory/[slug].astro': '5e38792e77083f2c7ff16c6f9fd9bd93b32295882a3945df0c7cf323d6a316ed',
