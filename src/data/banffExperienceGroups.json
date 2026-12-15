@@ -288,31 +288,40 @@
           "id": "reviewed-example",
           "title": "One option in detail",
           "paragraphs": [
-            "The following example describes A Morning Wildlife-Viewing Tour around Banff. Its details apply to that booking option; compare the other listings separately."
+            "The following example describes A Winter Morning Wildlife Drive from Banff. Its details apply to that booking option; compare the other listings separately."
           ]
         },
         {
-          "id": "primary-seasonal-expectations",
-          "title": "Match expectations to the season",
+          "id": "winter-viewing",
+          "title": "What a winter wildlife drive involves",
           "paragraphs": [
-            "The supplier describes spring, summer, autumn and winter as different wildlife-viewing contexts. Those distinctions matter more than an image showing a particular animal. Bears, for example, should not become a promised feature of a winter outing simply because they appear in summer material.",
-            "A flexible route can respond to observations and road conditions, but it also means a named viewpoint may not be part of every departure. Choose the guided search and interpretation format for its own value. Ask about the likely outdoor stops, time in the vehicle and what happens when weather changes the plan."
+            "The operator describes a roughly three-hour morning outing, using a heated twelve-passenger van with a maximum group of eight guests. Most viewing takes place from the vehicle, with short stops where appropriate. This is a driving and observation trip rather than a sustained winter hike.",
+            "The route can change with road conditions, weather and animal activity. Elk, deer or other wildlife may be encountered, but no species or sighting is guaranteed. Bears generally spend the winter in their dens, so bear photographs should not shape expectations for this departure. Keep the guide\u2019s instructions central at every stop."
           ]
         },
         {
-          "id": "primary-morning-journey",
-          "title": "Confirm the morning journey from your base",
+          "id": "meeting-and-comfort",
+          "title": "Plan the meeting and winter stops",
           "paragraphs": [
-            "Check the current meeting or pickup option on the selected booking and arrange the full return. Banff and Canmore are different places, and a regional marketplace label does not establish that every accommodation is served. Work backwards from the actual check-in requirement if travelling from elsewhere.",
-            "Dress for the possibility of cold outdoor stops even when the programme includes vehicle travel. Discuss participant needs, food and personal belongings directly with the operator rather than inferring inclusions from another wildlife product. Wildlife encounters remain dependent on animals and conditions, and the guide\u2019s instructions should govern any stop."
+            "The listed meeting point is the Shell station at 435 Banff Avenue. Confirm the start time and meeting instructions on the selected option and allow time to reach it from your accommodation. The booking reviewed here does not establish pickup at every hotel in Banff or Canmore.",
+            "A warm vehicle does not remove the need for winter layers, gloves and appropriate footwear for short outdoor stops. The listing describes studded winter tyres and includes binoculars. Discuss mobility or other participant needs directly with the operator before booking; a van-based itinerary still involves boarding and any optional time outdoors."
+          ]
+        },
+        {
+          "id": "choose-your-departure",
+          "title": "Check the option before paying",
+          "paragraphs": [
+            "The winter programme is described as operating between October and April 1, but the live calendar determines which days can actually be booked. A December 20, 2026 departure for two adults returned a selectable option when checked on December 14; this is a dated check, not a promise of continuing availability.",
+            "The current listing excludes children under nine. Food and drinks are not included, and eating in the van is not permitted under the listed instructions. Read the current departure time, party eligibility, cancellation terms and final price together before completing the booking. Other wildlife tours in this guide have their own rules and seasonal calendars."
           ]
         }
       ],
       "bookingChecks": [
-        "Confirm the current meeting or pickup option and return.",
-        "Ask about the actual vehicle and outdoor-stop format.",
-        "Discuss participant needs and weather-appropriate clothing.",
-        "Read the selected-date change and cancellation terms."
+        "Select the actual winter date and party before comparing the final total.",
+        "Confirm the Shell station meeting point at 435 Banff Avenue; do not assume hotel pickup.",
+        "The current listing excludes children under nine; discuss participant needs with the operator.",
+        "Bring winter layers and suitable footwear; binoculars are included.",
+        "Read the selected-date cancellation terms. Wildlife sightings and species are not guaranteed."
       ],
       "faqs": [
         {
@@ -351,13 +360,13 @@
         "1498044",
         "1534395"
       ],
-      "primaryProductId": "1260695",
+      "primaryProductId": "1498064",
       "launchState": "ready",
-      "notice": "Routes and wildlife opportunities change with the season. Confirm the actual morning meeting or pickup option.",
-      "checkedAt": "2026-10-30",
+      "notice": "Winter morning drive. Confirm the Banff meeting point and age rules; wildlife sightings are not guaranteed.",
+      "checkedAt": "2026-12-14",
       "sourceUrls": [
-        "https://www.getyourguide.com/canmore-l117485/morning-wildlife-viewing-tour-banffcanmore-pick-up-t1260695/",
-        "https://www.getyourguide.com/banff-l284/"
+        "https://www.getyourguide.com/banff-l284/banff-winter-morning-wildlife-viewing-tour-t1498064/",
+        "https://www.getyourguide.com/en-gb/banff--canmore-tours-s193646/"
       ]
     },
     {

@@ -33,7 +33,10 @@ const html=`<p title="ordinary content">Keep me</p><a href="${raw.replaceAll('&'
 const replaced=api.rewriteExpediaAnchors(html);
 assert.ok(replaced.includes(links['hotel:13652'].replaceAll('&','&amp;')));assert.ok(replaced.includes(`<script>const text='<a href="${raw}">';</script>`));assert.ok(replaced.includes('<p title="ordinary content">Keep me</p>'));
 assert.equal(api.rewriteExpediaAnchors(replaced),replaced);
+const originalReviews = new Set(['irwins-mountain-inn','bow-view-lodge','moxy-banff','mount-engadine-lodge','samesun-banff-hostel','solara-resort','super-8-canmore']);
+assert.equal([...originalReviews].filter(slug=>reviews[slug]).length,7);
 for(const [slug,review]of Object.entries(reviews)){
+ if (!originalReviews.has(slug)) continue;
  const hotel=api.directoryHotels.find(h=>h.slug===slug);
  assert.equal(hotel.sourceStatus,'reviewed');assert.equal(hotel.checkedOn,'2026-11-27');assert.ok(api.isHotelDirectoryIndexable(slug));
  assert.equal(hotel.image,review.facts.image);assert.ok(!hotel.image.includes('unsplash'));assert.equal(hotel.images.length,1);

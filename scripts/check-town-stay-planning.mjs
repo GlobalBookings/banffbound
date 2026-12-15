@@ -12,17 +12,17 @@ const model = await import(`data:text/javascript;base64,${Buffer.from(bundle.out
 const { canmoreStayExamples: examples, normaliseCanmoreStayFilters: normalise, buildCanmoreStayPlan: plan } = model;
 const ids = ['lamphouse-canmore', 'malcolm-hotel', 'basecamp-lodge-canmore', 'blackstone-mountain-lodge', 'stoneridge-mountain-resort', 'copperstone-resort'];
 // Hotel conversion scope re-reviewed 27 November 2026; see check-hotel-conversions.mjs.
-// December 14: two broken merchant IDs replaced with clearly labelled Lake Louise searches.
+// December 14: sourced booking reviews and explicit alternative cards are covered by check-held-booking-pages.mjs.
 const frozenFiles = {
-  'src/data/hotels.ts': '3795bc52ae37122c4727f0ecece217505e0765bb364d31058ed770108b7df510',
-  'src/data/hotelDirectory.ts': '64f85e3b92d2458e9aba8d50ef0c21d64f0a96501464f4ee1852aeaf6a49cfc1',
+  'src/data/hotels.ts': '0239d954ef3c9e960e6f4fe50af09c4eabbac34ad8702432eeff096c36dc2845',
+  'src/data/hotelDirectory.ts': 'e39952a3b535f602b3f6ec3ba30a1ee58cce0c85092ff078182b2bbef14086c4',
   'src/pages/hotel-directory/index.astro': '1125c296d95b40f218c4dad2f2a7af9dbbfc861bdd8a65677be7ba60a396dacf',
-  'src/pages/hotel-directory/[slug].astro': '5e38792e77083f2c7ff16c6f9fd9bd93b32295882a3945df0c7cf323d6a316ed',
+  'src/pages/hotel-directory/[slug].astro': 'b035b24f5334bff3f9953b5feea60635f8c5d6699420eb48b03d1d2fa890785a',
 };
 for (const [filename, hash] of Object.entries(frozenFiles)) assert.equal(createHash('sha256').update(restorePriorHotelSource(filename, await readFile(filename, 'utf8'))).digest('hex'), hash, `Frozen hotel source unchanged: ${filename}`);
 assert.equal(model.hotels.length, 95);
-assert.equal(model.directoryHotels.filter(hotel => hotel.sourceStatus === 'reviewed').length, 56);
-assert.equal(model.directoryHotels.filter(hotel => hotel.sourceStatus === 'location-only').length, 1);
+assert.equal(model.directoryHotels.filter(hotel => hotel.sourceStatus === 'reviewed').length, 83);
+assert.equal(model.directoryHotels.filter(hotel => hotel.sourceStatus === 'location-only').length, 4);
 assert.equal(model.directoryHotels.filter(hotel => hotel.sourceStatus === 'former-name').length, 2);
 assert.equal(model.townStayPlanningReviewedAt, '2026-10-29');
 assert.deepEqual(model.townStayUpdatedSlugs, model.towns.map(town => town.slug));

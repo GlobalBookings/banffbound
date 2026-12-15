@@ -3,7 +3,15 @@ import hotelConversionReviews from './hotelConversionReviews.json';
 
 export type HotelSourceStatus = 'reviewed' | 'location-only' | 'former-name' | 'unreviewed';
 export interface HotelSourceLink { label: string; url: string }
+export interface HotelBookingChoice {
+  id: string; name: string; url: string; address: string; image: string; imageAlt: string; description: string;
+}
+export interface HotelBookingReview {
+  checkedOn: string; mode: 'property' | 'alternatives' | 'comparison'; propertyId?: string;
+  primaryUrl?: string; alternatives: string[]; externalChoices?: HotelBookingChoice[]; notice: string; officialUrl?: string;
+}
 export interface DirectoryHotel extends Hotel {
+  bookingReview?: HotelBookingReview;
   sourceStatus: HotelSourceStatus;
   sourceStatusLabel: string;
   sourceScope: string;
@@ -294,7 +302,7 @@ export const hotelDirectoryPlanningChecks = [
 ];
 
 export function directoryHotel(hotel: Hotel): DirectoryHotel {
-  const conversionReview = (hotelConversionReviews as Record<string, { facts: Partial<Hotel>; sources: HotelSourceLink[] }>)[hotel.slug];
+  const conversionReview = (hotelConversionReviews as Record<string, { facts: Partial<Hotel>; sources: HotelSourceLink[]; scope?: 'location-only'; photoReviewed?: boolean; photoNote?: string; bookingReview?: HotelBookingReview }>)[hotel.slug];
   // New reviews replace all legacy facility/room/photo claims in their scope.
   if (conversionReview) hotel = {
     ...hotel, overview: undefined, roomFeatures: [], amenities: [], highlights: [],
@@ -305,7 +313,7 @@ export function directoryHotel(hotel: Hotel): DirectoryHotel {
     coordinateCheckedOn: undefined, coordinateNote: undefined,
     ...conversionReview.facts,
   };
-  const status: HotelSourceStatus = formerNames[hotel.slug] ? 'former-name' : hotel.slug === 'banff-boundary-lodge' ? 'location-only' : reviewed.has(hotel.slug) ? 'reviewed' : 'unreviewed';
+  const status: HotelSourceStatus = conversionReview?.scope === 'location-only' ? 'location-only' : formerNames[hotel.slug] ? 'former-name' : hotel.slug === 'banff-boundary-lodge' ? 'location-only' : reviewed.has(hotel.slug) ? 'reviewed' : 'unreviewed';
   const factual = status === 'reviewed';
   const locationOnly = status === 'location-only';
   const former = formerNames[hotel.slug];
@@ -318,16 +326,17 @@ export function directoryHotel(hotel: Hotel): DirectoryHotel {
   const sourcedPoint = (factual || locationOnly) && hotel.coordinateStatus === 'source-verified'
     && Number.isFinite(hotel.lat) && Number.isFinite(hotel.lng)
     && typeof hotel.coordinateSource === 'string' && hotel.coordinateSource.startsWith('https://');
-  const images = factual ? [...new Set([hotel.image, ...(hotel.images || [])].filter(image => typeof image === 'string' && image.trim()))] : [];
+  const images = factual || conversionReview?.photoReviewed ? [...new Set([hotel.image, ...(hotel.images || [])].filter(image => typeof image === 'string' && image.trim()))] : [];
   const description = factual || locationOnly ? hotel.description : former ? former.note : `${hotel.name} is a retained directory lead. Compare the current identity and exact address with the provider before choosing a room or arranging transport.`;
   let providerDestination: string | undefined;
   try { providerDestination = new URL(hotel.expediaUrl).searchParams.get('destination') || undefined; } catch { /* Retain the URL; the focused check rejects invalid provider URLs. */ }
   return {
     ...hotel,
-    sourceStatus: status, sourceStatusLabel, sourceScope: scope, sourceLinks,
+    sourceStatus: status, sourceStatusLabel, sourceScope: conversionReview?.bookingReview?.mode === 'comparison' ? 'An area accommodation comparison with separately named hotels, addresses and booking links; this is not a single lodging business.' : scope, sourceLinks,
+    bookingReview: conversionReview?.bookingReview,
     operationNote: operationNotes[hotel.slug],
     providerDestination,
-    photoNote: images.length ? 'Property image from a source-reviewed gallery; the pictured category or facility is not a booking inclusion.' : factual ? 'No visually verified property photo is available in this review.' : 'Unverified legacy imagery is withheld; no other property is used as a substitute.',
+    photoNote: conversionReview?.photoNote || (images.length ? 'Property image from a source-reviewed gallery; the pictured category or facility is not a booking inclusion.' : factual ? 'No visually verified property photo is available in this review.' : 'Unverified legacy imagery is withheld; no other property is used as a substitute.'),
     description, overview: factual || locationOnly ? hotel.overview : scope,
     image: images[0] || '', images,
     highlights: factual || locationOnly ? hotel.highlights : [],
@@ -358,6 +367,11 @@ export const directoryHotels = hotels.map(directoryHotel).sort((a, b) => {
 
 export function hotelDirectorySchema(hotel: DirectoryHotel) {
   const url = `https://banffbound.com/hotel-directory/${hotel.slug}/`;
+  if (hotel.bookingReview?.mode === 'comparison') return {
+    '@context': 'https://schema.org', '@type': 'CollectionPage', name: hotel.name, url, description: hotel.description,
+    mainEntity: { '@type': 'ItemList', numberOfItems: hotel.bookingReview.externalChoices?.length || 0,
+      itemListElement: (hotel.bookingReview.externalChoices || []).map((choice, index) => ({ '@type': 'ListItem', position: index + 1, name: choice.name, url: choice.url.split('?')[0] })) },
+  };
   if (hotel.sourceStatus !== 'reviewed') return {
     '@context': 'https://schema.org', '@type': 'WebPage', name: `${hotel.name}: directory record`, url,
     description: hotel.description,
