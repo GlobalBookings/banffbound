@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:51:38.469Z",
+  "updatedAt": "2026-12-17T23:22:47.129Z",
   "fireDanger": "low",
   "summary": {
     "total": 58,
@@ -313,7 +313,7 @@
           "difficulty": "Easy",
           "status": "caution",
           "condition": "Snow covered.",
-          "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Dogs on leash permitted",
+          "comment": "Dogs on leash permitted; Snowshoes or ice cleats recommended",
           "lastUpdated": "2026-12-17"
         },
         {
@@ -345,8 +345,8 @@
           "difficulty": "Easy",
           "status": "caution",
           "condition": "Snow covered.",
-          "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Dogs on leash permitted",
-          "lastUpdated": "2026-12-14"
+          "comment": "Dogs on leash permitted; Snowshoes or ice cleats recommended",
+          "lastUpdated": "2026-12-17"
         },
         {
           "name": "Taylor Lake Trail",
@@ -361,8 +361,8 @@
           "difficulty": "Easy",
           "status": "caution",
           "condition": "Snow covered.",
-          "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Dogs on leash permitted",
-          "lastUpdated": "2026-12-14"
+          "comment": "Dogs on leash permitted; Snowshoes or ice cleats recommended",
+          "lastUpdated": "2026-12-17"
         },
         {
           "name": "Mirror Lake, via Lake Agnes Trail",
@@ -825,7 +825,7 @@
       "difficulty": "Easy",
       "status": "caution",
       "condition": "Snow covered.",
-      "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Dogs on leash permitted",
+      "comment": "Dogs on leash permitted; Snowshoes or ice cleats recommended",
       "lastUpdated": "2026-12-17",
       "area": "Lake Louise Area Snowshoeing and Winter Hiking Trails"
     },
@@ -861,8 +861,8 @@
       "difficulty": "Easy",
       "status": "caution",
       "condition": "Snow covered.",
-      "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Dogs on leash permitted",
-      "lastUpdated": "2026-12-14",
+      "comment": "Dogs on leash permitted; Snowshoes or ice cleats recommended",
+      "lastUpdated": "2026-12-17",
       "area": "Lake Louise Area Snowshoeing and Winter Hiking Trails"
     },
     {
@@ -879,8 +879,8 @@
       "difficulty": "Easy",
       "status": "caution",
       "condition": "Snow covered.",
-      "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Dogs on leash permitted",
-      "lastUpdated": "2026-12-14",
+      "comment": "Dogs on leash permitted; Snowshoes or ice cleats recommended",
+      "lastUpdated": "2026-12-17",
       "area": "Lake Louise Area Snowshoeing and Winter Hiking Trails"
     },
     {
