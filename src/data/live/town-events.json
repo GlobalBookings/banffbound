@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-18T12:07:01.534Z",
+  "retrievedAt": "2026-12-18T18:40:40.020Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-18T12:07:01.533Z",
-      "sourceUpdatedAt": "2026-12-18T12:07:01.000Z",
-      "sourceUpdatedAtText": "Fri, 18 Dec 2026 05:07:01 -0700",
+      "retrievedAt": "2026-12-18T18:40:40.018Z",
+      "sourceUpdatedAt": "2026-12-18T18:40:39.000Z",
+      "sourceUpdatedAtText": "Fri, 18 Dec 2026 11:40:39 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -40,13 +40,19 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-18T12:07:01.519Z",
-      "sourceUpdatedAt": "2026-12-18T12:07:01.000Z",
-      "sourceUpdatedAtText": "Fri, 18 Dec 2026 05:07:01 -0700",
+      "retrievedAt": "2026-12-18T18:40:39.986Z",
+      "sourceUpdatedAt": "2026-12-18T18:40:39.000Z",
+      "sourceUpdatedAtText": "Fri, 18 Dec 2026 11:40:39 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
       "items": [
+        {
+          "title": "Town asks Banff residents if they experience ‘too many people’ and to describe tourism impacts",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1945",
+          "description": "The Town of Banff is inviting people who live or work in Banff to share when tourism and crowding feel out of balance, and what they'd like to experience instead, through a new project called Banff Balanced.",
+          "publishedAt": "2026-12-18T16:59:00.000Z"
+        },
         {
           "title": "New Years Eve in Banff",
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1944",
