@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-18T18:40:40.020Z",
+  "retrievedAt": "2026-12-18T23:23:52.994Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-18T18:40:40.018Z",
-      "sourceUpdatedAt": "2026-12-18T18:40:39.000Z",
-      "sourceUpdatedAtText": "Fri, 18 Dec 2026 11:40:39 -0700",
+      "retrievedAt": "2026-12-18T23:23:52.993Z",
+      "sourceUpdatedAt": "2026-12-18T23:23:52.000Z",
+      "sourceUpdatedAtText": "Fri, 18 Dec 2026 16:23:52 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -40,13 +40,19 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-18T18:40:39.986Z",
-      "sourceUpdatedAt": "2026-12-18T18:40:39.000Z",
-      "sourceUpdatedAtText": "Fri, 18 Dec 2026 11:40:39 -0700",
+      "retrievedAt": "2026-12-18T23:23:52.979Z",
+      "sourceUpdatedAt": "2026-12-18T23:23:52.000Z",
+      "sourceUpdatedAtText": "Fri, 18 Dec 2026 16:23:52 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
       "items": [
+        {
+          "title": "Winter Solstice Community Lantern Skate — December 21",
+          "link": "https://banff.ca/CivicAlerts.aspx?aid=1934",
+          "description": "Banff and Bow Valley residents, create your own beautiful lantern! We will all light up our lanterns for an evening skate, where we will enjoy some live local music and stay warm sipping hot tea by the fire.",
+          "publishedAt": "2026-12-18T18:42:00.000Z"
+        },
         {
           "title": "Town asks Banff residents if they experience ‘too many people’ and to describe tourism impacts",
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1945",
@@ -58,12 +64,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1944",
           "description": "Bundle up and join us for a free family-friendly New Year’s Eve gathering on Thursday, December 31, in beautiful Banff National Park.",
           "publishedAt": "2026-12-17T23:16:00.000Z"
-        },
-        {
-          "title": "Winter Solstice Community Lantern Skate — December 21",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1934",
-          "description": "Banff and Bow Valley residents, create your own beautiful lantern! We will all light up our lanterns for an evening skate, where we will enjoy some live local music and stay warm sipping hot tea by the fire.",
-          "publishedAt": "2026-12-17T21:14:00.000Z"
         },
         {
           "title": "Young artists create mural on Banff’s main gateway",
