@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-19T16:38:21.632Z",
+  "retrievedAt": "2026-12-19T20:56:49.871Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-19T16:38:21.631Z",
-      "sourceUpdatedAt": "2026-12-19T16:38:21.000Z",
-      "sourceUpdatedAtText": "Sat, 19 Dec 2026 09:38:21 -0700",
+      "retrievedAt": "2026-12-19T20:56:49.870Z",
+      "sourceUpdatedAt": "2026-12-19T20:56:49.000Z",
+      "sourceUpdatedAtText": "Sat, 19 Dec 2026 13:56:49 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -40,9 +40,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-19T16:38:21.611Z",
-      "sourceUpdatedAt": "2026-12-19T16:38:21.000Z",
-      "sourceUpdatedAtText": "Sat, 19 Dec 2026 09:38:21 -0700",
+      "retrievedAt": "2026-12-19T20:56:49.842Z",
+      "sourceUpdatedAt": "2026-12-19T20:56:49.000Z",
+      "sourceUpdatedAtText": "Sat, 19 Dec 2026 13:56:49 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -88,12 +88,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1940",
           "description": "2026 construction season wraps up $77 million worth of investment in 47 projects - 98% on time and 98% on or below budget - providing the roadways, sewer and water systems, facilities and housing that Banffites need today and into the future.",
           "publishedAt": "2026-11-26T14:57:00.000Z"
-        },
-        {
-          "title": "Town of Banff brings more power to the people (in EVs)",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1938",
-          "description": "The Town of Banff has installed six new electric vehicle (EV) charging stalls in the downtown Bear Street Parkade to help residents and visitors charge while working, shopping, accessing services and enjoying downtown Banff.",
-          "publishedAt": "2026-11-19T16:59:26.000Z"
         }
       ]
     }

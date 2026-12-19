@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:38:21.886Z",
+  "updatedAt": "2026-12-19T20:56:49.563Z",
   "fireDanger": "low",
   "summary": {
     "total": 58,
@@ -389,25 +389,25 @@
           "name": "Moraine Lake Road",
           "difficulty": "Easy",
           "status": "open",
-          "condition": "Good.",
-          "comment": "Fresh snow covering track set; Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; Double trackset and s",
-          "lastUpdated": "2026-12-18"
+          "condition": "See comment section",
+          "comment": "Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; No dogs allowed; Please avoid walking, cycling or sn",
+          "lastUpdated": "2026-12-19"
         },
         {
           "name": "Lower Tramline",
           "difficulty": "Moderate",
           "status": "open",
           "condition": "Good.",
-          "comment": "Fresh snow covering track set; CAUTION! - The Tramline section \"3A\" (trail between the Lower Tramline and the Bow River bridge on Lake Louise Drive) is steep, narrow, has sharp turns and is not tracks",
-          "lastUpdated": "2026-12-18"
+          "comment": "CAUTION! - The Tramline section \"3A\" (trail between the Lower Tramline and the Bow River bridge on Lake Louise Drive) is steep, narrow, has sharp turns and is not trackset; The Lower Tramline \"3B\" is ",
+          "lastUpdated": "2026-12-19"
         },
         {
           "name": "Upper Tramline",
           "difficulty": "Moderate",
           "status": "open",
           "condition": "Good.",
-          "comment": "Fresh snow covering track set; Single trackset; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
-          "lastUpdated": "2026-12-18"
+          "comment": "Single trackset; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
+          "lastUpdated": "2026-12-19"
         },
         {
           "name": "Lake Louise Loop",
@@ -429,9 +429,9 @@
           "name": "Great Divide Trail",
           "difficulty": "Easy",
           "status": "open",
-          "condition": "Good.",
-          "comment": "Fresh snow covering track set; Double trackset and skate-skiing lane; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
-          "lastUpdated": "2026-12-18"
+          "condition": "See comment section",
+          "comment": "No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks; Single trackset and skate-skiing lane",
+          "lastUpdated": "2026-12-19"
         },
         {
           "name": "Peyto Trail",
@@ -905,9 +905,9 @@
       "name": "Moraine Lake Road",
       "difficulty": "Easy",
       "status": "open",
-      "condition": "Good.",
-      "comment": "Fresh snow covering track set; Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; Double trackset and s",
-      "lastUpdated": "2026-12-18",
+      "condition": "See comment section",
+      "comment": "Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; No dogs allowed; Please avoid walking, cycling or sn",
+      "lastUpdated": "2026-12-19",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
@@ -915,8 +915,8 @@
       "difficulty": "Moderate",
       "status": "open",
       "condition": "Good.",
-      "comment": "Fresh snow covering track set; CAUTION! - The Tramline section \"3A\" (trail between the Lower Tramline and the Bow River bridge on Lake Louise Drive) is steep, narrow, has sharp turns and is not tracks",
-      "lastUpdated": "2026-12-18",
+      "comment": "CAUTION! - The Tramline section \"3A\" (trail between the Lower Tramline and the Bow River bridge on Lake Louise Drive) is steep, narrow, has sharp turns and is not trackset; The Lower Tramline \"3B\" is ",
+      "lastUpdated": "2026-12-19",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
@@ -924,8 +924,8 @@
       "difficulty": "Moderate",
       "status": "open",
       "condition": "Good.",
-      "comment": "Fresh snow covering track set; Single trackset; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
-      "lastUpdated": "2026-12-18",
+      "comment": "Single trackset; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
+      "lastUpdated": "2026-12-19",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
@@ -950,9 +950,9 @@
       "name": "Great Divide Trail",
       "difficulty": "Easy",
       "status": "open",
-      "condition": "Good.",
-      "comment": "Fresh snow covering track set; Double trackset and skate-skiing lane; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
-      "lastUpdated": "2026-12-18",
+      "condition": "See comment section",
+      "comment": "No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks; Single trackset and skate-skiing lane",
+      "lastUpdated": "2026-12-19",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
