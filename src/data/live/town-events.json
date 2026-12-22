@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-22T05:49:17.513Z",
+  "retrievedAt": "2026-12-22T13:37:25.966Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-22T05:49:17.512Z",
-      "sourceUpdatedAt": "2026-12-22T05:49:17.000Z",
-      "sourceUpdatedAtText": "Mon, 21 Dec 2026 22:49:17 -0700",
+      "retrievedAt": "2026-12-22T13:37:25.936Z",
+      "sourceUpdatedAt": "2026-12-22T13:37:25.000Z",
+      "sourceUpdatedAtText": "Tue, 22 Dec 2026 06:37:25 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -29,9 +29,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-22T05:49:17.500Z",
-      "sourceUpdatedAt": "2026-12-22T05:49:17.000Z",
-      "sourceUpdatedAtText": "Mon, 21 Dec 2026 22:49:17 -0700",
+      "retrievedAt": "2026-12-22T13:37:25.962Z",
+      "sourceUpdatedAt": "2026-12-22T13:37:25.000Z",
+      "sourceUpdatedAtText": "Tue, 22 Dec 2026 06:37:25 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -41,12 +41,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1946",
           "description": "Town of Banff facilities will have adjusted hours and closures over the holiday season.",
           "publishedAt": "2026-12-21T22:46:37.000Z"
-        },
-        {
-          "title": "Winter Solstice Community Lantern Skate — December 21",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1934",
-          "description": "Banff and Bow Valley residents, create your own beautiful lantern! We will all light up our lanterns for an evening skate, where we will enjoy some live local music and stay warm sipping hot tea by the fire.",
-          "publishedAt": "2026-12-18T18:42:00.000Z"
         },
         {
           "title": "Town asks Banff residents if they experience ‘too many people’ and to describe tourism impacts",
