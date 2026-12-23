@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T17:03:38.112Z",
+  "updatedAt": "2026-12-23T22:38:49.088Z",
   "fireDanger": "low",
   "summary": {
     "total": 58,
-    "open": 21,
-    "caution": 35,
-    "closed": 2
+    "open": 23,
+    "caution": 34,
+    "closed": 1
   },
   "areas": [
     {
@@ -129,16 +129,16 @@
           "name": "Spray River Winter: West Trail",
           "difficulty": "Easy",
           "status": "open",
-          "condition": "Packed.",
-          "comment": "Check the important bulletins for more information; No dogs allowed; Snowmobile packed",
+          "condition": "Good.",
+          "comment": "Access across CP railway tracks only via Lake Louise Drive sidewalk underpass.; Access across CP railway tracks only via Lake Louise Drive sidewalk underpass.",
           "lastUpdated": "2026-12-23"
         },
         {
           "name": "Spray River Winter: East Trail",
           "difficulty": "Easy",
-          "status": "closed",
-          "condition": "Partially Closed",
-          "comment": "Check the important bulletins for more information; No dogs allowed; Snowmobile packed",
+          "status": "open",
+          "condition": "Good.",
+          "comment": "Single trackset; Flat packed; Partially closed; No dogs allowed; Biking excluding e-bikes is allowed; Check the important bulletins for more information",
           "lastUpdated": "2026-12-23"
         },
         {
@@ -192,9 +192,9 @@
         {
           "name": "Goat Creek Winter Trail",
           "difficulty": "Moderate",
-          "status": "caution",
-          "condition": "Snow covered.",
-          "comment": "Snowmobile packed; No dogs allowed; Check the important bulletins for more information",
+          "status": "open",
+          "condition": "Good.",
+          "comment": "Single trackset; Flat packed; No dogs allowed; Biking excluding e-bikes is allowed; Check the important bulletins for more information",
           "lastUpdated": "2026-12-23"
         },
         {
@@ -635,17 +635,17 @@
       "name": "Spray River Winter: West Trail",
       "difficulty": "Easy",
       "status": "open",
-      "condition": "Packed.",
-      "comment": "Check the important bulletins for more information; No dogs allowed; Snowmobile packed",
+      "condition": "Good.",
+      "comment": "Access across CP railway tracks only via Lake Louise Drive sidewalk underpass.; Access across CP railway tracks only via Lake Louise Drive sidewalk underpass.",
       "lastUpdated": "2026-12-23",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
       "name": "Spray River Winter: East Trail",
       "difficulty": "Easy",
-      "status": "closed",
-      "condition": "Partially Closed",
-      "comment": "Check the important bulletins for more information; No dogs allowed; Snowmobile packed",
+      "status": "open",
+      "condition": "Good.",
+      "comment": "Single trackset; Flat packed; Partially closed; No dogs allowed; Biking excluding e-bikes is allowed; Check the important bulletins for more information",
       "lastUpdated": "2026-12-23",
       "area": "Banff Area Cross-Country Ski Trails"
     },
@@ -706,9 +706,9 @@
     {
       "name": "Goat Creek Winter Trail",
       "difficulty": "Moderate",
-      "status": "caution",
-      "condition": "Snow covered.",
-      "comment": "Snowmobile packed; No dogs allowed; Check the important bulletins for more information",
+      "status": "open",
+      "condition": "Good.",
+      "comment": "Single trackset; Flat packed; No dogs allowed; Biking excluding e-bikes is allowed; Check the important bulletins for more information",
       "lastUpdated": "2026-12-23",
       "area": "Banff Area Cross-Country Ski Trails"
     },
