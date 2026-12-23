@@ -1,24 +1,24 @@
 {
   "provider": "Environment and Climate Change Canada",
   "licenceUrl": "https://eccc-msc.github.io/open-data/licence/readme_en/",
-  "updatedAt": "2026-12-23T01:58:49.134Z",
+  "updatedAt": "2026-12-23T08:39:53.539Z",
   "banff": {
     "sourceUrl": "https://weather.gc.ca/en/location/index.html?coords=51.18,-115.57",
     "current": {
-      "temp": -17.8,
+      "temp": -19.2,
       "condition": "Not observed",
       "icon": "🌡️",
-      "humidity": 86,
-      "wind": "WSW 4 km/h",
-      "observedAt": "2026-12-23T01:00:00.000Z",
+      "humidity": 79,
+      "wind": "WSW 5 km/h",
+      "observedAt": "2026-12-23T08:00:00.000Z",
       "station": "Banff"
     },
-    "forecastIssuedAt": "2026-12-22T22:00:00.000Z",
+    "forecastIssuedAt": "2026-12-23T04:51:00.000Z",
     "forecast": [
       {
         "day": "Tuesday night",
         "high": null,
-        "low": -16,
+        "low": -19,
         "condition": "Clear"
       },
       {
@@ -92,20 +92,20 @@
   "lakeLouise": {
     "sourceUrl": "https://weather.gc.ca/en/location/index.html?coords=51.425,-116.181",
     "current": {
-      "temp": -17.1,
+      "temp": -18.8,
       "condition": "Not observed",
       "icon": "🌡️",
       "humidity": 85,
-      "wind": "WSW 8 km/h",
-      "observedAt": "2026-12-23T01:00:00.000Z",
+      "wind": "WSW 27 km/h",
+      "observedAt": "2026-12-23T08:00:00.000Z",
       "station": "Yoho National Park"
     },
-    "forecastIssuedAt": "2026-12-22T22:00:00.000Z",
+    "forecastIssuedAt": "2026-12-23T04:51:00.000Z",
     "forecast": [
       {
         "day": "Tonight (Tue, 22 Dec)",
         "high": null,
-        "low": -16,
+        "low": -19,
         "condition": "Clear"
       },
       {
