@@ -1,31 +1,31 @@
 {
   "provider": "Environment and Climate Change Canada",
   "licenceUrl": "https://eccc-msc.github.io/open-data/licence/readme_en/",
-  "updatedAt": "2026-12-24T13:24:22.955Z",
+  "updatedAt": "2026-12-24T19:49:12.340Z",
   "banff": {
     "sourceUrl": "https://weather.gc.ca/en/location/index.html?coords=51.18,-115.57",
     "current": {
-      "temp": -10,
+      "temp": -8.3,
       "condition": "Not observed",
       "icon": "🌡️",
-      "humidity": 78,
-      "wind": "SW 21 km/h, gusts 38 km/h",
-      "observedAt": "2026-12-24T13:00:00.000Z",
+      "humidity": 82,
+      "wind": "SW 11 km/h",
+      "observedAt": "2026-12-24T19:00:00.000Z",
       "station": "Banff"
     },
-    "forecastIssuedAt": "2026-12-24T11:00:00.000Z",
+    "forecastIssuedAt": "2026-12-24T17:00:00.000Z",
     "forecast": [
       {
         "day": "Thursday",
         "high": -6,
         "low": null,
-        "condition": "Chance of flurries"
+        "condition": "A few flurries"
       },
       {
         "day": "Thursday night",
         "high": null,
         "low": -9,
-        "condition": "Chance of flurries"
+        "condition": "A few flurries"
       },
       {
         "day": "Friday",
@@ -98,27 +98,27 @@
   "lakeLouise": {
     "sourceUrl": "https://weather.gc.ca/en/location/index.html?coords=51.425,-116.181",
     "current": {
-      "temp": -12.9,
+      "temp": -10.7,
       "condition": "Not observed",
       "icon": "🌡️",
-      "humidity": 87,
-      "wind": "W 39 km/h, gusts 52 km/h",
-      "observedAt": "2026-12-24T13:00:00.000Z",
+      "humidity": 88,
+      "wind": "WSW 29 km/h, gusts 38 km/h",
+      "observedAt": "2026-12-24T19:00:00.000Z",
       "station": "Yoho National Park"
     },
-    "forecastIssuedAt": "2026-12-24T11:00:00.000Z",
+    "forecastIssuedAt": "2026-12-24T17:00:00.000Z",
     "forecast": [
       {
         "day": "Today (Thu, 24 Dec)",
         "high": -6,
         "low": null,
-        "condition": "Chance of flurries"
+        "condition": "A few flurries"
       },
       {
         "day": "Tonight (Thu, 24 Dec)",
         "high": null,
         "low": -9,
-        "condition": "Chance of flurries"
+        "condition": "A few flurries"
       },
       {
         "day": "Fri, 25 Dec",
