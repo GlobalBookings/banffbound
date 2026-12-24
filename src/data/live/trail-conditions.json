@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:49:22.158Z",
+  "updatedAt": "2026-12-24T23:57:08.447Z",
   "fireDanger": "low",
   "summary": {
     "total": 58,
@@ -136,9 +136,9 @@
         {
           "name": "Spray River Winter: East Trail",
           "difficulty": "Easy",
-          "status": "open",
-          "condition": "Good.",
-          "comment": "Single trackset; Flat packed; Partially closed; No dogs allowed; Biking excluding e-bikes is allowed; Check the important bulletins for more information",
+          "status": "caution",
+          "condition": "Not recommended.",
+          "comment": "Snowmobile packed; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Partially closed; No dogs allowed; Check the important bulletins for more information",
           "lastUpdated": "2026-12-24"
         },
         {
@@ -184,9 +184,9 @@
         {
           "name": "Cascade Valley Winter Trail: Cascade River bridge to Stoney Creek",
           "difficulty": "Easy",
-          "status": "caution",
-          "condition": "Snow covered.",
-          "comment": "Trail groomed; No dogs allowed; Check the important bulletins for more information",
+          "status": "open",
+          "condition": "Good.",
+          "comment": "Single trackset; Flat packed; No dogs allowed; Check the important bulletins for more information",
           "lastUpdated": "2026-12-24"
         },
         {
@@ -222,8 +222,8 @@
           "name": "Spray River East Winter Trail",
           "difficulty": "Easy",
           "status": "open",
-          "condition": "Good.",
-          "comment": "Flat packed; No dogs allowed; Biking excluding e-bikes is allowed; Partially closed; Check the important bulletins for more information",
+          "condition": "Fair.",
+          "comment": "No dogs allowed; Biking excluding e-bikes is allowed; Partially closed; Check the important bulletins for more information; Snowmobile packed; Thin snow cover over uneven surface. More snow is needed ",
           "lastUpdated": "2026-12-24"
         },
         {
@@ -643,9 +643,9 @@
     {
       "name": "Spray River Winter: East Trail",
       "difficulty": "Easy",
-      "status": "open",
-      "condition": "Good.",
-      "comment": "Single trackset; Flat packed; Partially closed; No dogs allowed; Biking excluding e-bikes is allowed; Check the important bulletins for more information",
+      "status": "caution",
+      "condition": "Not recommended.",
+      "comment": "Snowmobile packed; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Partially closed; No dogs allowed; Check the important bulletins for more information",
       "lastUpdated": "2026-12-24",
       "area": "Banff Area Cross-Country Ski Trails"
     },
@@ -697,9 +697,9 @@
     {
       "name": "Cascade Valley Winter Trail: Cascade River bridge to Stoney Creek",
       "difficulty": "Easy",
-      "status": "caution",
-      "condition": "Snow covered.",
-      "comment": "Trail groomed; No dogs allowed; Check the important bulletins for more information",
+      "status": "open",
+      "condition": "Good.",
+      "comment": "Single trackset; Flat packed; No dogs allowed; Check the important bulletins for more information",
       "lastUpdated": "2026-12-24",
       "area": "Banff Area Cross-Country Ski Trails"
     },
@@ -734,8 +734,8 @@
       "name": "Spray River East Winter Trail",
       "difficulty": "Easy",
       "status": "open",
-      "condition": "Good.",
-      "comment": "Flat packed; No dogs allowed; Biking excluding e-bikes is allowed; Partially closed; Check the important bulletins for more information",
+      "condition": "Fair.",
+      "comment": "No dogs allowed; Biking excluding e-bikes is allowed; Partially closed; Check the important bulletins for more information; Snowmobile packed; Thin snow cover over uneven surface. More snow is needed ",
       "lastUpdated": "2026-12-24",
       "area": "Banff Area Fat Biking Trails"
     },
