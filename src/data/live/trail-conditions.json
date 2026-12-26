@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T18:39:47.230Z",
+  "updatedAt": "2026-12-26T23:25:43.105Z",
   "fireDanger": "low",
   "summary": {
     "total": 58,
-    "open": 23,
-    "caution": 34,
+    "open": 24,
+    "caution": 33,
     "closed": 1
   },
   "areas": [
@@ -145,8 +145,8 @@
           "name": "Sundance Winter Trail",
           "difficulty": "Easy",
           "status": "open",
-          "condition": "Packed.",
-          "comment": "Dogs on leash permitted; Snowmobile packed",
+          "condition": "Fair.",
+          "comment": "Double trackset and skate-skiing lane; Dogs on leash permitted",
           "lastUpdated": "2026-12-26"
         },
         {
@@ -160,9 +160,9 @@
         {
           "name": "Healy Creek Winter Trail",
           "difficulty": "Easy",
-          "status": "caution",
-          "condition": "Not recommended.",
-          "comment": "Not yet maintained; Dogs on leash permitted; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks",
+          "status": "open",
+          "condition": "Fair.",
+          "comment": "Single trackset; Flat packed; Dogs on leash permitted; Biking excluding e-bikes is allowed",
           "lastUpdated": "2026-12-26"
         },
         {
@@ -653,8 +653,8 @@
       "name": "Sundance Winter Trail",
       "difficulty": "Easy",
       "status": "open",
-      "condition": "Packed.",
-      "comment": "Dogs on leash permitted; Snowmobile packed",
+      "condition": "Fair.",
+      "comment": "Double trackset and skate-skiing lane; Dogs on leash permitted",
       "lastUpdated": "2026-12-26",
       "area": "Banff Area Cross-Country Ski Trails"
     },
@@ -670,9 +670,9 @@
     {
       "name": "Healy Creek Winter Trail",
       "difficulty": "Easy",
-      "status": "caution",
-      "condition": "Not recommended.",
-      "comment": "Not yet maintained; Dogs on leash permitted; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks",
+      "status": "open",
+      "condition": "Fair.",
+      "comment": "Single trackset; Flat packed; Dogs on leash permitted; Biking excluding e-bikes is allowed",
       "lastUpdated": "2026-12-26",
       "area": "Banff Area Cross-Country Ski Trails"
     },

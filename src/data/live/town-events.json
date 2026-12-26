@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-26T18:39:47.070Z",
+  "retrievedAt": "2026-12-26T23:25:42.942Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-26T18:39:47.068Z",
-      "sourceUpdatedAt": "2026-12-26T18:39:46.000Z",
-      "sourceUpdatedAtText": "Sat, 26 Dec 2026 11:39:46 -0700",
+      "retrievedAt": "2026-12-26T23:25:42.922Z",
+      "sourceUpdatedAt": "2026-12-26T23:25:42.000Z",
+      "sourceUpdatedAtText": "Sat, 26 Dec 2026 16:25:42 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -29,9 +29,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-26T18:39:47.020Z",
-      "sourceUpdatedAt": "2026-12-26T18:38:59.000Z",
-      "sourceUpdatedAtText": "Sat, 26 Dec 2026 11:38:59 -0700",
+      "retrievedAt": "2026-12-26T23:25:42.940Z",
+      "sourceUpdatedAt": "2026-12-26T23:25:42.000Z",
+      "sourceUpdatedAtText": "Sat, 26 Dec 2026 16:25:42 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -71,12 +71,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1942",
           "description": "Started in Banff with a few buses two decades ago, for the first time ever, Roam Public Transit provided 2 million rides in one year, on the four local town of Banff routes. Now with 40 buses and 14 routes, Roam exceeds 3.1 million annual rides.",
           "publishedAt": "2026-12-01T18:01:45.000Z"
-        },
-        {
-          "title": "Banff's draft budget prioritizes resident needs and sustainability",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1941",
-          "description": "Residents are invited to participate in seven days of service review for budget deliberations about the services, programs and infrastructure investments that residents use and rely on every day.",
-          "publishedAt": "2026-11-26T22:00:00.000Z"
         }
       ]
     }
