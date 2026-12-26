@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-26T12:34:29.910Z",
+  "retrievedAt": "2026-12-26T18:39:47.070Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-26T12:34:29.887Z",
-      "sourceUpdatedAt": "2026-12-26T12:34:29.000Z",
-      "sourceUpdatedAtText": "Sat, 26 Dec 2026 05:34:29 -0700",
+      "retrievedAt": "2026-12-26T18:39:47.068Z",
+      "sourceUpdatedAt": "2026-12-26T18:39:46.000Z",
+      "sourceUpdatedAtText": "Sat, 26 Dec 2026 11:39:46 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -29,9 +29,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-26T12:34:29.905Z",
-      "sourceUpdatedAt": "2026-12-26T12:34:29.000Z",
-      "sourceUpdatedAtText": "Sat, 26 Dec 2026 05:34:29 -0700",
+      "retrievedAt": "2026-12-26T18:39:47.020Z",
+      "sourceUpdatedAt": "2026-12-26T18:38:59.000Z",
+      "sourceUpdatedAtText": "Sat, 26 Dec 2026 11:38:59 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -77,12 +77,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1941",
           "description": "Residents are invited to participate in seven days of service review for budget deliberations about the services, programs and infrastructure investments that residents use and rely on every day.",
           "publishedAt": "2026-11-26T22:00:00.000Z"
-        },
-        {
-          "title": "Banff’s infrastructure investments build benefits for residents",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1940",
-          "description": "2026 construction season wraps up $77 million worth of investment in 47 projects - 98% on time and 98% on or below budget - providing the roadways, sewer and water systems, facilities and housing that Banffites need today and into the future.",
-          "publishedAt": "2026-11-26T14:57:00.000Z"
         }
       ]
     }
