@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:05:41.084Z",
+  "updatedAt": "2026-12-28T15:45:18.258Z",
   "fireDanger": "low",
   "summary": {
     "total": 58,
@@ -17,7 +17,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow",
-          "lastUpdated": "2026-12-27"
+          "lastUpdated": "2026-12-28"
         },
         {
           "name": "Marsh Winter Loop",
@@ -520,7 +520,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow",
-      "lastUpdated": "2026-12-27",
+      "lastUpdated": "2026-12-28",
       "area": "Banff Area Winter Walking Trails"
     },
     {
