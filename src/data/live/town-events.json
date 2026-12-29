@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-28T15:45:18.385Z",
+  "retrievedAt": "2026-12-29T00:29:27.982Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-28T15:45:18.382Z",
-      "sourceUpdatedAt": "2026-12-28T15:45:18.000Z",
-      "sourceUpdatedAtText": "Mon, 28 Dec 2026 08:45:18 -0700",
+      "retrievedAt": "2026-12-29T00:29:27.981Z",
+      "sourceUpdatedAt": "2026-12-29T00:29:27.000Z",
+      "sourceUpdatedAtText": "Mon, 28 Dec 2026 17:29:27 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -40,9 +40,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-28T15:45:18.154Z",
-      "sourceUpdatedAt": "2026-12-28T15:42:01.000Z",
-      "sourceUpdatedAtText": "Mon, 28 Dec 2026 08:42:01 -0700",
+      "retrievedAt": "2026-12-29T00:29:27.723Z",
+      "sourceUpdatedAt": "2026-12-29T00:26:43.000Z",
+      "sourceUpdatedAtText": "Mon, 28 Dec 2026 17:26:43 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,

@@ -1,35 +1,29 @@
 {
   "provider": "Environment and Climate Change Canada",
   "licenceUrl": "https://eccc-msc.github.io/open-data/licence/readme_en/",
-  "updatedAt": "2026-12-28T15:45:18.241Z",
+  "updatedAt": "2026-12-29T00:29:27.888Z",
   "banff": {
     "sourceUrl": "https://weather.gc.ca/en/location/index.html?coords=51.18,-115.57",
     "current": {
-      "temp": -6.6,
+      "temp": -4.8,
       "condition": "Not observed",
       "icon": "🌡️",
-      "humidity": 81,
-      "wind": "SW 19 km/h, gusts 38 km/h",
-      "observedAt": "2026-12-28T15:00:00.000Z",
+      "humidity": 76,
+      "wind": "SW 14 km/h, gusts 32 km/h",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "station": "Banff"
     },
-    "forecastIssuedAt": "2026-12-28T11:00:00.000Z",
+    "forecastIssuedAt": "2026-12-28T22:00:00.000Z",
     "forecast": [
-      {
-        "day": "Monday",
-        "high": 2,
-        "low": null,
-        "condition": "A mix of sun and cloud"
-      },
       {
         "day": "Monday night",
         "high": null,
-        "low": -7,
+        "low": -6,
         "condition": "A few clouds"
       },
       {
         "day": "Tuesday",
-        "high": 0,
+        "high": -1,
         "low": null,
         "condition": "Mainly sunny"
       },
@@ -37,31 +31,31 @@
         "day": "Tuesday night",
         "high": null,
         "low": -8,
-        "condition": "Clear"
+        "condition": "A few clouds"
       },
       {
         "day": "Wednesday",
-        "high": -1,
+        "high": -3,
         "low": null,
-        "condition": "A mix of sun and cloud"
+        "condition": "Sunny"
       },
       {
         "day": "Wednesday night",
         "high": null,
         "low": -7,
-        "condition": "Clear"
+        "condition": "Periods of snow"
       },
       {
         "day": "Thursday",
-        "high": 0,
+        "high": -3,
         "low": null,
-        "condition": "A mix of sun and cloud"
+        "condition": "Periods of snow"
       },
       {
         "day": "Thursday night",
         "high": null,
-        "low": -9,
-        "condition": "Clear"
+        "low": -7,
+        "condition": "Cloudy periods"
       },
       {
         "day": "Friday",
@@ -72,14 +66,14 @@
       {
         "day": "Friday night",
         "high": null,
-        "low": -15,
+        "low": -16,
         "condition": "Clear"
       },
       {
         "day": "Saturday",
         "high": -7,
         "low": null,
-        "condition": "A mix of sun and cloud"
+        "condition": "Chance of flurries"
       },
       {
         "day": "Saturday night",
@@ -98,31 +92,25 @@
   "lakeLouise": {
     "sourceUrl": "https://weather.gc.ca/en/location/index.html?coords=51.425,-116.181",
     "current": {
-      "temp": -6.3,
+      "temp": -7,
       "condition": "Not observed",
       "icon": "🌡️",
-      "humidity": 96,
-      "wind": "W 23 km/h, gusts 37 km/h",
-      "observedAt": "2026-12-28T15:00:00.000Z",
+      "humidity": 93,
+      "wind": "WSW 39 km/h, gusts 48 km/h",
+      "observedAt": "2026-12-29T00:00:00.000Z",
       "station": "Yoho National Park"
     },
-    "forecastIssuedAt": "2026-12-28T11:00:00.000Z",
+    "forecastIssuedAt": "2026-12-28T22:00:00.000Z",
     "forecast": [
-      {
-        "day": "Today (Mon, 28 Dec)",
-        "high": 2,
-        "low": null,
-        "condition": "A mix of sun and cloud"
-      },
       {
         "day": "Tonight (Mon, 28 Dec)",
         "high": null,
-        "low": -7,
+        "low": -6,
         "condition": "A few clouds"
       },
       {
         "day": "Tue, 29 Dec",
-        "high": 0,
+        "high": -1,
         "low": null,
         "condition": "Mainly sunny"
       },
@@ -130,31 +118,31 @@
         "day": "Night (Tue, 29 Dec)",
         "high": null,
         "low": -8,
-        "condition": "Clear"
+        "condition": "A few clouds"
       },
       {
         "day": "Wed, 30 Dec",
-        "high": -1,
+        "high": -3,
         "low": null,
-        "condition": "A mix of sun and cloud"
+        "condition": "Sunny"
       },
       {
         "day": "Night (Wed, 30 Dec)",
         "high": null,
         "low": -7,
-        "condition": "Clear"
+        "condition": "Periods of snow"
       },
       {
         "day": "Thu, 31 Dec",
-        "high": 0,
+        "high": -3,
         "low": null,
-        "condition": "A mix of sun and cloud"
+        "condition": "Periods of snow"
       },
       {
         "day": "Night (Thu, 31 Dec)",
         "high": null,
-        "low": -9,
-        "condition": "Clear"
+        "low": -7,
+        "condition": "Cloudy periods"
       },
       {
         "day": "Fri, 1 Jan",
@@ -165,14 +153,14 @@
       {
         "day": "Night (Fri, 1 Jan)",
         "high": null,
-        "low": -15,
+        "low": -16,
         "condition": "Clear"
       },
       {
         "day": "Sat, 2 Jan",
         "high": -7,
         "low": null,
-        "condition": "A mix of sun and cloud"
+        "condition": "Chance of flurries"
       },
       {
         "day": "Night (Sat, 2 Jan)",
