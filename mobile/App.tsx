@@ -3,6 +3,8 @@ import {
   Alert,
   Image,
   ImageBackground,
+  Keyboard,
+  KeyboardAvoidingView,
   Linking,
   Modal,
   Platform,
@@ -13,9 +15,8 @@ import {
   Text,
   TextInput,
   View,
-  useWindowDimensions,
 } from "react-native";
-import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
+import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from "react-native-safe-area-context";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { LinearGradient } from "expo-linear-gradient";
 import { StatusBar } from "expo-status-bar";
@@ -91,12 +92,23 @@ import {
   shareTripPack,
   pickTripPack,
 } from "./src/lib/offline";
-import MapBrowser from "./src/components/MapBrowser";
+import {Today, StopTools, DayPanel, ImportDay, LakePlanner, ExploreMatches, calendarDraft,photo} from './src/components/Companion';
+import {DateControl} from './src/components/DateControl';
+import {refreshWidget} from './src/lib/widget';
+import {parseDay} from './src/lib/publicDay';
+import {stopKey,stopName,pinById,placeById,addStop,dayStops} from './src/lib/places';
+import {suggestedSeason} from './src/lib/trip';
+import {AppState as Lifecycle} from 'react-native';
+import * as Network from 'expo-network';
+import MapBrowser, {MapDetails} from "./src/components/MapBrowser";
 import SearchInput, { type SearchInputHandle } from "./src/components/SearchInput";
 import { mapPoints } from "./src/data/map.generated";
 import CommerceBrowser, { RelatedCommerceLinks } from "./src/components/CommerceBrowser";
 import type { CommerceSection } from "./src/data/commerce";
-import { isAllowedCommerceUrl } from "./src/lib/commerce";
+import { admissionGuidance } from "./src/lib/admission";
+import { currentCatalogue,useCatalogueRefresh } from "./src/lib/useCatalogue";
+import { handoff,type Placement } from "./src/lib/catalogue";
+import { appLayout } from "./src/lib/appLayout";
 import {
   Button,
   Card,
@@ -124,6 +136,10 @@ const exploreModes: { id: ExploreMode; title: string; icon: keyof typeof Ionicon
   { id: "extras", title: "Trip extras", icon: "bag-outline" },
 ];
 type Panel =
+  | {type:"lake"}
+  | {type:"day";day:number}
+  | {type:"receive";code:string}
+  | {type:"pin";id:string}
   | { type: "activity-detail"; activityId: string }
   | { type: "place"; place: Place }
   | { type: "guide"; guide: Guide }
@@ -159,6 +175,9 @@ const pictures = {
   food: require("./assets/food.jpg"),
 };
 function picture(place: Place) {
+  if(place.id==="lake-louise")return photo.louise;
+  if(place.id==="moraine-lake")return photo.moraine;
+  if(place.id==="minnewanka")return photo.minnewanka;
   if (place.category === "lakes")
     return place.name.includes("Moraine") ? pictures.moraine : pictures.lake;
   if (place.area === "canmore") return pictures.canmore;
@@ -181,8 +200,9 @@ function openUrl(url: string) {
     Alert.alert("Unable to open link", "Check your connection and try again."),
   );
 }
-async function openCommerceUrl(url: string) {
-  if (!isAllowedCommerceUrl(url)) {
+async function openCommerceUrl(raw: string, placement:Placement="place") {
+  const url=handoff(currentCatalogue().items,raw,Platform.OS,placement);
+  if (!url) {
     Alert.alert("Link unavailable", "Please choose a booking link from the BanffBound directory.");
     return;
   }
@@ -245,9 +265,30 @@ export default function App() {
   );
 }
 function BanffApp() {
+  useCatalogueRefresh();
   const { state, ready, error, update, reset } = useTripStore();
+  const [undo,setUndo]=useState<AppState|null>(null);
+  const [expanded,expandMap]=useState(false);
+  const [visitedMap,setVisitedMap]=useState(false);
+  const [queries,setQueries]=useState<Partial<Record<CommerceSection,string>>>({});
+  const [libraries,setLibraries]=useState<CommerceSection[]>([]);
+  const positions=useRef<Record<string,number>>({});
   const [tab, setTab] = useState<Tab>("Today");
   const [exploreMode, setExploreMode] = useState<ExploreMode>("places");
+  const scrollKey=tab==='Explore'?exploreMode:tab;
+  const fullMap=tab==='Map'&&expanded;
+  const [revision,setRevision]=useState(0);
+  useEffect(()=>{
+    if(!ready)return;
+    try{refreshWidget(state)}catch{if(state.widget)setToast("Your widget could not refresh. Reopen My Trip and retry.")}
+  },[ready,state,revision]);
+  useEffect(()=>{
+    const open=(url:string|null)=>{if(url?.startsWith("banffbound://day/")&&parseDay(url))setPanel({type:"receive",code:url})};
+    void Linking.getInitialURL().then(open).catch(()=>{});
+    const link=Linking.addEventListener("url",e=>open(e.url));
+    const active=Lifecycle.addEventListener("change",v=>{if(v==="active")setRevision(n=>n+1)});
+    return ()=>{link.remove();active.remove()};
+  },[]);
   const [panel, setPanel] = useState<Panel | null>(null);
   const [search, setSearch] = useState("");
   const placeSearchInput = useRef<SearchInputHandle>(null);
@@ -264,8 +305,10 @@ function BanffApp() {
   const [busy, setBusy] = useState(false);
   const [online, setOnline] = useState(true);
   const scroll = useRef<ScrollView>(null);
-  const { width } = useWindowDimensions();
-  const wide = width >= 900;
+  const [{ width, height }, setShellSize] = useState({ width: 0, height: 0 });
+  const { bottom } = useSafeAreaInsets();
+  const { sidebarWidth, contentPadding, twoColumns, mapHeight } = appLayout(width, height, bottom);
+  const hasSidebar = sidebarWidth > 0;
   useEffect(() => {
     if (ready)
       void syncBookingReminders(state.bookings, state.remindersEnabled).catch(
@@ -274,17 +317,24 @@ function BanffApp() {
             "Reminders could not be updated. Check notification permissions.",
           ),
       );
-  }, [state.bookings, ready, state.remindersEnabled]);
+  }, [state.bookings, ready, state.remindersEnabled,revision]);
   useEffect(() => {
     if (!toast) return;
     const timer = setTimeout(() => setToast(""), 5500);
     return () => clearTimeout(timer);
   }, [toast]);
   useEffect(() => {
-    scroll.current?.scrollTo({ y: 0, animated: false });
-  }, [tab]);
-  useEffect(() => {
-    if (Platform.OS !== "web") return;
+    const y=fullMap?0:positions.current[scrollKey]||0;
+    const id=requestAnimationFrame(()=>scroll.current?.scrollTo({y,animated:false}));
+    return ()=>cancelAnimationFrame(id);
+  }, [scrollKey,fullMap]);
+  useEffect(()=>{
+    if(Platform.OS!=="web"){
+      const refresh=(n:Network.NetworkState)=>setOnline(n.isConnected!==false && n.isInternetReachable!==false);
+      void Network.getNetworkStateAsync().then(refresh).catch(()=>{});
+      const listener=Network.addNetworkStateListener(refresh);
+      return ()=>listener.remove();
+    }
     const win = globalThis as any;
     const refresh = () => setOnline(win.navigator.onLine);
     refresh();
@@ -321,13 +371,22 @@ function BanffApp() {
         : [...prev.savedPlaceIds, id],
     }));
   const navigate = (next: Tab) => {
+    if(next==="Map")setVisitedMap(true);
     setTab(next);
     setPanel(null);
   };
-  const browse = (section: CommerceSection) => {
+  const browse = (section: CommerceSection,query?:string) => {
+    if(query!==undefined)setQueries(prev=>({...prev,[section]:query}));
+    setLibraries(prev=>prev.includes(section)?prev:[...prev,section]);
     setExploreMode(section);
     navigate("Explore");
   };
+  const book=(booking:Booking)=>setPanel({type:"booking",booking});
+  const lakes=()=>setPanel({type:"lake"});
+  const inspect=(id:string)=>{const place=placeById.get(id);if(place)setPanel({type:'place',place});else if(pinById.has(id))setPanel({type:'pin',id})};
+  const tools=(id:string,insideMap=false)=><StopTools state={state} update={update} toggle={toggleSave} id={id} openBooking={insideMap?undefined:book}/>;
+  const remove=(op:Update extends (f:infer F)=>void?F:never)=>{setUndo(state);update(op);setToast('Removed · Undo')};
+  useEffect(()=>{if(toast!=='Removed · Undo')setUndo(null)},[toast]);
   const dayIndex = tripDayIndex(state);
   const shownDay = dayIndex ?? 0;
   const dayIds = state.trip.days[shownDay] || [];
@@ -367,10 +426,10 @@ function BanffApp() {
       );
     }
   }
-  async function download() {
+  async function download(snapshot:AppState=state) {
     setBusy(true);
     try {
-      const result = await saveOfflinePack(state);
+      const result = await saveOfflinePack(snapshot);
       update((prev) => ({ ...prev, downloadedAt: result.savedAt }));
       setToast(result.message);
     } catch (e) {
@@ -407,9 +466,16 @@ function BanffApp() {
   return (
     <SafeAreaView style={a.safe} edges={["top", "left", "right"]}>
       <StatusBar style="dark" />
-      <View style={[a.shell, wide && a.wideShell]}>
-        {wide && (
-          <View style={a.sidebar}>
+      <View
+        style={[a.shell, hasSidebar && a.wideShell]}
+        onLayout={({ nativeEvent: { layout } }) => {
+          setShellSize(previous => previous.width === layout.width && previous.height === layout.height
+            ? previous : { width: layout.width, height: layout.height });
+        }}
+      >
+        {hasSidebar && (
+          <SafeAreaView edges={["bottom"]} style={[a.sidebar, { width: sidebarWidth }]}>
+          <ScrollView contentContainerStyle={a.sidebarContent}>
             <View style={a.brandRow}>
               <Image source={require("./assets/icon.png")} style={a.logo} />
               <Text style={a.wordmark}>BanffBound</Text>
@@ -421,6 +487,7 @@ function BanffApp() {
               <Pressable
                 key={name}
                 accessibilityRole="tab"
+                accessibilityLabel={name}
                 aria-selected={tab === name}
                 accessibilityState={{ selected: tab === name }}
                 onPress={() => navigate(name)}
@@ -450,10 +517,11 @@ function BanffApp() {
             >
               <Text style={s.link}>Privacy & your data</Text>
             </Pressable>
-          </View>
+          </ScrollView>
+          </SafeAreaView>
         )}
         <View style={a.main}>
-          <View style={a.header}>
+          {!fullMap&&<View style={a.header}>
             <View style={a.headerCopy}>
               <Text style={s.eyebrow}>
                 {tab === "Today"
@@ -482,14 +550,13 @@ function BanffApp() {
             >
               <Ionicons name="options-outline" size={22} color={colors.pine} />
             </Pressable>
-          </View>
+          </View>}
           <ScrollView
             ref={scroll}
+            scrollEventThrottle={100}
+            onScroll={event=>{if(!fullMap)positions.current[scrollKey]=event.nativeEvent.contentOffset.y}}
             style={{ flex: 1 }}
-            contentContainerStyle={[
-              a.content,
-              wide && { paddingHorizontal: 36 },
-            ]}
+            contentContainerStyle={[a.content, { paddingHorizontal: fullMap?0:width<370?12:contentPadding,gap:tab==="Map"?8:18 }]}
             keyboardShouldPersistTaps="handled"
           >
             {error && <Notice icon="warning-outline">{error}</Notice>}
@@ -499,198 +566,8 @@ function BanffApp() {
                 maps and external links need a connection.
               </Notice>
             )}
-            {tab === "Today" && (
-              <>
-                <ImageBackground
-                  source={
-                    state.trip.season === "winter"
-                      ? pictures.winter
-                      : pictures.lake
-                  }
-                  style={[a.hero, wide && { height: 330 }]}
-                  imageStyle={{ borderRadius: 23 }}
-                >
-                  <LinearGradient
-                    colors={["transparent", "rgba(10,34,27,.88)"]}
-                    style={a.heroShade}
-                  >
-                    <View style={a.heroTop}>
-                      <View style={a.whitePill}>
-                        <Ionicons
-                          name="location-outline"
-                          size={13}
-                          color={colors.white}
-                        />
-                        <Text style={a.pillText}>
-                          {baseNames[state.trip.base]}, Alberta
-                        </Text>
-                      </View>
-                      <Text style={a.heroBadge}>
-                        {state.trip.season === "winter"
-                          ? "WINTER WANDERINGS"
-                          : "MOUNTAIN DAYS"}
-                      </Text>
-                    </View>
-                    <View>
-                      <Text style={a.heroTitle}>
-                        {dayIndex === null
-                          ? "Good days start\nwith a little planning."
-                          : "The mountains\nare calling."}
-                      </Text>
-                      <Text style={a.heroSub}>
-                        {state.trip.days.length} days ·{" "}
-                        {state.trip.transport === "car-free"
-                          ? "Car-free adventure"
-                          : "Exploring by car"}{" "}
-                        · {state.party.adults + state.party.children} travellers
-                      </Text>
-                      <Pressable
-                        accessibilityRole="button"
-                        onPress={() => navigate("My Trip")}
-                        style={a.heroButton}
-                      >
-                        <Text style={{ fontWeight: "600", color: colors.pine }}>
-                          Make it your trip
-                        </Text>
-                        <Ionicons
-                          name="arrow-forward"
-                          size={17}
-                          color={colors.pine}
-                        />
-                      </Pressable>
-                    </View>
-                  </LinearGradient>
-                </ImageBackground>
-                <View style={[a.quickRow, wide && { gap: 14 }]}>
-                  {[
-                    {
-                      icon: "calendar-outline" as const,
-                      label: "Your itinerary",
-                      action: () => navigate("My Trip"),
-                    },
-                    {
-                      icon: "bookmark-outline" as const,
-                      label: "Saved places",
-                      action: () => setPanel({ type: "saved" }),
-                    },
-                    {
-                      icon: "cloud-download-outline" as const,
-                      label: "Go offline",
-                      action: () => setPanel({ type: "offline" }),
-                    },
-                  ].map((item) => (
-                    <Pressable
-                      key={item.label}
-                      accessibilityRole="button"
-                      onPress={item.action}
-                      style={a.quickItem}
-                    >
-                      <Ionicons
-                        name={item.icon}
-                        size={23}
-                        color={colors.green}
-                      />
-                      <Text style={a.quickText}>{item.label}</Text>
-                    </Pressable>
-                  ))}
-                </View>
-                <Card style={{ backgroundColor: colors.pale, gap: 13 }}>
-                  <Text style={s.eyebrow}>MAKE MORE OF YOUR MOUNTAIN DAYS</Text>
-                  <Text style={s.h2}>Find the experience. Make it yours.</Text>
-                  <Text style={s.body}>
-                    Browse tours, compare places to stay and find your next good read.
-                    Check dates and book with our travel partners.
-                  </Text>
-                  <View style={s.wrap}>
-                    <Button title="Tours & tickets" icon="ticket-outline" onPress={() => browse("tours")} />
-                    <Button title="Find a stay" icon="bed-outline" variant="secondary" onPress={() => browse("stays")} />
-                    <Button title="All travel guides" icon="book-outline" variant="ghost" onPress={() => browse("guides")} />
-                  </View>
-                  <Text style={[s.body, { fontSize: 11, lineHeight: 17 }]}>
-                    Affiliate booking links may earn BanffBound a commission. The provider handles your booking and payment.
-                  </Text>
-                </Card>
-                <View>
-                  <SectionTitle
-                    title={
-                      dayIndex === null
-                        ? "Your first mountain day"
-                        : `Today · Day ${shownDay + 1}`
-                    }
-                    action="View trip"
-                    onPress={() => navigate("My Trip")}
-                  />
-                  <Card>
-                    <View
-                      style={[
-                        s.row,
-                        { justifyContent: "space-between", marginBottom: 18 },
-                      ]}
-                    >
-                      <View>
-                        <Text style={s.eyebrow}>
-                          {dateLabel(
-                            addCalendarDays(state.startDate, shownDay),
-                          ).toUpperCase()}
-                        </Text>
-                        <Text style={[s.h3, { marginTop: 6 }]}>
-                          {baseNames[state.trip.base]} & beyond
-                        </Text>
-                      </View>
-                      <View style={a.roundIcon}>
-                        <Ionicons
-                          name={
-                            state.trip.transport === "drive"
-                              ? "car-outline"
-                              : "bus-outline"
-                          }
-                          size={21}
-                          color={colors.green}
-                        />
-                      </View>
-                    </View>
-                    {dayIds.length ? (
-                      dayIds.map((id, index) => (
-                        <ActivityRow
-                          key={id}
-                          id={id}
-                          index={index}
-                          placeId={state.dayPlaces[`${shownDay}:${id}`]}
-                          onPress={() => openActivity(id, shownDay)}
-                        />
-                      ))
-                    ) : (
-                      <Text style={s.body}>
-                        An open day. Leave room to wander, or add an outing.
-                      </Text>
-                    )}
-                    <View style={s.divider} />
-                    <Text style={s.body}>
-                      Confirm your outward and return journey before setting
-                      off. Activity times are planning allowances.
-                    </Text>
-                  </Card>
-                </View>
-                <WeatherCard area={state.trip.base} />
-                <View>
-                  <SectionTitle
-                    title="A few places to fall for"
-                    action="Explore all"
-                    onPress={() => navigate("Explore")}
-                  />
-                  <View style={[a.placeGrid, wide && a.twoCols]}>
-                    {featured.map((place) => (
-                      <PlaceCard
-                        key={place.id}
-                        place={place}
-                        saved={state.savedPlaceIds.includes(place.id)}
-                        onSave={() => toggleSave(place.id)}
-                        onPress={() => setPanel({ type: "place", place })}
-                        wide={wide}
-                      />
-                    ))}
-                  </View>
-                </View>
+            {tab==="Today"&&<>
+              <Today state={state} update={update} settings={()=>setPanel({type:"settings"})} day={day=>setPanel({type:"day",day})} lakes={lakes} trip={()=>navigate('My Trip')} book={book} nearby={()=>{navigate("Map");void locate()}} conditions={<WeatherCard area={state.trip.base}/>}/>
                 <Card style={a.pineCard}>
                   <View style={s.row}>
                     <Ionicons
@@ -757,25 +634,42 @@ function BanffApp() {
                     not confirm current access or conditions.
                   </Text>
                 </Card>
-              </>
-            )}
+                <Card style={{ backgroundColor: colors.pale, gap: 13 }}>
+                  <Text style={s.eyebrow}>MAKE MORE OF YOUR MOUNTAIN DAYS</Text>
+                  <Text style={s.h2}>Find the experience. Make it yours.</Text>
+                  <Text style={s.body}>
+                    Browse tours, compare places to stay and find your next good read.
+                    Check dates and book with our travel partners.
+                  </Text>
+                  <View style={s.wrap}>
+                    <Button title="Tours & tickets" icon="ticket-outline" onPress={() => browse("tours")} />
+                    <Button title="Find a stay" icon="bed-outline" variant="secondary" onPress={() => browse("stays")} />
+                    <Button title="All travel guides" icon="book-outline" variant="ghost" onPress={() => browse("guides")} />
+                  </View>
+                  <Text style={[s.body, { fontSize: 11, lineHeight: 17 }]}>
+                    Affiliate booking links may earn BanffBound a commission. The provider handles your booking and payment.
+                  </Text>
+                </Card>
+
+            </>}
             {tab === "Explore" && (
-              <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 4 }}>
+              <ScrollView testID="explore-mode-strip" horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 4 }}>
                 {exploreModes.map(mode => (
                   <Chip key={mode.id} label={mode.title} icon={mode.icon} selected={exploreMode === mode.id}
-                    onPress={() => { setExploreMode(mode.id); scroll.current?.scrollTo({ y: 0, animated: false }); }} />
+                    onPress={() => { if(mode.id==="places")setExploreMode("places");else browse(mode.id); }} />
                 ))}
               </ScrollView>
             )}
-            {tab === "Explore" && exploreMode !== "places" && (
-              <CommerceBrowser key={exploreMode} section={exploreMode} onOpenUrl={openCommerceUrl} />
-            )}
-            {tab === "Map" && <MapBrowser onOpenUrl={openUrl} onOpenCommerceUrl={openCommerceUrl} focusPlaceId={selectedPlace?.id} position={position} onLocate={locate} locationMessage={locationMessage} />}
+            {libraries.map(section=><View key={section} style={tab==="Explore"&&exploreMode===section?undefined:{display:"none"}}><CommerceBrowser key={section+(queries[section]||"")} initialQuery={queries[section]} section={section} onOpenUrl={url=>openCommerceUrl(url,section)} twoColumns={twoColumns}/></View>)}
+            {visitedMap&&<View style={tab==="Map"?undefined:{display:"none"}}><MapBrowser tools={p=>tools(stopKey(p),true)} lakes={lakes} expanded={expanded} expand={()=>expandMap(v=>!v)} onOpenUrl={openUrl} onOpenCommerceUrl={url=>openCommerceUrl(url,"map")} focusPlaceId={selectedPlace?.id} position={position} onLocate={locate} locationMessage={locationMessage} twoColumns={twoColumns} mapHeight={fullMap?Math.max(260,height-bottom-155):mapHeight}/></View>}
             {tab === "Explore" && exploreMode === "places" && (
               <>
                 <SearchInput ref={placeSearchInput} initialQuery={search} onSearch={setSearch}
                   accessibilityLabel="Search places" testID="places-search"
-                  placeholder="Lakes, little cafés, your next adventure…" />
+                  placeholder="Places, washrooms, shuttles, tours…" />
+                <ExploreMatches query={search} select={inspect} lakes={lakes} library={section=>browse(section,search)}/>
+                <View style={s.wrap}><Button title="Nearby" icon="locate-outline" variant="secondary" small onPress={()=>void locate()}/><Button title="Saved places" icon="bookmark-outline" variant="ghost" small onPress={()=>setPanel({type:"saved"})}/><Button small variant="ghost" title="Map view" onPress={()=>navigate("Map")}/></View>
+                {!!locationMessage&&<Notice>{locationMessage}</Notice>}
                 <ScrollView
                   horizontal
                   showsHorizontalScrollIndicator={false}
@@ -819,10 +713,10 @@ function BanffApp() {
                   />
                 </View>
                 <View style={s.sectionTitle}>
-                  <Text style={s.h2}>
+                  <Text style={[s.h2, s.sectionTitleText]}>
                     A place for every kind of day
                   </Text>
-                  <Text style={s.body}>{visible.length}</Text>
+                  <Text style={[s.body, s.sectionTitleAction]}>{visible.length}</Text>
                 </View>
                 {!visible.length ? (
                   <Empty
@@ -838,7 +732,7 @@ function BanffApp() {
                     }}
                   />
                 ) : (
-                  <View style={[a.placeGrid, wide && a.twoCols]}>
+                  <View style={[a.placeGrid, twoColumns && a.twoCols]}>
                     {visible.map((place) => (
                       <PlaceCard
                         key={place.id}
@@ -846,7 +740,7 @@ function BanffApp() {
                         saved={state.savedPlaceIds.includes(place.id)}
                         onSave={() => toggleSave(place.id)}
                         onPress={() => setPanel({ type: "place", place })}
-                        wide={wide}
+                        wide={twoColumns}
                       />
                     ))}
                   </View>
@@ -910,6 +804,13 @@ function BanffApp() {
                     />
                   </View>
                 </Card>
+                <View style={s.wrap}>
+                  <Button title="Share or save a day" small onPress={()=>setPanel({type:"day",day:shownDay})}/>
+                  <Button title="Open day code" small variant="secondary" onPress={()=>setPanel({type:"receive",code:""})}/>
+                  <Button title="Lake planner" small variant="secondary" onPress={lakes}/>
+                  {Platform.OS==="ios"&&<Chip label={state.widget?"Next stop widget on":"Enable next stop widget"} selected={state.widget} onPress={()=>update(v=>({...v,widget:!v.widget}))}/>}
+                </View>
+                {Platform.OS==="ios"&&<Text style={s.body}>Add the BanffBound widget from your Home Screen. When enabled, it shows planned stop names or task types and times. Booking titles and notes stay private.</Text>}
                 {state.trip.days.map((ids, index) => (
                   <View key={index}>
                     <SectionTitle
@@ -918,7 +819,7 @@ function BanffApp() {
                         state.trip.days.length > 1 ? "Remove day" : undefined
                       }
                       onPress={() =>
-                        update((prev) => removeTripDay(prev, index))
+                        remove((prev) => removeTripDay(prev, index))
                       }
                     />
                     <Card>
@@ -934,8 +835,8 @@ function BanffApp() {
                             <View
                               style={{
                                 flexDirection: "row",
-                                gap: 14,
-                                marginLeft: 46,
+                                gap: 14, flexWrap:"wrap",
+                                marginLeft: 20,
                                 marginBottom: 16,
                               }}
                             >
@@ -981,7 +882,7 @@ function BanffApp() {
                                 accessibilityRole="button"
                                 accessibilityLabel={`Remove ${activityById[id].name}`}
                                 onPress={() =>
-                                  update((prev) => ({
+                                  remove((prev) => ({
                                     ...prev,
                                     trip: removeActivity(prev.trip, index, id),
                                   }))
@@ -1013,6 +914,8 @@ function BanffApp() {
                           setPanel({ type: "activities", day: index })
                         }
                       />
+                      {(state.stops[index]||[]).map(id=><View key={id} style={[s.row,{marginTop:12}]}><View style={{flex:1}}><Button title={stopName(id)||'Retired stop'} small variant="ghost" onPress={()=>inspect(id)}/></View><Button title="Remove" variant="ghost" small onPress={()=>remove(v=>({...v,stops:{...v.stops,[index]:v.stops[index].filter(x=>x!==id)}}))}/></View>)}
+                      <Button title="Day card and backup plan" variant="ghost" small onPress={()=>setPanel({type:"day",day:index})}/>
                     </Card>
                   </View>
                 ))}
@@ -1106,6 +1009,7 @@ function BanffApp() {
                                   {booking.notes}
                                 </Text>
                               )}
+                              {booking.time&&Platform.OS!=="web"&&<Button title="Calendar draft" variant="ghost" small onPress={()=>void calendarDraft(booking)}/>}
                             </View>
                             <Pressable accessibilityRole="button" accessibilityLabel={`Edit ${booking.title}`} onPress={()=>setPanel({type:'booking',booking})} hitSlop={9}>
                               <Ionicons name="create-outline" size={20} color={colors.green}/>
@@ -1114,7 +1018,7 @@ function BanffApp() {
                               accessibilityRole="button"
                               accessibilityLabel={`Delete ${booking.title}`}
                               onPress={() =>
-                                update((prev) => ({
+                                remove((prev) => ({
                                   ...prev,
                                   bookings: prev.bookings.filter(
                                     (b) => b.id !== booking.id,
@@ -1141,8 +1045,9 @@ function BanffApp() {
                         icon="notifications-outline"
                         onPress={enableReminders}
                       />
+                      {state.remindersEnabled&&<Button variant="ghost" title="Disable reminders" onPress={()=>update(s=>({...s,remindersEnabled:false}))}/>}
                       <Text style={[s.body, { fontSize: 12 }]}>
-                        Checklist entries are your notes, not confirmation from
+                        The next 60 timed tasks can remind you 30 minutes early. Checklist entries are your notes, not confirmation from
                         an operator. Reminders run on your device and use Banff
                         time.
                       </Text>
@@ -1223,34 +1128,9 @@ function BanffApp() {
             )}
             {tab === "Essentials" && (
               <>
-                <ImageBackground
-                  source={pictures.town}
-                  imageStyle={{ borderRadius: 22 }}
-                  style={{ height: 185 }}
-                >
-                  <LinearGradient
-                    colors={["transparent", "rgba(10,34,27,.9)"]}
-                    style={[a.heroShade, { justifyContent: "flex-end" }]}
-                  >
-                    <Text
-                      style={[a.heroTitle, { fontSize: 28, lineHeight: 33 }]}
-                    >
-                      {"Know a little more.\nEnjoy a lot more."}
-                    </Text>
-                  </LinearGradient>
-                </ImageBackground>
-                <Card style={{ backgroundColor: colors.pale, gap: 13 }}>
-                  <Text style={s.h2}>The rest of your trip, in one place.</Text>
-                  <Text style={s.body}>Explore the full BanffBound library and compare tours, hotels, holiday rentals and practical trip extras.</Text>
-                  <View style={s.wrap}>
-                    <Button title="Browse tours" small icon="ticket-outline" onPress={() => browse("tours")} />
-                    <Button title="Hotels & stays" small variant="secondary" icon="bed-outline" onPress={() => browse("stays")} />
-                    <Button title="Online guides" small variant="secondary" icon="book-outline" onPress={() => browse("guides")} />
-                    <Button title="Cars & packing" small variant="ghost" icon="bag-outline" onPress={() => browse("extras")} />
-                  </View>
-                  <Notice>Full guides and partner booking pages need a connection. Your saved field notes and trip stay on this device.</Notice>
-                </Card>
-                <View style={[a.placeGrid, wide && a.twoCols]}>
+                <Button title="Check lake transport" icon="bus-outline" onPress={lakes}/>
+
+                <View style={[a.placeGrid, twoColumns && a.twoCols]}>
                   {[
                     {
                       title: "Park-pass planner",
@@ -1281,9 +1161,9 @@ function BanffApp() {
                       key={item.title}
                       accessibilityRole="button"
                       onPress={() => setPanel({ type: item.type })}
-                      style={{ width: wide ? "48.8%" : "100%" }}
+                      style={{ width: twoColumns ? "48%" : "100%" }}
                     >
-                      <Card style={{ height: 135, gap: 8 }}>
+                      <Card style={{ minHeight: 135, gap: 8 }}>
                         <Ionicons
                           name={item.icon}
                           size={23}
@@ -1418,14 +1298,25 @@ function BanffApp() {
                     onPress={() => setPanel({ type: "import" })}
                   />
                 </View>
+                <Card style={{ backgroundColor: colors.pale, gap: 13 }}>
+                  <Text style={s.h2}>The rest of your trip, in one place.</Text>
+                  <Text style={s.body}>Explore the full BanffBound library and compare tours, hotels, holiday rentals and practical trip extras.</Text>
+                  <View style={s.wrap}>
+                    <Button title="Browse tours" small icon="ticket-outline" onPress={() => browse("tours")} />
+                    <Button title="Hotels & stays" small variant="secondary" icon="bed-outline" onPress={() => browse("stays")} />
+                    <Button title="Online guides" small variant="secondary" icon="book-outline" onPress={() => browse("guides")} />
+                    <Button title="Cars & packing" small variant="ghost" icon="bag-outline" onPress={() => browse("extras")} />
+                  </View>
+                  <Notice>Full guides and partner booking pages need a connection. Your saved field notes and trip stay on this device.</Notice>
+                </Card>
                 <Text style={[s.body, { textAlign: "center", fontSize: 11 }]}>
-                  BanffBound 1.0 · Content {dataVersion}
+                  BanffBound 1.3 · Content {dataVersion}
                 </Text>
               </>
             )}
             <View style={{ height: 20 }} />
           </ScrollView>
-          {!wide && (
+          {!hasSidebar && (
             <SafeAreaView edges={["bottom"]} style={a.bottomBar}>
               <View style={{ flexDirection: "row" }}>
                 {(Object.keys(tabIcons) as Tab[]).map((name) => (
@@ -1469,8 +1360,8 @@ function BanffApp() {
       </View>
       {!!toast && (
         <Pressable
-          accessibilityRole="alert"
-          onPress={() => setToast("")}
+          accessibilityRole={undo?"button":"alert"} accessibilityLiveRegion="polite"
+          onPress={() => {if(undo)update(()=>undo);setToast("")}}
           style={a.toast}
         >
           <Text style={{ color: colors.white, lineHeight: 21, fontSize: 14 }}>
@@ -1483,16 +1374,29 @@ function BanffApp() {
           visible
           transparent
           animationType="slide"
+          supportedOrientations={["portrait", "landscape"]}
           onRequestClose={() => setPanel(null)}
         >
-          <View style={a.modalBackdrop}>
-            <View style={[a.modal, wide && { maxWidth: 650 }]}>
+          <SafeAreaProvider>
+            <KeyboardAvoidingView
+              accessibilityViewIsModal
+              behavior={Platform.OS === "ios" ? "padding" : undefined}
+              style={a.modalBackdrop}
+            >
               <SafeAreaView
-                edges={["top", "bottom"]}
-                style={{ maxHeight: "100%" }}
+                style={a.modal}
               >
                 <View style={a.modalHeader}>
-                  <Text style={s.eyebrow}>BANFFBOUND · MADE FOR YOUR TRIP</Text>
+                  <Text style={[s.eyebrow, s.sectionTitleText]}>BANFFBOUND · MADE FOR YOUR TRIP</Text>
+                  {panel.type === "settings" && Platform.OS === "ios" && (
+                    <Pressable
+                      accessibilityRole="button"
+                      onPress={Keyboard.dismiss}
+                      style={a.hideKeyboard}
+                    >
+                      <Text style={s.link}>Hide keyboard</Text>
+                    </Pressable>
+                  )}
                   <Pressable
                     accessibilityRole="button"
                     accessibilityLabel="Close panel"
@@ -1503,9 +1407,21 @@ function BanffApp() {
                   </Pressable>
                 </View>
                 <ScrollView
+                  key={panel.type}
+                  testID="trip-panel-content"
                   keyboardShouldPersistTaps="handled"
                   contentContainerStyle={a.modalContent}
                 >
+                  {panel.type==="lake"&&<LakePlanner state={state} update={update} online={online} busy={busy} openBooking={book} offer={url=>openCommerceUrl(url,'lakes')} save={()=>{
+                    const i=state.lake.day;
+                    let next=addStop(state,i,'lake-louise');
+                    if(state.lake.moraine&&state.trip.season==='summer'&&/^(06|07|08|09|10)$/.test(addCalendarDays(state.startDate,i).slice(5,7)))next=addStop(next,i,'moraine-lake');
+                    if(!dayStops(next,i).some(x=>x.id==='lake-louise'||x.activity==='lake')){Alert.alert("Free a stop first");return;}
+                    update(()=>next);setPanel(null);void download(next);
+                  }}/>}
+                  {panel.type==="day"&&<DayPanel state={state} update={update} initial={panel.day} openBooking={book} openLake={lakes} save={()=>{setPanel(null);void download()}} busy={busy}/>}
+                  {panel.type==="receive"&&<ImportDay initial={panel.code} state={state} update={update} done={()=>navigate("My Trip")}/>}
+                  {panel.type==="pin"&&pinById.has(panel.id)&&<MapDetails selected={pinById.get(panel.id)!} tools={tools(panel.id)} onOpenUrl={openUrl} onOpenCommerceUrl={url=>openCommerceUrl(url,'place')}/>}
                   {panel.type === "place" && (
                     <>
                       <Image
@@ -1518,36 +1434,11 @@ function BanffApp() {
                       </Text>
                       <Text style={s.h1}>{panel.place.name}</Text>
                       <Text style={s.body}>{panel.place.description}</Text>
-                      <View style={s.wrap}>
-                        <Chip
-                          label={
-                            state.savedPlaceIds.includes(panel.place.id)
-                              ? "Saved to your places"
-                              : "Save this place"
-                          }
-                          icon={
-                            state.savedPlaceIds.includes(panel.place.id)
-                              ? "bookmark"
-                              : "bookmark-outline"
-                          }
-                          selected={state.savedPlaceIds.includes(
-                            panel.place.id,
-                          )}
-                          onPress={() => toggleSave(panel.place.id)}
-                        />
-                        {panel.place.durationHours && (
-                          <View style={a.metaPill}>
-                            <Ionicons
-                              name="time-outline"
-                              size={15}
-                              color={colors.green}
-                            />
-                            <Text style={s.link}>
-                              Allow {panel.place.durationHours}h
-                            </Text>
-                          </View>
-                        )}
-                      </View>
+                      {tools(panel.place.id)}
+                      {panel.place.durationHours&&<Text style={s.link}>Allow {panel.place.durationHours}h</Text>}
+                      {pinById.get(panel.place.id)?.menuUrl&&<Button title="View the venue menu" onPress={()=>openUrl(pinById.get(panel.place.id)!.menuUrl!)}/>}
+                      {pinById.has(panel.place.id)&&<Button title="Map details and facilities" variant="secondary" onPress={()=>setPanel({type:"pin",id:panel.place.id})}/>}
+                      {["lake-louise","moraine-lake"].includes(panel.place.id)&&<Button title="Plan lake transport" onPress={lakes}/>}
                       {panel.place.bookingRequired && (
                         <Notice icon="ticket-outline">
                           Check whether a reservation is required for your date
@@ -1559,57 +1450,6 @@ function BanffApp() {
                           • {tip}
                         </Text>
                       ))}
-                      {panel.place.plannerActivityId && (
-                        <View>
-                          <Text style={[s.h3, { marginBottom: 12 }]}>
-                            Add an outing to your trip
-                          </Text>
-                          {activityFitsSeason(
-                            activityById[panel.place.plannerActivityId],
-                            state.trip.season,
-                          ) ? (
-                            <View style={s.wrap}>
-                              {state.trip.days.map((day, i) => (
-                                <Chip
-                                  key={i}
-                                  label={`Day ${i + 1}${day.includes(panel.place.plannerActivityId!) ? " · added" : ""}`}
-                                  selected={day.includes(
-                                    panel.place.plannerActivityId!,
-                                  )}
-                                  onPress={() => {
-                                    if (
-                                      day.length >= 3 &&
-                                      !day.includes(
-                                        panel.place.plannerActivityId!,
-                                      )
-                                    ) {
-                                      setToast(
-                                        "That day has three outings. Remove one first.",
-                                      );
-                                      return;
-                                    }
-                                    update((prev) =>
-                                      addPlaceToDay(prev, i, panel.place.id),
-                                    );
-                                    setToast(
-                                      `${panel.place.name} selected for day ${i + 1}.`,
-                                    );
-                                  }}
-                                />
-                              ))}
-                            </View>
-                          ) : (
-                            <Notice>
-                              This outing is for{" "}
-                              {
-                                activityById[panel.place.plannerActivityId]
-                                  .season
-                              }
-                              . Change your trip season to include it.
-                            </Notice>
-                          )}
-                        </View>
-                      )}
                       {panel.place.offlineGuideId &&
                         guides.find(
                           (g) => g.id === panel.place.offlineGuideId,
@@ -1653,9 +1493,7 @@ function BanffApp() {
                         />
                       )}
                       <Text style={[s.body, { fontSize: 11 }]}>
-                        Reviewed {panel.place.reviewedAt}. Scenic editorial
-                        illustration of the area; not a location-specific
-                        photograph. {panel.place.coordinateNote || ""}
+                        Reviewed {panel.place.reviewedAt}. {["lake-louise","minnewanka","moraine-lake"].includes(panel.place.id)?"Location photograph.":"Illustrative area image."} {panel.place.coordinateNote || ""}
                       </Text>
                     </>
                   )}
@@ -1696,7 +1534,7 @@ function BanffApp() {
                         the activity, plus travel and breaks. Check operations
                         and return arrangements for your date.
                       </Notice>
-                      <RelatedCommerceLinks activityId={panel.activityId} onOpenUrl={openCommerceUrl} />
+                      <RelatedCommerceLinks activityId={panel.activityId} onOpenUrl={url=>openCommerceUrl(url,"activity")} />
                       <Button
                         title="Read the BanffBound guide"
                         variant="secondary"
@@ -1775,7 +1613,7 @@ function BanffApp() {
                                 update((prev) => ({
                                   ...prev,
                                   trip: applyTemplate(prev.trip, template.id),
-                                  dayPlaces: {},
+                                  dayPlaces: {},stops:{},lake:{...prev.lake,day:0,ticket:"none",moraine:false},
                                 }));
                                 navigate("My Trip");
                                 setToast(
@@ -1902,7 +1740,7 @@ function BanffApp() {
                           busy ? "Saving your trip…" : "Save trip for offline"
                         }
                         icon="download-outline"
-                        onPress={download}
+                        onPress={()=>void download()}
                         disabled={busy}
                       />
                       <Button
@@ -1937,6 +1775,7 @@ function BanffApp() {
                       <Text style={s.h1}>Your little collection.</Text>
                       {state.savedPlaceIds.length ? (
                         <View style={{ gap: 15 }}>
+                          {state.savedPlaceIds.filter(id=>!placeById.has(id)&&pinById.has(id)).map(id=><Button key={id} title={stopName(id)!} variant="secondary" onPress={()=>inspect(id)}/>)}
                           {places
                             .filter((p) => state.savedPlaceIds.includes(p.id))
                             .map((place) => (
@@ -2054,14 +1893,15 @@ function BanffApp() {
                         selected place.
                       </Text>
                       <Text style={[s.body, { fontSize: 11 }]}>
-                        Version 1.0.0 · {dataVersion}
+                        Photographs by Colin Hobson, David Wirzba, Charles Aldus and Tevin Trinh via Unsplash. Route sketches by BanffBound.
+                        Version 1.3.0 · {dataVersion}
                       </Text>
                     </>
                   )}
                 </ScrollView>
               </SafeAreaView>
-            </View>
-          </View>
+            </KeyboardAvoidingView>
+          </SafeAreaProvider>
         </Modal>
       )}
     </SafeAreaView>
@@ -2215,7 +2055,7 @@ function PlaceCard({
   mapAction?: () => void;
 }) {
   return (
-    <View style={[a.placeCard, wide && { width: "48.8%" }]}>
+    <View style={[a.placeCard, wide && { width: "48%" }]}>
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={`View ${place.name}`}
@@ -2301,11 +2141,7 @@ function TripSettings({
         A few details help your itinerary fit the way you travel. Everything
         stays on this device.
       </Text>
-      <Field
-        label="First day · YYYY-MM-DD"
-        value={start}
-        onChangeText={setStart}
-      />
+      <DateControl label="First day · YYYY-MM-DD" value={start} change={v=>{setStart(v);if(isValidDate(v))setSeason(suggestedSeason(v))}}/>
       <Text style={s.h3}>Where are you staying?</Text>
       <View style={s.wrap}>
         {(["banff", "louise", "canmore"] as const).map((v) => (
@@ -2503,7 +2339,9 @@ function PassPanel({ state }: { state: AppState }) {
     units: String(state.trip.days.length),
     vehicle: state.trip.transport === "drive" ? "yes" : "no",
   });
-  const result = calculateParkPassPlan(input);
+  const [group,setGroup]=useState<"all"|"none"|"mixed"|"unknown">("unknown");
+  const info=admissionGuidance(state.startDate,state.trip.days.length,input,group);
+  const result=info.comparison ?? calculateParkPassPlan(input);
   const set = (key: string, v: string) =>
     setInput((prev) => ({ ...prev, [key]: v }));
   return (
@@ -2511,8 +2349,16 @@ function PassPanel({ state }: { state: AppState }) {
       <Text style={s.h1}>One less thing to wonder about.</Text>
       <Text style={s.body}>
         Compare park admission for your actual journey. Published rates reviewed{" "}
-        {parkPassReviewedAt}; check the official seller for your dates.
+        29 December 2026. Check the official seller for your dates.
       </Text>
+      <Text style={s.h3}>{state.startDate} – {addCalendarDays(state.startDate,state.trip.days.length-1)}</Text>
+      {info.applies && <Card style={{gap:12}}>
+        <Text style={s.body}>{info.note}</Text>
+        <Button variant="ghost" title="Check Parks Canada eligibility" onPress={()=>openUrl("https://parks.canada.ca/voyage-travel/admission")}/>
+        <Text style={s.h3}>Who qualifies for summer admission?</Text>
+        <View style={s.wrap}>{(["all","mixed","none","unknown"] as const).map((id,i)=><Chip key={id} label={["Everyone","Some","Nobody","Check later"][i]} selected={group===id} onPress={()=>setGroup(id)}/>)}</View>
+        {!!info.guidance && <Notice>{info.guidance}</Notice>}
+      </Card>}
       <Text style={s.h3}>What is your journey?</Text>
       <View style={{ gap: 8 }}>
         {parkPassOptions.purpose.map(([id, label]) => (
@@ -2539,7 +2385,7 @@ function PassPanel({ state }: { state: AppState }) {
           </View>
         </>
       )}
-      {result.activePartyFields && (
+      {!!info.comparison && result.activePartyFields && (
         <>
           <View style={s.row}>
             {[
@@ -2579,7 +2425,7 @@ function PassPanel({ state }: { state: AppState }) {
           </View>
         </>
       )}
-      {result.errors.map((e) => (
+      {info.comparison && <>{result.errors.map((e) => (
         <Notice key={e.field} icon="warning-outline">
           {e.message}
         </Notice>
@@ -2598,7 +2444,7 @@ function PassPanel({ state }: { state: AppState }) {
           </View>
         ))}
         <Text style={s.body}>{result.detail}</Text>
-      </Card>
+      </Card></>}
       <Button
         title="Check official admission & fees"
         variant="secondary"
@@ -2619,6 +2465,7 @@ function BookingPanel({
   booking?: Booking;
   onSave: (booking: Booking) => void;
 }) {
+  const [kind,setKind]=useState<NonNullable<Booking["kind"]>>(booking?.kind||"booking");
   const [title, setTitle] = useState(booking?.title||"");
   const [date, setDate] = useState(booking?.date||state.startDate);
   const [time, setTime] = useState(booking?.time||"");
@@ -2637,13 +2484,9 @@ function BookingPanel({
         onChangeText={setTitle}
         placeholder="Shuttle, dinner, rental collection…"
       />
-      <Field label="Date · YYYY-MM-DD" value={date} onChangeText={setDate} />
-      <Field
-        label="Time in Banff · HH:MM (optional)"
-        value={time}
-        onChangeText={setTime}
-        placeholder="09:30"
-      />
+      <View style={s.wrap}>{(["booking","meal","transfer","return","reservation"] as const).map(k=><Chip key={k} label={k} selected={k===kind} onPress={()=>setKind(k)}/>)}</View>
+      <DateControl label="Date · YYYY-MM-DD" value={date} change={setDate}/>
+      <DateControl time label="Time in Banff · HH:MM (optional)" value={time} change={setTime}/>
       <Notice>Booking times use Banff local time. From 1 November 2026, Alberta stays on UTC−6 year round.</Notice>
       <Button title="Alberta local-time information" variant="ghost" small icon="open-outline" onPress={()=>openUrl(BANFF_TIME_POLICY.sourceUrl)}/>
       <Field
@@ -2655,10 +2498,10 @@ function BookingPanel({
       />
       {!!error && <Notice icon="warning-outline">{error}</Notice>}
       <Button
-        title={booking?"Save booking changes":"Add to my checklist"}
+        title={booking?.id?"Save booking changes":"Add to my checklist"}
         onPress={() => {
           if (
-            !title.trim() ||
+            (!booking?.id && state.bookings.length>=80) || !title.trim() ||
             title.length > 120 ||
             !isValidDate(date) ||
             (time && !isValidTime(time)) ||
@@ -2670,7 +2513,7 @@ function BookingPanel({
             return;
           }
           onSave({
-            id: booking?.id||newBookingId(),
+            id: booking?.id||newBookingId(),kind,
             title: title.trim(),
             date,
             time,
@@ -2764,7 +2607,7 @@ function PrivacyPanel({
       <Text style={s.h2}>Travel partners and affiliate links</Text>
       <Text style={s.body}>
         BanffBound may earn a commission when you book through a partner link.
-        Booking pages open in a browser with our publisher and campaign references.
+        Booking pages open in a browser with our publisher and campaign references. We check BanffBound for catalogue corrections. Day links share a date and public stop codes with anyone you send them to. Widget and calendar previews omit booking titles and private notes.
         We do not add your trip notes, party details, location or a personal tracking
         identifier to these links. Each provider handles its own cookies, booking
         and payment under its privacy policy and terms.
@@ -2808,16 +2651,14 @@ const a = StyleSheet.create({
   shell: { flex: 1, width: "100%", maxWidth: 1500, alignSelf: "center" },
   wideShell: { flexDirection: "row" },
   sidebar: {
-    width: 255,
     borderRightWidth: 1,
     borderRightColor: colors.line,
-    padding: 26,
-    paddingTop: 37,
     backgroundColor: colors.white,
   },
+  sidebarContent: { flexGrow: 1, padding: 20, paddingTop: 30 },
   brandRow: { flexDirection: "row", alignItems: "center", gap: 10 },
   logo: { width: 35, height: 35, borderRadius: 9 },
-  wordmark: { fontFamily: serif, fontSize: 23, color: colors.pine },
+  wordmark: { flexShrink: 1, fontFamily: serif, fontSize: 23, color: colors.pine },
   sideItem: {
     flexDirection: "row",
     alignItems: "center",
@@ -2828,9 +2669,9 @@ const a = StyleSheet.create({
   },
   main: { flex: 1, minWidth: 0 },
   header: {
-    paddingHorizontal: 23,
-    paddingTop: 22,
-    paddingBottom: 20,
+    paddingHorizontal: 18,
+    paddingTop: 12,
+    paddingBottom: 12,
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
@@ -2855,8 +2696,8 @@ const a = StyleSheet.create({
     justifyContent: "center",
     backgroundColor: colors.white,
   },
-  content: { paddingHorizontal: 22, paddingBottom: 22, gap: 27 },
-  hero: { height: 350, overflow: "hidden", borderRadius: 23 },
+  content: { paddingBottom: 22, gap: 27 },
+  hero: { minHeight: 350, overflow: "hidden", borderRadius: 23 },
   heroShade: {
     flex: 1,
     padding: 24,
@@ -3020,13 +2861,13 @@ const a = StyleSheet.create({
     backgroundColor: "rgba(9,27,21,.5)",
     justifyContent: "flex-end",
     alignItems: "center",
-    paddingTop: 45,
   },
   modal: {
     backgroundColor: colors.cream,
     borderTopLeftRadius: 25,
     borderTopRightRadius: 25,
     width: "100%",
+    maxWidth: 650,
     maxHeight: "96%",
     overflow: "hidden",
   },
@@ -3034,17 +2875,24 @@ const a = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
+    gap: 12,
     paddingHorizontal: 24,
     paddingVertical: 14,
     borderBottomWidth: 1,
     borderBottomColor: colors.line,
   },
   closeButton: {
-    height: 38,
-    width: 38,
-    borderRadius: 20,
+    height: 44,
+    width: 44,
+    flexShrink: 0,
+    borderRadius: 22,
     backgroundColor: colors.pale,
     alignItems: "center",
+    justifyContent: "center",
+  },
+  hideKeyboard: {
+    minHeight: 44,
+    maxWidth: "42%",
     justifyContent: "center",
   },
   modalContent: { padding: 24, paddingBottom: 40, gap: 22 },

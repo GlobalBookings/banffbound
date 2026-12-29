@@ -1,3 +1,4 @@
+import {dayCards} from './itinerary';
 import { dataVersion, guides, places } from '../data/catalog.ts';
 import { exportTripPack, importTripPack, MAX_STATE_BYTES, utf8ByteLength, type AppState } from './trip.ts';
 
@@ -10,7 +11,8 @@ export function makeOfflineBundle(state: AppState, savedAt: string): string {
     dataVersion,
     savedAt,
     privateNotesIncluded: false,
-    coverage: 'Itinerary, booking checklist, original guide text and place details. Maps, external images and current condition reports require a connection.',
+    coverage: 'Day cards, original route diagrams, guides and place details. Street maps, linked menus and current conditions require a connection.',
+    days: dayCards(state,savedAt.slice(0,10)),
     state: tripPack.state,
     places,
     guides,

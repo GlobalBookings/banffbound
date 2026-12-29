@@ -4,13 +4,18 @@ const plain = (value: string) => value.normalize('NFKD').replace(/[\u0300-\u036f
 export function validMapCoordinate(latitude: number, longitude: number): boolean {
   return Number.isFinite(latitude) && Number.isFinite(longitude) && latitude >= 50 && latitude <= 53 && longitude >= -118 && longitude <= -114;
 }
+export function lakeTransport(query:string) {
+  return /\b(8\s*x|roam|lake connector|park and ride|park & ride)\b/.test(plain(query)) || (/\b(louise|moraine)\b/.test(plain(query)) && /\b(transport|transit|shuttles?|bus|connector)\b/.test(plain(query)));
+}
 export function filterMapPoints(points: readonly MapPoint[], filters: MapFilters): MapPoint[] {
-  const terms = plain((filters.query || '').slice(0, 180)).split(/\s+/).filter(Boolean);
+  const query=plain((filters.query || '').slice(0,180));
+  const route=lakeTransport(query);
+  const terms = query.replace(/\b(wash\s?rooms?|rest\s?rooms?|wc|bathrooms?|toilets?|loos?)\b/g,'toilets').split(/\s+/).filter(Boolean);
   return points.filter(point => validMapCoordinate(point.latitude, point.longitude)
     && (!filters.area || filters.area === 'all' || point.area === filters.area)
     && (!filters.categories?.length || filters.categories.includes(point.category))
     && (!filters.menusOnly || !!safeMapExternalUrl(point.menuUrl))
-    && (!terms.length || terms.every(term => plain([point.name, point.address, point.cuisine, point.category, mapCategories.find(c => c.id === point.category)?.label, point.description, ...point.highlights, ...(point.facilities || []).map(f => `${f.label} ${f.value}`)].filter(Boolean).join(' ')).includes(term))));
+    && (route ? point.category==='transit' && /Lake Louise (Lakeshore|Park and Ride)|Roam Transit Hub/i.test(point.name) : !terms.length || terms.every(term => plain([point.name, point.area === 'louise' ? 'lake louise' : point.area, point.address, point.cuisine, point.category, mapCategories.find(c => c.id === point.category)?.label, point.description, ...point.highlights, ...(point.facilities || []).map(f => `${f.label} ${f.value}`)].filter(Boolean).join(' ')).includes(term))));
 }
 export function mapCategoryCounts(points: readonly MapPoint[], filters: Omit<MapFilters, 'categories'>): Record<MapCategory, number> {
   const counts = Object.fromEntries(mapCategories.map(c => [c.id, 0])) as Record<MapCategory, number>;

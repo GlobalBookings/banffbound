@@ -1,3 +1,4 @@
+import { dayCards } from './itinerary';
 import { Platform, Share } from 'react-native';
 import { decodePickedTripPack, makeOfflineBundle, verifyOfflineBundle } from './offlineBundle.ts';
 import { requestVerifiedOfflineCache } from './offlineProtocol.ts';
@@ -102,7 +103,7 @@ async function removeOfflinePack(): Promise<void> {
 export function clearOfflinePack(): Promise<void> { return serialOffline(removeOfflinePack); }
 
 export async function shareTrip(state: AppState): Promise<void> {
-  const text = tripToText(state);
+  const text = ['BanffBound · shared itinerary',...dayCards(state).map(c=>c.date+' · '+(c.stops.join(' → ')||'Flexible day')),'Check transport, access and reservations separately.'].join('\n');
   if (Platform.OS !== 'web') { await Share.share({ title: 'My BanffBound trip', message: text }); return; }
   if (typeof navigator.share === 'function') {
     try { await navigator.share({ title: 'My BanffBound trip', text }); return; }

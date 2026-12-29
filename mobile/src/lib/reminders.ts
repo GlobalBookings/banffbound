@@ -11,6 +11,6 @@ export function planBookingReminders(bookings: Booking[], options: { now?: Date;
     const at = new Date(departure.getTime() - leadMinutes * 60_000);
     if (at.getTime() <= now.getTime()) return [];
     const body = `${booking.time} Banff time · ${booking.markedBooked ? 'Marked booked by you' : 'Check your arrangements'}. Check your meeting point and return journey.`;
-    return [{ bookingId: booking.id, title: booking.title, body, at, fingerprint: JSON.stringify([booking.title, body, at.toISOString()]) }];
+    return [{ bookingId: booking.id, title: booking.kind==='reservation'?'Recheck reservation release with Parks Canada':booking.kind==='return'?'Check your return journey':'BanffBound trip reminder', body, at, fingerprint: JSON.stringify([booking.kind, body, at.toISOString()]) }];
   });
 }

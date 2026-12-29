@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { commerceLinkTitle, commerceFacets, filterCommerceItems, isAllowedCommerceUrl, relatedCommerceItems, safeCommerceUrl } from '../src/lib/commerce.ts';
 import type { CommerceItem, CommerceLink } from '../src/data/commerce.ts';
-import { commerceItems } from '../src/data/commerce.ts';
+import { catalogueAt,baseline } from '../src/lib/catalogue.ts';
+const {items:commerceItems}=catalogueAt(baseline,baseline.checked);
 
 const link = (url: string, overrides: Partial<CommerceLink> = {}): CommerceLink => ({ id: 'gyg-test', label: 'Compare the exact tour', provider: 'GetYourGuide', affiliate: true, kind: 'product', url, ...overrides });
 const product = 'https://www.getyourguide.com/banff-l284/banff-gondola-t256607/?partner_id=QW960HO&cmp=banffbound_app';
@@ -64,7 +65,7 @@ test('button copy distinguishes searches and reference-only leads from booking d
   assert.equal(commerceLinkTitle(link(product), 'check-details'), 'Check details in browser');
 });
 
-test('every real generated directory CTA is accepted without dropping a published destination', () => {
+test('every active corrected directory CTA retains an allowed destination', () => {
   assert.ok(commerceItems.length > 500);
   for (const item of commerceItems) {
     assert.ok(item.links.length > 0, item.id);

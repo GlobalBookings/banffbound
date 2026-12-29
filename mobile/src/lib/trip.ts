@@ -12,7 +12,10 @@ import {
 } from '../data/planner.generated.ts';
 import { places, type Place } from '../data/catalog.ts';
 
+import { ticketNames,lakeDefault,type LakeChoice } from './lake';
+
 export type Booking = {
+  kind?: 'meal'|'transfer'|'return'|'reservation'|'booking';
   id: string;
   title: string;
   date: string;
@@ -34,6 +37,10 @@ export type Budget = {
 
 export type AppState = {
   version: 1;
+  mode:'planning'|'visiting'|'skip'|'new';
+  stops:Record<number,string[]>;
+  lake:LakeChoice;
+  widget:boolean;
   trip: TripPlan;
   startDate: string;
   party: { adults: number; children: number };
@@ -124,10 +131,16 @@ export function tripDayIndex(state: AppState, now = new Date()): number | null {
   return distance >= 0 && distance < state.trip.days.length ? distance : null;
 }
 
+export function suggestedSeason(date: string):TripSeason {
+  const month=Number(date.slice(5,7));
+  return month >= 5 && month <= 9 ? 'summer' : 'winter';
+}
+
 export function createDefaultState(now = new Date()): AppState {
   return {
     version: 1,
-    trip: defaultTripPlan(),
+    mode:'new',stops:{},lake:{...lakeDefault},widget:false,
+    trip: suggestedSeason(banffDate(now)) === 'summer' ? createTripPlan('first-timer-3') : defaultTripPlan(),
     startDate: banffDate(now),
     party: { adults: 2, children: 0 },
     bookings: [],
@@ -186,13 +199,29 @@ function parseState(value: unknown): AppState | null {
   if (!BUDGET_KEYS.every(key => budget[key] === null || typeof budget[key] === 'number' && Number.isFinite(budget[key]) && Number(budget[key]) >= 0 && Number(budget[key]) <= 1_000_000)) return null;
   if (value.downloadedAt !== null && (typeof value.downloadedAt !== 'string' || value.downloadedAt.length > 32 || !Number.isFinite(Date.parse(value.downloadedAt)))) return null;
   if (value.remindersEnabled !== undefined && typeof value.remindersEnabled !== 'boolean') return null;
+  const stops:Record<number,string[]>={};
+  if(value.stops!==undefined){
+    if(!record(value.stops))return null;
+    for(const [day,ids] of Object.entries(value.stops)){
+      if(!/^[0-6]$/.test(day)||!validStringArray(ids,12))return null;
+      if(Number(day)<value.trip.days.length)stops[+day]=[...ids];
+    }
+  }
+  if(!isValidDate(value.startDate) || Date.parse(value.startDate)+(value.trip.days.length-1)*86400000>Date.parse('2100-12-31'))return null;
+  const raw=record(value.lake)?value.lake:{};
+  const lake:LakeChoice={
+    ticket:typeof raw.ticket==='string'&&Object.hasOwn(ticketNames,raw.ticket)?raw.ticket as LakeChoice['ticket']:'none',
+    accessible:raw.accessible===true, family:raw.family===true, moraine:raw.moraine===true,
+    day:Number.isInteger(raw.day)&&Number(raw.day)>=0&&Number(raw.day)<value.trip.days.length?Number(raw.day):0
+  };
   // Return owned objects only: no extra or prototype-supplied fields enter storage.
   return {
     version: 1,
+    mode:value.mode==='planning'||value.mode==='visiting'||value.mode==='skip'?value.mode:'new',stops,lake,widget:value.widget===true,
     trip: { season: value.trip.season, base: value.trip.base, transport: value.trip.transport, days: value.trip.days.map(day => [...day]) },
     startDate: value.startDate,
     party: { adults: Number(value.party.adults), children: Number(value.party.children) },
-    bookings: value.bookings.map(booking => ({ id: booking.id, title: booking.title.trim(), date: booking.date, time: booking.time, notes: booking.notes, markedBooked: booking.markedBooked })),
+    bookings: value.bookings.map(booking => ({ id: booking.id, title: booking.title.trim(), date: booking.date, time: booking.time, notes: booking.notes, markedBooked: booking.markedBooked, ...(['meal','transfer','return','reservation','booking'].includes(booking.kind!)?{kind:booking.kind}:{}) })),
     savedPlaceIds: [...value.savedPlaceIds],
     checkedPackingIds: [...value.checkedPackingIds],
     dayPlaces,
@@ -257,7 +286,9 @@ export function removeTripDay(state: AppState, dayIndex: number): AppState {
     const activityId = key.slice(separator + 1);
     if (index !== dayIndex) dayPlaces[`${index > dayIndex ? index - 1 : index}:${activityId}`] = placeId;
   }
-  return sanitizeState({ ...state, trip, dayPlaces }, state);
+  const stops=Object.fromEntries(Object.entries(state.stops).filter(([i])=>+i!==dayIndex).map(([i,v])=>[+i>dayIndex?+i-1:+i,v]));
+  const lake=state.lake.day===dayIndex?{...lakeDefault}:{...state.lake,day:state.lake.day>dayIndex?state.lake.day-1:state.lake.day};
+  return sanitizeState({ ...state, trip, dayPlaces,stops,lake }, state);
 }
 
 export function selectDayPlace(state: AppState, dayIndex: number, activityId: string, placeId: string): AppState {
@@ -343,7 +374,7 @@ export type TripPack = { format: 'banffbound-trip'; version: 1; exportedAt: stri
 export function exportTripPack(state: AppState, options: { includePrivateNotes?: boolean; now?: Date } = {}): string {
   const safe = sanitizeState(state);
   const include = options.includePrivateNotes === true;
-  const shared: AppState = { ...safe, remindersEnabled: false, bookings: safe.bookings.map(booking => ({ ...booking, notes: include ? booking.notes : '' })) };
+  const shared: AppState = { ...safe, widget:false, lake:{...lakeDefault}, remindersEnabled: false, bookings: safe.bookings.map(booking => ({ ...booking, id:include?booking.id:'task-'+safe.bookings.indexOf(booking), title:include?booking.title:'Trip task', notes: include ? booking.notes : '' })) };
   const pack: TripPack = { format: 'banffbound-trip', version: 1, exportedAt: (options.now ?? new Date()).toISOString(), privateNotesIncluded: include, state: shared };
   return JSON.stringify(pack, null, 2);
 }
@@ -355,7 +386,7 @@ export function importTripPack(serialized: string): AppState | null {
     if (!record(pack) || pack.format !== 'banffbound-trip' || pack.version !== 1 || typeof pack.privateNotesIncluded !== 'boolean' || typeof pack.exportedAt !== 'string' || !Number.isFinite(Date.parse(pack.exportedAt))) return null;
     const state = parseState(pack.state);
     // A file from another device cannot establish this device's download status or consent.
-    return state ? { ...state, downloadedAt: null, remindersEnabled: false } : null;
+    return state ? { ...state, widget:false, downloadedAt: null, remindersEnabled: false } : null;
   } catch { return null; }
 }
 
@@ -370,7 +401,7 @@ export function tripToText(state: AppState, options: { includePrivateNotes?: boo
     }) : ['• Flexible day']));
     lines.push('');
   });
-  if (state.bookings.length) {
+  if (options.includePrivateNotes && state.bookings.length) {
     lines.push('Booking checklist — status recorded by the traveller');
     state.bookings.forEach(booking => {
       lines.push(`• ${booking.title}${booking.date ? ` · ${booking.date}` : ''}${booking.time ? ` ${booking.time} Banff time` : ''} · ${booking.markedBooked ? 'Marked booked by me' : 'To arrange'}`);

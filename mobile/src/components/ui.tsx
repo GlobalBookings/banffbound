@@ -1,6 +1,9 @@
 import React from "react";
 import {
   ActivityIndicator,
+  KeyboardAvoidingView,
+  Modal,
+  Platform,
   Pressable,
   StyleSheet,
   Text,
@@ -9,6 +12,7 @@ import {
   type StyleProp,
   type ViewStyle,
 } from "react-native";
+import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import Ionicons from "@expo/vector-icons/Ionicons";
 
 export const colors = {
@@ -18,7 +22,7 @@ export const colors = {
   cream: "#f8f7f2",
   white: "#fff",
   ink: "#20342d",
-  muted: "#718079",
+  muted: "#546860",
   line: "#e4e7df",
   pale: "#eaf0e8",
   orange: "#956221",
@@ -52,6 +56,43 @@ export const categoryIcons: Record<string, keyof typeof Ionicons.glyphMap> = {
   essentials: "information-circle-outline",
 };
 type Icon = keyof typeof Ionicons.glyphMap;
+
+export function Sheet({
+  visible,
+  onClose,
+  maxWidth,
+  fill = false,
+  children,
+}: React.PropsWithChildren<{
+  visible: boolean;
+  onClose: () => void;
+  maxWidth: number;
+  fill?: boolean;
+}>) {
+  return (
+    <Modal
+      visible={visible}
+      transparent
+      animationType="slide"
+      supportedOrientations={["portrait", "landscape"]}
+      onRequestClose={onClose}
+    >
+      <SafeAreaProvider>
+        <KeyboardAvoidingView
+          accessibilityViewIsModal
+          behavior={Platform.OS === "ios" ? "padding" : undefined}
+          style={s.sheetBackdrop}
+        >
+          <SafeAreaView style={s.sheetPosition}>
+            <View style={[s.sheet, { maxWidth }, fill && s.sheetFill]}>
+              {children}
+            </View>
+          </SafeAreaView>
+        </KeyboardAvoidingView>
+      </SafeAreaProvider>
+    </Modal>
+  );
+}
 
 export function Button({
   title,
@@ -123,6 +164,7 @@ export function Chip({
   return (
     <Pressable
       accessibilityRole="button"
+      accessibilityLabel={label}
       aria-pressed={!!selected}
       accessibilityState={{ selected: !!selected }}
       onPress={onPress}
@@ -152,9 +194,9 @@ export function SectionTitle({
 }) {
   return (
     <View style={s.sectionTitle}>
-      <Text style={s.h2}>{title}</Text>
+      <Text style={[s.h2, s.sectionTitleText]}>{title}</Text>
       {action && (
-        <Pressable accessibilityRole="button" onPress={onPress} hitSlop={10}>
+        <Pressable accessibilityRole="button" onPress={onPress} hitSlop={10} style={s.sectionTitleAction}>
           <Text style={s.link}>{action} →</Text>
         </Pressable>
       )}
@@ -288,6 +330,19 @@ export const s = StyleSheet.create({
     gap: 12,
     marginBottom: 16,
   },
+  sectionTitleText: { flex: 1, minWidth: 0 },
+  sectionTitleAction: { maxWidth: "45%" },
+  sheetBackdrop: { flex: 1, backgroundColor: "rgba(12,32,25,0.48)" },
+  sheetPosition: { flex: 1, justifyContent: "flex-end", alignItems: "center" },
+  sheet: {
+    width: "100%",
+    maxHeight: "96%",
+    backgroundColor: colors.cream,
+    borderTopLeftRadius: 25,
+    borderTopRightRadius: 25,
+    overflow: "hidden",
+  },
+  sheetFill: { height: "92%" },
   card: {
     padding: 20,
     borderRadius: 20,
@@ -309,7 +364,7 @@ export const s = StyleSheet.create({
     justifyContent: "center",
     gap: 9,
   },
-  small: { minHeight: 38, paddingHorizontal: 13, paddingVertical: 9 },
+  small: { minHeight: 44, paddingHorizontal: 13, paddingVertical: 9 },
   secondary: { backgroundColor: colors.pale },
   ghost: {
     backgroundColor: "transparent",
@@ -317,9 +372,9 @@ export const s = StyleSheet.create({
     borderColor: colors.line,
   },
   danger: { backgroundColor: colors.danger },
-  buttonText: { color: colors.white, fontSize: 14, fontWeight: "600" },
+  buttonText: { flexShrink:1,textAlign:"center",color: colors.white, fontSize: 14, fontWeight: "600" },
   chip: {
-    minHeight: 42,
+    minHeight: 44,
     paddingVertical: 10,
     paddingHorizontal: 15,
     borderRadius: 24,
@@ -331,7 +386,7 @@ export const s = StyleSheet.create({
     gap: 7,
   },
   selectedChip: { backgroundColor: colors.pine, borderColor: colors.pine },
-  chipText: { fontSize: 12, fontWeight: "500", color: colors.ink },
+  chipText: { flexShrink:1,fontSize: 13, fontWeight: "500", color: colors.ink },
   notice: {
     backgroundColor: colors.pale,
     borderRadius: 13,

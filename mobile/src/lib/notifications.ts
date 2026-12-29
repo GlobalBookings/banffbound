@@ -39,7 +39,7 @@ export function syncBookingReminders(bookings: Booking[], enabled: boolean): Pro
   return serial(async () => {
     if (Platform.OS === 'web') return { scheduled: 0, unsupported: true };
     const permission = enabled ? await Notifications.getPermissionsAsync() : null;
-    const desired = enabled && permission?.granted ? planBookingReminders(bookings) : [];
+    const desired = enabled && permission?.granted ? planBookingReminders(bookings).sort((a,b)=>+a.at - +b.at).slice(0,60) : [];
     const previous = decodeReminders(await AsyncStorage.getItem(REMINDERS_KEY));
     const next: ReminderMap = {};
     for (const [bookingId, reminder] of Object.entries(previous)) {

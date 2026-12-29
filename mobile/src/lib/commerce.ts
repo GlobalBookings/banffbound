@@ -16,6 +16,7 @@ export function safeCommerceUrl(link: CommerceLink): string | null {
     const url = new URL(link.url);
     if (url.protocol !== 'https:' || url.username || url.password || url.port || /%0[ad]/i.test(link.url)) return null;
     const host = url.hostname;
+    if (/(?:-t(?:842599|945735|1159238|227326|1494997|1010159|1140913|113074|441813|556595)(?:\/|$)|\.h(?:35663|7700312)\.Hotel-Information)/i.test(decodeURIComponent(url.pathname))) return null;
     if (link.provider === 'BanffBound') {
       return !link.affiliate && link.kind === 'guide' && ['banffbound.com', 'www.banffbound.com'].includes(host)
         && !url.search && /^\/[a-z0-9/_-]*$/i.test(url.pathname) && (!url.hash || /^#[a-z0-9_-]+$/i.test(url.hash)) ? link.url : null;

@@ -11,10 +11,16 @@
       }
     },
     "production": {
-      "autoIncrement": true
+      "autoIncrement": true,
+      "ios": { "image": "macos-tahoe-26.6-xcode-27.2" }
     }
   },
   "submit": {
-    "production": {}
+    "production": {
+      "ios": {
+        "ascAppId": "6829106184",
+        "appleTeamId": "P7A6HRL2B7"
+      }
+    }
   }
 }

@@ -4,15 +4,23 @@ const config: ExpoConfig = {
   name: "BanffBound",
   slug: "banffbound",
   owner: "spiresdigital",
-  version: "1.0.0",
+  version: "1.3.0",
   scheme: "banffbound",
   orientation: "portrait",
   userInterfaceStyle: "light",
   icon: "./assets/icon.png",
   ios: {
+    appleTeamId: "P7A6HRL2B7",
     bundleIdentifier: "com.banffbound.app",
     supportsTablet: true,
     infoPlist: {
+      // Keep the Expo portrait setting for Android while allowing iOS rotation.
+      UISupportedInterfaceOrientations: [
+        "UIInterfaceOrientationPortrait",
+        "UIInterfaceOrientationPortraitUpsideDown",
+        "UIInterfaceOrientationLandscapeLeft",
+        "UIInterfaceOrientationLandscapeRight",
+      ],
       ITSAppUsesNonExemptEncryption: false,
       NSLocationWhenInUseUsageDescription:
         "Show your location when you choose to find nearby Banff places.",
@@ -42,7 +50,18 @@ const config: ExpoConfig = {
     favicon: "./assets/favicon.png",
   },
   plugins: [
+    ["expo-build-properties", { ios: { enableSceneSupport: true } }],
     "expo-web-browser",
+    ["expo-widgets", {
+      bundleIdentifier: "com.banffbound.app.nextstop",
+      groupIdentifier: "group.com.banffbound.app",
+      widgets: [{
+        name: "NextStop",
+        displayName: "Next stop",
+        description: "Your next planned stop in Banff. Enable in My Trip.",
+        ios: { supportedFamilies: ["systemSmall", "systemMedium"] },
+      }],
+    }],
     [
       "expo-splash-screen",
       {
