@@ -1,0 +1,22 @@
+{
+  "version": 2026122901,
+  "checked": "2026-12-29",
+  "expires": "2027-06-30",
+  "withdrawn": [
+    "gyg-842599",
+    "gyg-945735",
+    "gyg-1159238",
+    "gyg-227326",
+    "gyg-1494997",
+    "gyg-1010159",
+    "gyg-1140913",
+    "referral-5631ad5288f8",
+    "referral-d5372e83a035",
+    "referral-37f69cd366ee"
+  ],
+  "titles": {
+    "gyg-1448324": "Banff or Calgary · Lake Louise and Moraine Lake small-group day tour",
+    "gyg-1468329": "Banff and seasonal Yoho small-group day tour"
+  },
+  "pauseOffers": false
+}
