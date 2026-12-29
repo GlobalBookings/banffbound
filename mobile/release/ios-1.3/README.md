@@ -1,6 +1,6 @@
 # BanffBound for iPhone, version 1.3.0
 
-The four release priorities ship together in one TestFlight candidate. The app keeps the original bundle ID and version 1 trip storage. Build 12 failed Apple validation under ITMS-90683. The replacement is build 13. Public App Review and the live App Store version are separate decisions.
+The four release priorities ship together in one TestFlight candidate. The app keeps the original bundle ID and version 1 trip storage. Build 12 failed Apple validation under ITMS-90683. Apple cleared build 13, but its main bundle selected the non-iOS widget fallback. Build 14 restores widget updates. Public App Review and the live App Store version are separate decisions.
 
 ## What to try
 
@@ -29,7 +29,7 @@ The initial release audit covers 1,195 items and 1,793 links. GetYourGuide uses 
 
 ## Reproduction and limits
 
-Use the website content and commerce revisions specified by the reviewed source manifests in `mobile/release`. The current website can move independently of those inputs. Run TypeScript, the mobile tests with the pinned input files, the service worker suite and native simulator tests. Use `python3 release/ios-1.3/check-purpose.py PATH_TO_BANFFBOUND_APP_INFO_PLIST` against the compiled application. The main app and its WidgetKit extension must have matching version and build numbers and the same app group.
+Use the website content and commerce revisions specified by the reviewed source manifests in `mobile/release`. The current website can move independently of those inputs. Run TypeScript, the mobile tests with the pinned input files, the service worker suite and native simulator tests. Use `python3 release/ios-1.3/check-purpose.py PATH_TO_BANFFBOUND_APP_INFO_PLIST` against the compiled application. The main app and its WidgetKit extension must have matching version and build numbers and the same app group. The iOS implementation and the generic widget fallback must share the .tsx extension so Metro chooses the iOS implementation. Run `node --import tsx release/ios-1.3/check-widget.mjs MAIN_JSBUNDLE EXTENSION_RUNTIME` on the compiled app and its extension’s nested ExpoWidgets.bundle file. This verifies the actual serialized layout and 20 examples, including light and dark appearance, both widget sizes, placeholder, off, planned, timed and finished states.
 
 The public viewer lives at [banffbound.com/visitor/](https://banffbound.com/visitor/). Regenerate a local comparison in a temporary output directory with `node --import tsx scripts/visitor.ts OUTPUT_DIRECTORY`. The existing web app, store screenshots and product pages were left in place.
 

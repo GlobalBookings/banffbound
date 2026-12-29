@@ -112,6 +112,7 @@ widget="$(find "$app_path/PlugIns" -maxdepth 1 -type d -name '*.appex' -print | 
 [[ -d "$widget" && "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$widget/Info.plist")" == 'com.banffbound.app.nextstop' ]]
 echo 'Verified embedded next-stop extension'
 python3 release/ios-1.3/check-purpose.py "$app_path/Info.plist"
+phase widget-render node --import tsx release/ios-1.3/check-widget.mjs "$app_path/main.jsbundle" "$widget/ExpoWidgets.bundle/ExpoWidgets.bundle"
 shasum -a 256 "$app_path/main.jsbundle" > "$QA_ROOT/embedded-bundle.sha256"
 /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app_path/Info.plist" > "$QA_ROOT/bundle-identifier.txt"
 [[ "$(cat "$QA_ROOT/bundle-identifier.txt")" == 'com.banffbound.app' ]]

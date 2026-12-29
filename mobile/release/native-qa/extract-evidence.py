@@ -278,6 +278,9 @@ def main():
     evidence.mkdir(parents=True, exist_ok=True)
     errors = []
     duo = os.getenv('QA_TARGET') == 'iphone-duo'
+    widget_receipt = root / 'logs' / 'widget-render.log'
+    if widget_receipt.is_file():
+        (evidence / 'widget-render.json').write_bytes(widget_receipt.read_bytes()[:16000])
     for name in ('source-before.json', 'source-after.json', 'source-final.json', 'project.json', 'selected-devices.json', 'embedded-bundle.sha256', 'bundle-identifier.txt', 'duo-build-sdk.txt', 'duo-scene-manifest.txt'):
         source = root / name
         if source.is_file():
