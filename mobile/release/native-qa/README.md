@@ -6,7 +6,7 @@ It generates an isolated XCTest UI target in the temporary prebuilt iOS project;
 it does not edit or commit app source, native runtime configuration or EAS settings.
 No Apple/Expo credentials, paid runners, external device service or new plan is used.
 
-One build is reused sequentially on iPhone 17 Pro and iPad Pro 13-inch (M5), using
+The release workflow selects iPhone 17 Pro only with `PHONE_ONLY=1`, using
 the runner's installed iOS 26 simulators and pinned Xcode 26.6. Build and test
 explicitly target arm64; this standard Apple Silicon runner does not need an
 x86_64 build. Each destination
@@ -44,17 +44,17 @@ simulator sandbox and verifies exact canonical guide/place content plus the
 UI-edited party, saved place and first-day venue. Only its hash/counts/result
 are retained; the personal pack contents are not uploaded.
 
-The artifact contains eighteen unedited native store-screen PNGs, two native
-browser-handoff screenshots, a source commit and
+The phone artifact requires nine unedited native store-screen PNGs, a native
+browser-handoff screenshot, a source commit and
 fingerprint comparison, embedded bundle SHA-256, XCTest counts and bounded log
 tails. On a test failure it also retains at most one diagnostic screenshot and
 one bounded accessibility tree per device, plus bounded attachment manifests.
 The extractor requires the nine named store captures from each device at the
-actual expected dimensions (1206 × 2622 and 2064 × 2752), successful xcodebuild
+actual expected iPhone dimensions (1206 × 2622), successful xcodebuild
 exits, exactly nine passed tests per device, all nine named flow identities
 in the actual result attachment manifest, and zero failures/skips/expected
-failures. All eighteen primary captures and two native browser captures remain
-required (twenty screenshots total). Each browser capture also requires a small
+failures. A separate two-device run is required for the combined screenshot pack.
+Each browser capture also requires a small
 executed-test observation verifying its
 Done control, WebView presence and return to the BanffBound detail. Two executed
 map observations per device must establish the document-marker bridge and the
@@ -62,7 +62,7 @@ actual selected List view, preserved query and filters through List → Map → 
 and facility/filter/empty-state/reset assertions, while
 preserving network and permission limits.
 
-Input evidence adds twelve bounded stages per device (twenty-four total):
+Input evidence adds twelve bounded stages per device:
 before/after pairs for the map queries `Bison`, `Public Washrooms` and the invalid
 query `zzzz-no-banff-place-qa-9481`, plus commerce queries `Banff Gondola admission`
 in Tours, `Fairmont Banff Springs` in Stays and `concerts show planning` in Guides.
@@ -115,7 +115,7 @@ ruby -c mobile/release/native-qa/prepare-ios-ui-tests.rb
 
 ## iPhone Duo
 
-The separate `iPhone Duo Simulator QA` workflow selects Xcode 27.1 and the
+The separate Duo candidate requires Xcode 27.1 and the
 actual iPhone Duo simulator on the public `xcode-27` runner. It checks the
 compiled SDK and scene manifest, runs the nine native flows on the booted
 display, and rotates Map to landscape while checking that its WebView and
