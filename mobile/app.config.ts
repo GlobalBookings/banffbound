@@ -59,7 +59,7 @@ const config: ExpoConfig = {
         calendarPermission: "Add a trip time to your calendar when you choose.",
         writeOnlyAccess: true,
         writeOnlyCalendarPermission:
-          "Add the trip time you choose. BanffBound does not read your events.",
+          "Add a trip time to your calendar when you choose. BanffBound does not read your events.",
         remindersPermission: false,
       },
     ],
@@ -92,7 +92,9 @@ const config: ExpoConfig = {
       {
         locationAlwaysAndWhenInUsePermission: false,
         locationAlwaysPermission: false,
-        motionUsagePermission: false,
+        // expo-location links CMMotionActivityManager even when only a foreground fix is used.
+        motionUsagePermission:
+          "The location library can use motion to tell walking from driving. BanffBound uses only your location to find nearby places and does not collect motion data.",
         locationWhenInUsePermission: "Find places near you when you choose to share your location.",
       },
     ],

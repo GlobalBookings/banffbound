@@ -26,8 +26,8 @@ phase() {
   local name="$1"
   shift
   printf '%s\n' "$name" > "$QA_ROOT/current-phase.txt"
-  if [[ "$QA_TARGET" == 'iphone-duo' && "$name" == 'build' ]]; then
-    echo 'Compiling BanffBound with Xcode 27.1.'
+  if [[ "$name" == 'build' ]]; then
+    echo "Compiling BanffBound with Xcode $expected_xcode."
     if "$@" > "$QA_ROOT/logs/$name.log" 2>&1; then
       echo 'Xcode built the native test app successfully.'
     else
@@ -111,6 +111,7 @@ app_path="$(find "$derived/Build/Products/Release-iphonesimulator" -maxdepth 1 -
 widget="$(find "$app_path/PlugIns" -maxdepth 1 -type d -name '*.appex' -print | head -1)"
 [[ -d "$widget" && "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$widget/Info.plist")" == 'com.banffbound.app.nextstop' ]]
 echo 'Verified embedded next-stop extension'
+python3 release/ios-1.3/check-purpose.py "$app_path/Info.plist"
 shasum -a 256 "$app_path/main.jsbundle" > "$QA_ROOT/embedded-bundle.sha256"
 /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app_path/Info.plist" > "$QA_ROOT/bundle-identifier.txt"
 [[ "$(cat "$QA_ROOT/bundle-identifier.txt")" == 'com.banffbound.app' ]]
