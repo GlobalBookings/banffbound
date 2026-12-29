@@ -112,7 +112,7 @@ def browser_observation(records, exported):
     expected_host = 'getyourguide.com' if 'getyourguide.com' in exposed.lower() else None
     if (observation.get('visibleProviderHost') != expected_host
             or observation.get('partnerIdVisibleInAddressUI') is not ('partner_id=QW960HO' in exposed)
-            or observation.get('campaignVisibleInAddressUI') is not ('cmp=banffboundapp' in exposed)):
+            or observation.get('campaignVisibleInAddressUI') is not ('cmp=bb_ios_tours' in exposed)):
         raise ValueError('Browser domain/query claims must match the exact exposed address observations')
     return observation
 

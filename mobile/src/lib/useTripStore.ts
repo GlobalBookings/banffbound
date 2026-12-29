@@ -60,6 +60,7 @@ export function useTripStore() {
     stateRef.current = next;
     setState(next);
     persist(next);
+    return next;
   }, [persist]);
 
   const reset = useCallback(async () => {

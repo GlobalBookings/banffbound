@@ -10,3 +10,5 @@ android/
 *.keystore
 *.p12
 *.mobileprovision
+release/
+tests/

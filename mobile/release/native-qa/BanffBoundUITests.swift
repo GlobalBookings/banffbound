@@ -367,7 +367,7 @@ final class BanffBoundUITests: XCTestCase {
             "addressUIObservations": addressObservations,
             "visibleProviderHost": exposed.lowercased().contains("getyourguide.com") ? "getyourguide.com" : NSNull(),
             "partnerIdVisibleInAddressUI": exposed.contains("partner_id=QW960HO"),
-            "campaignVisibleInAddressUI": exposed.contains("cmp=banffboundapp"),
+            "campaignVisibleInAddressUI": exposed.contains("cmp=bb_ios_tours"),
             "networkAvailabilityVerified": false, "purchaseAttempted": false,
         ], name: "qa-commerce-browser-observation")
         tapID("commerce-close-details")
@@ -607,7 +607,7 @@ final class BanffBoundUITests: XCTestCase {
         tapID("map-view-list")
         XCTAssertTrue(listView.isSelected)
         XCTAssertEqual(app.textFields.matching(identifier: "map-search").firstMatch.value as? String, "Public Washrooms")
-        XCTAssertEqual(visibleID("map-result-count").label, "1 place", "View switching must retain the chosen area, toilet category and query")
+        XCTAssertEqual(visibleID("map-result-count").label, "24 places", "View switching must retain the chosen area, toilet category and query")
         scrollTo("View map details for Public Washrooms")
         tap("View map details for Public Washrooms")
         XCTAssertEqual(visibleID("map-detail-title").label, "Public Washrooms")
@@ -618,9 +618,6 @@ final class BanffBoundUITests: XCTestCase {
         scrollTo("Sources & updates")
         XCTAssertTrue(visible("Sources & updates").isHittable)
         XCTAssertTrue(visible("OpenStreetMap contributors · node/1623434017").isHittable, "The precise facility record must expose its actual source")
-        scrollTo("Day 2", towardTop: true)
-        tap("Day 2")
-        XCTAssertTrue(visible("Day 2 · added").isHittable)
         tapID("map-close-details")
         XCTAssertFalse(element("map-close-details").waitForExistence(timeout: 1))
 

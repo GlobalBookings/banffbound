@@ -32,12 +32,14 @@ const config: ExpoConfig = {
       foregroundImage: "./assets/adaptive-icon.png",
       backgroundColor: "#163b31",
     },
-    permissions: [
-      "ACCESS_COARSE_LOCATION",
-      "ACCESS_FINE_LOCATION",
-      "POST_NOTIFICATIONS",
+    permissions: ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION", "POST_NOTIFICATIONS"],
+    blockedPermissions: [
+      "RECORD_AUDIO",
+      "READ_CONTACTS",
+      "READ_PHONE_STATE",
+      "READ_CALENDAR",
+      "WRITE_CALENDAR",
     ],
-    blockedPermissions: ["RECORD_AUDIO", "READ_CONTACTS", "READ_PHONE_STATE"],
   },
   web: {
     bundler: "metro",
@@ -51,17 +53,32 @@ const config: ExpoConfig = {
   },
   plugins: [
     ["expo-build-properties", { ios: { enableSceneSupport: true } }],
+    [
+      "expo-calendar",
+      {
+        calendarPermission: "Add a trip time to your calendar when you choose.",
+        writeOnlyAccess: true,
+        writeOnlyCalendarPermission:
+          "Add the trip time you choose. BanffBound does not read your events.",
+        remindersPermission: false,
+      },
+    ],
     "expo-web-browser",
-    ["expo-widgets", {
-      bundleIdentifier: "com.banffbound.app.nextstop",
-      groupIdentifier: "group.com.banffbound.app",
-      widgets: [{
-        name: "NextStop",
-        displayName: "Next stop",
-        description: "Your next planned stop in Banff. Enable in My Trip.",
-        ios: { supportedFamilies: ["systemSmall", "systemMedium"] },
-      }],
-    }],
+    [
+      "expo-widgets",
+      {
+        bundleIdentifier: "com.banffbound.app.nextstop",
+        groupIdentifier: "group.com.banffbound.app",
+        widgets: [
+          {
+            name: "NextStop",
+            displayName: "Next stop",
+            description: "Your next planned stop in Banff. Enable in My Trip.",
+            ios: { supportedFamilies: ["systemSmall", "systemMedium"] },
+          },
+        ],
+      },
+    ],
     [
       "expo-splash-screen",
       {
@@ -73,8 +90,10 @@ const config: ExpoConfig = {
     [
       "expo-location",
       {
-        locationWhenInUsePermission:
-          "Find places near you when you choose to share your location.",
+        locationAlwaysAndWhenInUsePermission: false,
+        locationAlwaysPermission: false,
+        motionUsagePermission: false,
+        locationWhenInUsePermission: "Find places near you when you choose to share your location.",
       },
     ],
     ["expo-notifications", { color: "#163b31" }],

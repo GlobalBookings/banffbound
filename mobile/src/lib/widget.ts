@@ -1,2 +1,2 @@
 import type { AppState } from './trip';
-export function refreshWidget(_s:AppState){}
+export function refreshWidget(_s: AppState) {}

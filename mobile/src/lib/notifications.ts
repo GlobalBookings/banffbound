@@ -35,7 +35,7 @@ export async function requestReminderPermission(): Promise<boolean> {
 }
 
 /** Reconcile after edits/removal and on app startup, once the user opted in. */
-export function syncBookingReminders(bookings: Booking[], enabled: boolean): Promise<{ scheduled: number; unsupported: boolean }> {
+export function syncBookingReminders(bookings: Booking[], enabled: boolean): Promise<{ scheduled: number; unsupported: boolean; denied?:boolean }> {
   return serial(async () => {
     if (Platform.OS === 'web') return { scheduled: 0, unsupported: true };
     const permission = enabled ? await Notifications.getPermissionsAsync() : null;
@@ -58,6 +58,6 @@ export function syncBookingReminders(bookings: Booking[], enabled: boolean): Pro
       try { await AsyncStorage.setItem(REMINDERS_KEY, JSON.stringify(next)); }
       catch (error) { await Notifications.cancelScheduledNotificationAsync(notificationId); throw error; }
     }
-    return { scheduled: Object.keys(next).length, unsupported: false };
+    return { scheduled: Object.keys(next).length, unsupported: false, denied:enabled && !permission?.granted };
   });
 }

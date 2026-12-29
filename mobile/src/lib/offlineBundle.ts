@@ -1,4 +1,5 @@
 import {dayCards} from './itinerary';
+import { sanitizeState,banffDate } from './trip';
 import { dataVersion, guides, places } from '../data/catalog.ts';
 import { exportTripPack, importTripPack, MAX_STATE_BYTES, utf8ByteLength, type AppState } from './trip.ts';
 
@@ -12,8 +13,8 @@ export function makeOfflineBundle(state: AppState, savedAt: string): string {
     savedAt,
     privateNotesIncluded: false,
     coverage: 'Day cards, original route diagrams, guides and place details. Street maps, linked menus and current conditions require a connection.',
-    days: dayCards(state,savedAt.slice(0,10)),
-    state: tripPack.state,
+    days: dayCards(state,banffDate(new Date(savedAt))),
+    state: {...tripPack.state,lake:sanitizeState(state).lake},
     places,
     guides,
   });
@@ -36,4 +37,17 @@ export function decodePickedTripPack(serialized: string, byteSize: number): AppS
   const state = importTripPack(serialized);
   if (!state) throw new Error('This is not a valid supported BanffBound trip file. Your current trip has not changed.');
   return state;
+}
+
+/** Accept only our own current, reproducible local snapshot. Never trust stored links or HTML. */
+export function readDaySnapshot(raw:string,savedAt:string){
+  if(!raw || raw.length>2000000 || !Number.isFinite(Date.parse(savedAt)))return null;
+  try{
+    const saved=JSON.parse(raw);
+    if(saved.savedAt!==savedAt || saved.dataVersion!==dataVersion || !saved.state)return null;
+    const state=sanitizeState(saved.state);
+    if(!verifyOfflineBundle(raw,makeOfflineBundle(state,savedAt)))return null;
+    // Refresh time-limited warnings even if the user opens an older snapshot.
+    return dayCards(state);
+  }catch{return null}
 }

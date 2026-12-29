@@ -1,6 +1,6 @@
 import { dayCards } from './itinerary';
 import { Platform, Share } from 'react-native';
-import { decodePickedTripPack, makeOfflineBundle, verifyOfflineBundle } from './offlineBundle.ts';
+import { decodePickedTripPack, makeOfflineBundle, verifyOfflineBundle, readDaySnapshot } from './offlineBundle.ts';
 import { requestVerifiedOfflineCache } from './offlineProtocol.ts';
 import { exportTripPack, MAX_STATE_BYTES, sanitizeState, tripToText, utf8ByteLength, type AppState } from './trip.ts';
 
@@ -82,6 +82,16 @@ async function persistOfflinePack(state: AppState): Promise<{ savedAt: string; m
 export function saveOfflinePack(state: AppState): Promise<{ savedAt: string; message: string }> {
   const snapshot = sanitizeState(state);
   return serialOffline(() => persistOfflinePack(snapshot));
+}
+
+export function loadDaySnapshot(savedAt:string) {
+  return serialOffline(async()=>{
+    if(Platform.OS==='web')return readDaySnapshot(window.localStorage.getItem(WEB_OFFLINE_PACK_KEY)||'',savedAt);
+    const {File,Paths}=await import('expo-file-system');
+    const file=new File(Paths.document,'banffbound','offline-pack.json');
+    if(!file.exists||file.size>2000000)return null;
+    return readDaySnapshot(await file.text(),savedAt);
+  });
 }
 
 /** Personal-state reset leaves the public web app cache intact; native personal export files are removed. */
