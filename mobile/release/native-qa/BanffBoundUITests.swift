@@ -112,6 +112,19 @@ final class BanffBoundUITests: XCTestCase {
         XCTAssertTrue(visible("Edit trip details").isHittable)
         capture("store-03-my-trip")
 
+        // Check the actual iPhone preference and update call without a Home Screen claim.
+        scrollTo("Enable next stop widget")
+        tap("Enable next stop widget")
+        let active = app.buttons.matching(NSPredicate(format: "label == %@", "Next stop widget on")).firstMatch
+        XCTAssertTrue(active.waitForExistence(timeout: 10) && active.isSelected)
+        let failed = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "Your widget could not refresh")).firstMatch
+        XCTAssertFalse(failed.waitForExistence(timeout: 3), "The iPhone widget timeline must update without reporting an error")
+        scrollTo("Next stop widget on")
+        tap("Next stop widget on")
+        let inactive = app.buttons.matching(NSPredicate(format: "label == %@", "Enable next stop widget")).firstMatch
+        XCTAssertTrue(inactive.waitForExistence(timeout: 10) && !inactive.isSelected)
+        print("Verified Next Stop opt-in, no refresh error, and return to off")
+
         tab("Essentials", heading: "The useful little things.")
         scrollTo("Park-pass planner")
         XCTAssertTrue(visible("Park-pass planner").isHittable)
@@ -485,9 +498,15 @@ final class BanffBoundUITests: XCTestCase {
         // action so a before/after discrepancy identifies the failing phase.
         field.typeText(query)
         observation["typedWithoutReturn"] = true
+        // The keyboard can publish the accessibility value after typeText returns.
+        // Observe the original entry, without injecting any more text or submitting it.
+        let fullValue = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == %@", query), object: field)
+        let textSettled = XCTWaiter.wait(for: [fullValue], timeout: 8)
+        observation["nativeValueSettled"] = textSettled == .completed
         let beforeValue = field.value as? String
         observation["beforeValue"] = beforeValue.map { $0 as Any } ?? NSNull()
         try record("before") // Retain evidence before an assertion can abort this test.
+        XCTAssertEqual(textSettled, .completed, "A single bulk entry must produce the complete native query")
         XCTAssertEqual(beforeValue, query, "The complete bulk query must be visible before any Search or blur action")
         let keyReadyForDismissal = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == true AND hittable == true"), object: searchKey)
         let searchReady = keyboard.exists && XCTWaiter.wait(for: [keyReadyForDismissal], timeout: 10) == .completed

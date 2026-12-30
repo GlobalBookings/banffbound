@@ -136,8 +136,8 @@ while IFS=$'\t' read -r label device; do
     -destination "platform=iOS Simulator,id=$device" \
     -derivedDataPath "$derived" -resultBundlePath "$result" \
     -parallel-testing-enabled NO -maximum-concurrent-test-simulator-destinations 1 \
-    -test-timeouts-enabled YES -default-test-execution-time-allowance 150 \
-    -maximum-test-execution-time-allowance 240 \
+    -test-timeouts-enabled YES -default-test-execution-time-allowance 360 \
+    -maximum-test-execution-time-allowance 420 \
     ARCHS=arm64 ONLY_ACTIVE_ARCH=YES \
     CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO; then
     printf '0\n' > "$QA_ROOT/test-$label.exit"

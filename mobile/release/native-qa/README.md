@@ -77,6 +77,14 @@ only when the actual visible heading was observed and its exact label matches
 the map or that commerce section. Failed runs retain the actual bounded partial
 stages without completing or correcting their values or claiming success.
 
+On the 1.3 candidate the first test also toggles Next Stop on and off in My Trip
+and checks for an app-reported refresh failure. Home Screen presentation still
+needs device verification. Each text query is entered in one native action. A
+bounded wait allows the accessibility value to settle before recording it and
+pressing Search. The test never retypes a query. Each flow allows six minutes
+for simulator interruptions, with a seven-minute upper limit and a one-hour
+job limit. The same nine journeys and evidence requirements apply.
+
 Missing evidence fails the job. It records alpha/transparency compatibility separately.
 The existing 48 MiB total evidence limit remains unchanged. Only the small
 evidence folder is uploaded for **one day**; applications, Pods,
