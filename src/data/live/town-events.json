@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2026-12-30T20:35:06.801Z",
+  "retrievedAt": "2026-12-31T02:14:15.040Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2026-12-30T20:35:06.791Z",
-      "sourceUpdatedAt": "2026-12-30T20:35:06.000Z",
-      "sourceUpdatedAtText": "Wed, 30 Dec 2026 13:35:06 -0700",
+      "retrievedAt": "2026-12-31T02:14:15.039Z",
+      "sourceUpdatedAt": "2026-12-31T02:14:14.000Z",
+      "sourceUpdatedAtText": "Wed, 30 Dec 2026 19:14:14 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -40,9 +40,9 @@
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2026-12-30T20:35:06.799Z",
-      "sourceUpdatedAt": "2026-12-30T20:35:06.000Z",
-      "sourceUpdatedAtText": "Wed, 30 Dec 2026 13:35:06 -0700",
+      "retrievedAt": "2026-12-31T02:14:15.031Z",
+      "sourceUpdatedAt": "2026-12-31T02:14:14.000Z",
+      "sourceUpdatedAtText": "Wed, 30 Dec 2026 19:14:14 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -51,7 +51,7 @@
           "title": "Town of Banff urges safety and fun for NYE",
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1948",
           "description": "Bid farewell to 2026 at the family-friendly activities and concert in Central Park, and avoid dangerous and illegal activity, such as using fireworks or drones, public consumption of alcohol or cannabis, and stay off the frozen river.",
-          "publishedAt": "2026-12-30T20:05:46.000Z"
+          "publishedAt": "2026-12-31T00:30:00.000Z"
         },
         {
           "title": "Mountain Madness Relay Race — Jan. 22",
