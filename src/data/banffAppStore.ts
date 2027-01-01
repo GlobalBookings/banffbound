@@ -3,13 +3,16 @@ export const banffAppStoreApps = {
   'banff-audio-walk': { id: '6831413559', name: 'Banff Audio Walk' },
 } as const;
 
-// Public acquisition tokens generated in App Store Connect for the Spires Digital team.
+// Public developer provider token and placement labels for App Store Connect acquisition reports.
 const providerToken = '129009564';
 const mediaType = '8';
 const campaigns = {
   'banffbound': {
     home: 'banffbound-home',
     'apps-guide': 'banffbound-apps-guide',
+    'guide-banner': 'banffbound-guide-banner',
+    'planning-banner': 'banffbound-planning-banner',
+    'site-qr': 'banffbound-site-qr',
   },
   'banff-audio-walk': {
     home: 'banffbound-audio-home',

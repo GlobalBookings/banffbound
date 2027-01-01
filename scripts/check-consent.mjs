@@ -53,6 +53,14 @@ appHarness.fire('document', 'auxclick', {target: appLink, button: 1});
 assert.equal(appEvents(appHarness).length, 3);
 appHarness.linkClick(audioGuideUrl.replace('banffbound-audio-apps-guide', 'arbitrary'));
 assert.equal(appEvents(appHarness).at(-1)[2].app_store_campaign, undefined);
+for (const campaign of ['banffbound-guide-banner', 'banffbound-planning-banner', 'banffbound-site-qr']) {
+  const href = appHomeUrl.replace('banffbound-home', campaign);
+  const denied = consentHarness({initTracking:true});
+  denied.linkClick(href);
+  assert.equal(appEvents(denied).length, 0);
+  appHarness.linkClick(href);
+  assert.equal(appEvents(appHarness).at(-1)[2].app_store_campaign, campaign);
+}
 assert.ok(!appHarness.commands.some(command => command[1] === 'affiliate_click' || command[1] === 'conversion'));
 
 const paid=consentHarness({stored:validConsent({advertising:true,analytics:true}),paidLanding:true});assert.equal(paid.providerScripts.some(s=>s.src.includes('googletagmanager')),true);assert.equal(paid.providerScripts.some(s=>s.src.includes('googlesyndication')),false,'Paid booking pages keep display ads off while preserving chosen conversion measurement.');
