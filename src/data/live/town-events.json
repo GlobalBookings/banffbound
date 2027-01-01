@@ -1,29 +1,18 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2027-01-01T01:14:01.436Z",
+  "retrievedAt": "2027-01-01T09:24:26.773Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2027-01-01T01:14:01.419Z",
-      "sourceUpdatedAt": "2027-01-01T01:14:01.000Z",
-      "sourceUpdatedAtText": "Thu, 31 Dec 2026 18:14:01 -0700",
+      "retrievedAt": "2027-01-01T09:24:26.771Z",
+      "sourceUpdatedAt": "2027-01-01T09:24:26.000Z",
+      "sourceUpdatedAtText": "Fri, 01 Jan 2027 02:24:26 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
       "items": [
-        {
-          "title": "New Years Eve in Banff",
-          "link": "https://banff.ca/Calendar.aspx?EID=35586",
-          "description": "Bundle up and join us for a free family-friendly New Year’s Eve gathering on Thursday, December 31, in beautiful Banff National Park.",
-          "publishedAt": "2026-12-17T23:15:28.000Z",
-          "startDate": "2026-12-31",
-          "endDate": "2026-12-31",
-          "dates": "December 31, 2026",
-          "times": "04:00 PM - 09:00 PM",
-          "location": "Banff, AB T1L 1A1"
-        },
         {
           "title": "Live from the Rockies: Joyce Yu, piano - with the Peak + Prairies Ensemble",
           "link": "https://banff.ca/Calendar.aspx?EID=35559",
@@ -45,15 +34,26 @@
           "dates": "January 14, 2027",
           "times": "07:00 PM - 11:59 PM",
           "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "Slow Reactors: Reid Anderson Trio",
+          "link": "https://banff.ca/Calendar.aspx?EID=35426",
+          "description": "The Bad Plus, \"the iconoclastic jazz group known for its genre-eschewing approach\" (Billboard) have been one of jazz’s most endearing and enduring stories. Founding member, bassist Reid Anderson has been there since the beginning—16 albums and 26 years of touring and acclaim. In 2003, The Bad Plus e",
+          "publishedAt": "2026-10-23T22:29:36.000Z",
+          "startDate": "2027-01-15",
+          "endDate": "2027-01-15",
+          "dates": "January 15, 2027",
+          "times": "07:30 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
         }
       ]
     },
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2027-01-01T01:14:01.435Z",
-      "sourceUpdatedAt": "2027-01-01T01:14:01.000Z",
-      "sourceUpdatedAtText": "Thu, 31 Dec 2026 18:14:01 -0700",
+      "retrievedAt": "2027-01-01T09:24:26.761Z",
+      "sourceUpdatedAt": "2027-01-01T09:24:26.000Z",
+      "sourceUpdatedAtText": "Fri, 01 Jan 2027 02:24:26 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
