@@ -4,6 +4,7 @@ import BookingHeader from '../components/BookingHeader.astro';
 import BookingFooter from '../components/BookingFooter.astro';
 import Footer from '../components/Footer.astro';
 import ExploreMoreBar from '../components/ExploreMoreBar.astro';
+import BanffAppDownloadBanner from '../components/BanffAppDownloadBanner.astro';
 import '../styles/global.css';
 
 interface Props {
@@ -22,6 +23,10 @@ const canonical = new URL(canonicalUrl || Astro.url.pathname, Astro.site || 'htt
 canonical.search = '';
 canonical.hash = '';
 const socialImage = new URL(image, Astro.site || 'https://banffbound.com').href;
+const appBannerPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const smartAppId = appBannerPath === '/banff-audio-walk' ? '6831413559' : '6829106184';
+const appBannerSource = appBannerPath.startsWith('/blog/') ? 'guide-banner'
+  : /^\/(trip-builder|trip-cost|packing-list|parking|shuttle-reservations|calgary-to-banff|car-free-banff|monthly-weather|park-pass|tools|lakes|things-to-do|what-to-do-today)(\/|$)/.test(appBannerPath) ? 'planning-banner' : undefined;
 ---
 
 <!DOCTYPE html>
@@ -31,6 +36,7 @@ const socialImage = new URL(image, Astro.site || 'https://banffbound.com').href;
     <meta name="google-site-verification" content="3hFnttFwDgl3EBATUfxs-nE0IrtdyopWJ1xlgEQPUo8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
+    {!focusedLanding && !noindex && <meta name="apple-itunes-app" content={`app-id=${smartAppId}`} />}
     {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonical.href} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -98,6 +104,7 @@ const socialImage = new URL(image, Astro.site || 'https://banffbound.com').href;
     <a href="#main-content" class="skip-link">Skip to main content</a>
     {focusedLanding ? <BookingHeader /> : <Header />}
     <main data-pagefind-body id="main-content" role="main" tabindex="-1" style={`margin-top: ${focusedLanding ? 68 : 100}px;`}>
+      {!focusedLanding && !noindex && appBannerSource && <BanffAppDownloadBanner source={appBannerSource} />}
       <slot />
     </main>
     {focusedLanding ? <BookingFooter /> : <Footer />}

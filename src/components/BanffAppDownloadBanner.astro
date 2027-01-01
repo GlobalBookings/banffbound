@@ -1,0 +1,73 @@
+---
+import { banffAppStoreLink } from '../data/banffAppStore';
+
+interface Props { source: 'guide-banner' | 'planning-banner' }
+const { source } = Astro.props;
+---
+
+<aside class="app-download" data-app-download-banner aria-label="Free BanffBound app" data-pagefind-ignore>
+  <div class="app-download-inner">
+    <img class="app-icon" src="/images/mobile-apps/banffbound.jpg" alt="" width="64" height="64" decoding="async" />
+    <div class="app-copy">
+      <p class="app-eyebrow">Free BanffBound app</p>
+      <strong>Your Banff trip, in your pocket.</strong>
+      <p>Find places, build your days and keep your itinerary with you. No account needed.</p>
+    </div>
+    <div class="app-action">
+      <a class="app-download-link" href={banffAppStoreLink('banffbound', source)} aria-label="Download BanffBound free on the App Store">Download free <span aria-hidden="true">↗</span></a>
+      <span>For iPhone &amp; iPad</span>
+    </div>
+    <div class="app-qr">
+      <img src="/images/mobile-apps/banffbound-download-qr.svg" alt="QR code to download BanffBound on the App Store" width="96" height="96" loading="lazy" />
+      <span>Scan with your iPhone</span>
+    </div>
+    <button type="button" class="app-dismiss" aria-label="Dismiss app download banner" data-dismiss-app-banner><span aria-hidden="true">×</span></button>
+  </div>
+</aside>
+
+<script>
+  function initAppDownloadBanner() {
+    const banner = document.querySelector<HTMLElement>('[data-app-download-banner]');
+    if (!banner || banner.dataset.ready) return;
+    banner.dataset.ready = 'true';
+    try { if (sessionStorage.getItem('bb-app-banner-dismissed') === '1') banner.hidden = true; } catch { /* Dismissal still works for this page. */ }
+    banner.querySelector<HTMLButtonElement>('[data-dismiss-app-banner]')?.addEventListener('click', () => {
+      banner.hidden = true;
+      try { sessionStorage.setItem('bb-app-banner-dismissed', '1'); } catch { /* No persistence required. */ }
+    });
+  }
+  initAppDownloadBanner();
+  document.addEventListener('astro:page-load', initAppDownloadBanner);
+</script>
+
+<style>
+  .app-download { margin:0; padding:.85rem max(1rem,calc((100vw - 1200px)/2)); background:#edf2e9; border-bottom:1px solid #d6e0d1; }
+  .app-download[hidden] { display:none; }
+  .app-download-inner { position:relative; display:flex; align-items:center; gap:1rem; padding-right:2rem; max-width:1200px; margin:auto; }
+  .app-icon { flex:none; border-radius:15px; box-shadow:0 2px 8px #163b311a; }
+  .app-copy { flex:1; min-width:0; }
+  .app-eyebrow { margin:0 0 .12rem; font-size:.7rem; line-height:1.3; font-weight:700; text-transform:uppercase; letter-spacing:.09em; color:#42644d; }
+  .app-copy strong { display:block; color:#163b31; font-size:clamp(1.05rem,2vw,1.3rem); line-height:1.25; }
+  .app-copy p:last-child { margin:.25rem 0 0; font-size:.9rem; line-height:1.4; max-width:61ch; color:#405849; }
+  .app-action { flex:none; text-align:center; }
+  .app-download-link { display:inline-flex; align-items:center; justify-content:center; gap:.6rem; min-height:44px; padding:.6rem 1.1rem; border-radius:8px; background:#ad4310; color:white; font-weight:700; font-size:.95rem; text-decoration:none; white-space:nowrap; }
+  .app-download-link:hover { background:#88320b; color:white; }
+  .app-action>span { display:block; font-size:.73rem; color:#48604f; margin-top:.2rem; }
+  .app-qr { display:grid; justify-items:center; gap:.15rem; margin-left:.5rem; }
+  .app-qr img { display:block; background:white; border-radius:5px; }
+  .app-qr span { font-size:.65rem; color:#48604f; white-space:nowrap; }
+  .app-dismiss { position:absolute; right:-.65rem; top:-.65rem; display:grid; place-items:center; width:44px; height:44px; border:0; border-radius:50%; background:transparent; color:#42644d; font-size:1.65rem; cursor:pointer; }
+  .app-dismiss:hover { background:#dbe5d6; }
+  .app-download a:focus-visible,.app-dismiss:focus-visible { outline:3px solid #163b31; outline-offset:3px; }
+  @media (max-width:900px) { .app-qr { display:none; } }
+  @media (max-width:600px) {
+    .app-download { padding:.85rem 1rem; }
+    .app-download-inner { display:grid; grid-template-columns:48px minmax(0,1fr); gap:.55rem .7rem; padding-right:1.6rem; }
+    .app-icon { width:48px; height:48px; border-radius:11px; }
+    .app-copy p:last-child { font-size:.8rem; }
+    .app-action { grid-column:2; display:flex; align-items:center; gap:.65rem; text-align:left; flex-wrap:wrap; }
+    .app-download-link { padding:.5rem .85rem; font-size:.88rem; }
+    .app-action>span { font-size:.7rem; margin:0; }
+    .app-dismiss { right:-.8rem; top:-.7rem; }
+  }
+</style>
