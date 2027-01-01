@@ -1,36 +1,191 @@
 {
   "provider": "Environment and Climate Change Canada",
   "licenceUrl": "https://eccc-msc.github.io/open-data/licence/readme_en/",
-  "updatedAt": "2027-01-01T09:24:36.396Z",
+  "updatedAt": "2027-01-01T17:57:49.223Z",
   "banff": {
     "sourceUrl": "https://weather.gc.ca/en/location/index.html?coords=51.18,-115.57",
     "current": {
-      "temp": null,
-      "condition": "Unavailable",
+      "temp": -11.4,
+      "condition": "Not observed",
       "icon": "🌡️",
-      "humidity": null,
-      "wind": "",
-      "observedAt": null,
-      "station": null
+      "humidity": 84,
+      "wind": "SW 7 km/h",
+      "observedAt": "2027-01-01T17:00:00.000Z",
+      "station": "Banff"
     },
-    "forecastIssuedAt": null,
-    "forecast": [],
-    "error": "Official weather data could not be verified. Open the source report."
+    "forecastIssuedAt": "2027-01-01T17:00:00.000Z",
+    "forecast": [
+      {
+        "day": "Friday",
+        "high": -3,
+        "low": null,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Friday night",
+        "high": null,
+        "low": -13,
+        "condition": "A few clouds"
+      },
+      {
+        "day": "Saturday",
+        "high": -6,
+        "low": null,
+        "condition": "Periods of light snow"
+      },
+      {
+        "day": "Saturday night",
+        "high": null,
+        "low": -11,
+        "condition": "Clear"
+      },
+      {
+        "day": "Sunday",
+        "high": -6,
+        "low": null,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Sunday night",
+        "high": null,
+        "low": -10,
+        "condition": "Periods of snow"
+      },
+      {
+        "day": "Monday",
+        "high": -5,
+        "low": null,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Monday night",
+        "high": null,
+        "low": -10,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Tuesday",
+        "high": -3,
+        "low": null,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Tuesday night",
+        "high": null,
+        "low": -13,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Wednesday",
+        "high": -3,
+        "low": null,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Wednesday night",
+        "high": null,
+        "low": -12,
+        "condition": "Cloudy periods"
+      },
+      {
+        "day": "Thursday",
+        "high": -3,
+        "low": null,
+        "condition": "Chance of flurries"
+      }
+    ]
   },
   "lakeLouise": {
     "sourceUrl": "https://weather.gc.ca/en/location/index.html?coords=51.425,-116.181",
     "current": {
-      "temp": null,
-      "condition": "Unavailable",
+      "temp": -9.1,
+      "condition": "Not observed",
       "icon": "🌡️",
-      "humidity": null,
-      "wind": "",
-      "observedAt": null,
-      "station": null
+      "humidity": 90,
+      "wind": "ENE 6 km/h",
+      "observedAt": "2027-01-01T17:00:00.000Z",
+      "station": "Yoho National Park"
     },
-    "forecastIssuedAt": null,
-    "forecast": [],
-    "error": "Official weather data could not be verified. Open the source report."
-  },
-  "error": "Official weather data unavailable"
+    "forecastIssuedAt": "2027-01-01T17:00:00.000Z",
+    "forecast": [
+      {
+        "day": "Today (Fri, 1 Jan)",
+        "high": -3,
+        "low": null,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Tonight (Fri, 1 Jan)",
+        "high": null,
+        "low": -13,
+        "condition": "A few clouds"
+      },
+      {
+        "day": "Sat, 2 Jan",
+        "high": -6,
+        "low": null,
+        "condition": "Periods of light snow"
+      },
+      {
+        "day": "Night (Sat, 2 Jan)",
+        "high": null,
+        "low": -11,
+        "condition": "Clear"
+      },
+      {
+        "day": "Sun, 3 Jan",
+        "high": -6,
+        "low": null,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Night (Sun, 3 Jan)",
+        "high": null,
+        "low": -10,
+        "condition": "Periods of snow"
+      },
+      {
+        "day": "Mon, 4 Jan",
+        "high": -5,
+        "low": null,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Night (Mon, 4 Jan)",
+        "high": null,
+        "low": -10,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Tue, 5 Jan",
+        "high": -3,
+        "low": null,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Night (Tue, 5 Jan)",
+        "high": null,
+        "low": -13,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Wed, 6 Jan",
+        "high": -3,
+        "low": null,
+        "condition": "Chance of flurries"
+      },
+      {
+        "day": "Night (Wed, 6 Jan)",
+        "high": null,
+        "low": -12,
+        "condition": "Cloudy periods"
+      },
+      {
+        "day": "Thu, 7 Jan",
+        "high": -3,
+        "low": null,
+        "condition": "Chance of flurries"
+      }
+    ]
+  }
 }
