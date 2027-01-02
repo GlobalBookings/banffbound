@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:10:10.020Z",
+  "updatedAt": "2027-01-02T19:15:01.156Z",
   "fireDanger": "low",
   "summary": {
     "total": 58,
@@ -17,7 +17,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Icy sections",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Marsh Winter Loop",
@@ -25,7 +25,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Icy sections",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Spray Winter Connector",
@@ -33,7 +33,7 @@
           "status": "closed",
           "condition": "Partially Closed",
           "comment": "Check the important bulletins for more information; Compact snow; Slippery sections; Cleats recommended",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Stewart Canyon Winter Trail",
@@ -41,7 +41,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Cleats recommended",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Johnston Canyon Winter Trail",
@@ -49,7 +49,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Cleats recommended; Stay on designated trails and viewpoints",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Sulphur Mountain Winter Trail",
@@ -57,7 +57,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Sturdy hiking boots and hiking poles recommended; Cleats recommended; Stay on trail",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Sundance Canyon Winter Trail",
@@ -65,7 +65,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Icy sections; Cleats recommended",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Tunnel Mountain Summit Winter Trail",
@@ -73,7 +73,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Icy sections; Cleats recommended",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         }
       ]
     },
@@ -86,7 +86,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Icy sections; Cleats recommended",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Surprise Corner to Hoodoos Winter Trail",
@@ -94,7 +94,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Icy sections; Cleats recommended",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Upper Stoney Winter Loop",
@@ -102,7 +102,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Cleats recommended",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Sulphur Mountain Westside Winter Trail",
@@ -110,7 +110,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Sections of deep snow; Snowshoes recommended; Sturdy hiking boots and hiking poles recommended",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Ink Pots Winter Trail",
@@ -118,7 +118,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Compact snow; Icy sections; Cleats recommended",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         }
       ]
     },
@@ -131,7 +131,7 @@
           "status": "open",
           "condition": "Good.",
           "comment": "Double trackset and skate-skiing lane; No dogs allowed; Check the important bulletins for more information",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Spray River Winter: East Trail",
@@ -139,7 +139,7 @@
           "status": "caution",
           "condition": "Not recommended.",
           "comment": "Snowmobile packed; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Partially closed; No dogs allowed; Check the important bulletins for more information",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Sundance Winter Trail",
@@ -147,7 +147,7 @@
           "status": "open",
           "condition": "Fair.",
           "comment": "Double trackset and skate-skiing lane; Dogs on leash permitted",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Tunnel Mountain Winter Trails",
@@ -155,7 +155,7 @@
           "status": "open",
           "condition": "Fair.",
           "comment": "Thin snow cover; Trail groomed; Tracksetting has not yet begun; No dogs allowed; Check the important bulletins for more information",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Healy Creek Winter Trail",
@@ -163,7 +163,7 @@
           "status": "open",
           "condition": "Poor.",
           "comment": "Single trackset; Flat packed; Dogs on leash permitted; Biking excluding e-bikes is allowed",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Cascade Valley Winter Trail: Lake Minnewanka parking lot to Upper Bankhead",
@@ -171,7 +171,7 @@
           "status": "open",
           "condition": "Good.",
           "comment": "Double trackset and skate-skiing lane; No dogs allowed; Check the important bulletins for more information",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Cascade Valley Winter Trail: Lake Minnewanka parking lot to Cascade River bridge",
@@ -179,7 +179,7 @@
           "status": "open",
           "condition": "Good.",
           "comment": "Double trackset and skate-skiing lane; No dogs allowed; Check the important bulletins for more information",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Cascade Valley Winter Trail: Cascade River bridge to Stoney Creek",
@@ -187,7 +187,7 @@
           "status": "open",
           "condition": "Good.",
           "comment": "Single trackset; Flat packed; No dogs allowed; Check the important bulletins for more information",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Goat Creek Winter Trail",
@@ -195,7 +195,7 @@
           "status": "open",
           "condition": "Good.",
           "comment": "Single trackset; Flat packed; No dogs allowed; Biking excluding e-bikes is allowed; Check the important bulletins for more information",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Brewster Creek Winter Trail",
@@ -203,7 +203,7 @@
           "status": "open",
           "condition": "Not Maintained",
           "comment": "Not yet maintained; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Dogs on leash permitted",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         }
       ]
     },
@@ -216,7 +216,7 @@
           "status": "open",
           "condition": "Thin snow cover.",
           "comment": "Trail groomed; Biking excluding e-bikes is allowed; Studded tires recommended; Dogs on leash permitted; Check the important bulletins for more information",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Spray River East Winter Trail",
@@ -224,7 +224,7 @@
           "status": "open",
           "condition": "Fair.",
           "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Snowmobile packed; Partially closed; Check the important bulletins for more information; Biking excluding e-b",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Sundance Winter Trail",
@@ -232,7 +232,7 @@
           "status": "open",
           "condition": "Packed.",
           "comment": "Snowmobile packed; Biking including pedal-assist e-bikes is allowed; Studded tires recommended; Dogs on leash permitted",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Banff Avenue Winter Trail",
@@ -240,7 +240,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Biking including pedal-assist e-bikes is allowed; Studded tires recommended; Dogs on leash permitted",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Tunnel Bench Winter Loop",
@@ -248,7 +248,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Biking including pedal-assist e-bikes is allowed; Studded tires recommended; Dogs on leash permitted",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         },
         {
           "name": "Lake Minnewanka Winter Trail",
@@ -256,7 +256,7 @@
           "status": "caution",
           "condition": "Snow covered.",
           "comment": "Biking excluding e-bikes is allowed; Studded tires recommended; Dogs on leash permitted",
-          "lastUpdated": "2027-01-01"
+          "lastUpdated": "2027-01-02"
         }
       ]
     },
@@ -391,7 +391,7 @@
           "status": "open",
           "condition": "Good.",
           "comment": "Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; Double trackset and skate-skiing lane; No dogs allow",
-          "lastUpdated": "2026-12-25"
+          "lastUpdated": "2026-12-31"
         },
         {
           "name": "Lower Tramline",
@@ -406,8 +406,8 @@
           "difficulty": "Moderate",
           "status": "open",
           "condition": "Good.",
-          "comment": "Single trackset; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
-          "lastUpdated": "2026-12-30"
+          "comment": "CAUTION! - The Tramline section \"3A\" (trail between the Lower Tramline and the Bow River bridge on Lake Louise Drive) is steep, narrow, has sharp turns and is not trackset; The Lower Tramline \"3B\" is ",
+          "lastUpdated": "2026-12-31"
         },
         {
           "name": "Lake Louise Loop",
@@ -431,7 +431,7 @@
           "status": "open",
           "condition": "Good.",
           "comment": "Double trackset and skate-skiing lane; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
-          "lastUpdated": "2026-12-25"
+          "lastUpdated": "2026-12-31"
         },
         {
           "name": "Peyto Trail",
@@ -471,7 +471,7 @@
           "status": "open",
           "condition": "Fair.",
           "comment": "Single trackset; Dogs on leash permitted",
-          "lastUpdated": "2026-12-26"
+          "lastUpdated": "2027-01-01"
         },
         {
           "name": "Drummond",
@@ -479,7 +479,7 @@
           "status": "open",
           "condition": "Fair.",
           "comment": "Single trackset; Dogs on leash permitted",
-          "lastUpdated": "2026-12-26"
+          "lastUpdated": "2027-01-01"
         },
         {
           "name": "Hector",
@@ -487,7 +487,7 @@
           "status": "open",
           "condition": "Fair.",
           "comment": "Single trackset; Dogs on leash permitted",
-          "lastUpdated": "2026-12-26"
+          "lastUpdated": "2027-01-01"
         },
         {
           "name": "Merlin",
@@ -495,7 +495,7 @@
           "status": "open",
           "condition": "Fair.",
           "comment": "Single trackset; Dogs on leash permitted",
-          "lastUpdated": "2026-12-26"
+          "lastUpdated": "2027-01-01"
         }
       ]
     },
@@ -520,7 +520,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Icy sections",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -529,7 +529,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Icy sections",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -538,7 +538,7 @@
       "status": "closed",
       "condition": "Partially Closed",
       "comment": "Check the important bulletins for more information; Compact snow; Slippery sections; Cleats recommended",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -547,7 +547,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Cleats recommended",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -556,7 +556,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Cleats recommended; Stay on designated trails and viewpoints",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -565,7 +565,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Sturdy hiking boots and hiking poles recommended; Cleats recommended; Stay on trail",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -574,7 +574,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Icy sections; Cleats recommended",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -583,7 +583,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Icy sections; Cleats recommended",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Winter Walking Trails"
     },
     {
@@ -592,7 +592,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Icy sections; Cleats recommended",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Snowshoeing Trails"
     },
     {
@@ -601,7 +601,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Icy sections; Cleats recommended",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Snowshoeing Trails"
     },
     {
@@ -610,7 +610,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Cleats recommended",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Snowshoeing Trails"
     },
     {
@@ -619,7 +619,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Sections of deep snow; Snowshoes recommended; Sturdy hiking boots and hiking poles recommended",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Snowshoeing Trails"
     },
     {
@@ -628,7 +628,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Compact snow; Icy sections; Cleats recommended",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Snowshoeing Trails"
     },
     {
@@ -637,7 +637,7 @@
       "status": "open",
       "condition": "Good.",
       "comment": "Double trackset and skate-skiing lane; No dogs allowed; Check the important bulletins for more information",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -646,7 +646,7 @@
       "status": "caution",
       "condition": "Not recommended.",
       "comment": "Snowmobile packed; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Partially closed; No dogs allowed; Check the important bulletins for more information",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -655,7 +655,7 @@
       "status": "open",
       "condition": "Fair.",
       "comment": "Double trackset and skate-skiing lane; Dogs on leash permitted",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -664,7 +664,7 @@
       "status": "open",
       "condition": "Fair.",
       "comment": "Thin snow cover; Trail groomed; Tracksetting has not yet begun; No dogs allowed; Check the important bulletins for more information",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -673,7 +673,7 @@
       "status": "open",
       "condition": "Poor.",
       "comment": "Single trackset; Flat packed; Dogs on leash permitted; Biking excluding e-bikes is allowed",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -682,7 +682,7 @@
       "status": "open",
       "condition": "Good.",
       "comment": "Double trackset and skate-skiing lane; No dogs allowed; Check the important bulletins for more information",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -691,7 +691,7 @@
       "status": "open",
       "condition": "Good.",
       "comment": "Double trackset and skate-skiing lane; No dogs allowed; Check the important bulletins for more information",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -700,7 +700,7 @@
       "status": "open",
       "condition": "Good.",
       "comment": "Single trackset; Flat packed; No dogs allowed; Check the important bulletins for more information",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -709,7 +709,7 @@
       "status": "open",
       "condition": "Good.",
       "comment": "Single trackset; Flat packed; No dogs allowed; Biking excluding e-bikes is allowed; Check the important bulletins for more information",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -718,7 +718,7 @@
       "status": "open",
       "condition": "Not Maintained",
       "comment": "Not yet maintained; Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Dogs on leash permitted",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Cross-Country Ski Trails"
     },
     {
@@ -727,7 +727,7 @@
       "status": "open",
       "condition": "Thin snow cover.",
       "comment": "Trail groomed; Biking excluding e-bikes is allowed; Studded tires recommended; Dogs on leash permitted; Check the important bulletins for more information",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Fat Biking Trails"
     },
     {
@@ -736,7 +736,7 @@
       "status": "open",
       "condition": "Fair.",
       "comment": "Thin snow cover over uneven surface. More snow is needed to cover rocks, roots and creeks; Snowmobile packed; Partially closed; Check the important bulletins for more information; Biking excluding e-b",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Fat Biking Trails"
     },
     {
@@ -745,7 +745,7 @@
       "status": "open",
       "condition": "Packed.",
       "comment": "Snowmobile packed; Biking including pedal-assist e-bikes is allowed; Studded tires recommended; Dogs on leash permitted",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Fat Biking Trails"
     },
     {
@@ -754,7 +754,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Biking including pedal-assist e-bikes is allowed; Studded tires recommended; Dogs on leash permitted",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Fat Biking Trails"
     },
     {
@@ -763,7 +763,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Biking including pedal-assist e-bikes is allowed; Studded tires recommended; Dogs on leash permitted",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Fat Biking Trails"
     },
     {
@@ -772,7 +772,7 @@
       "status": "caution",
       "condition": "Snow covered.",
       "comment": "Biking excluding e-bikes is allowed; Studded tires recommended; Dogs on leash permitted",
-      "lastUpdated": "2027-01-01",
+      "lastUpdated": "2027-01-02",
       "area": "Banff Area Fat Biking Trails"
     },
     {
@@ -907,7 +907,7 @@
       "status": "open",
       "condition": "Good.",
       "comment": "Avalanche hazard: Beyond the viewpoint, the road crosses large avalanche paths. Travel beyond this point requires avalanche training and equipment; Double trackset and skate-skiing lane; No dogs allow",
-      "lastUpdated": "2026-12-25",
+      "lastUpdated": "2026-12-31",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
@@ -924,8 +924,8 @@
       "difficulty": "Moderate",
       "status": "open",
       "condition": "Good.",
-      "comment": "Single trackset; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
-      "lastUpdated": "2026-12-30",
+      "comment": "CAUTION! - The Tramline section \"3A\" (trail between the Lower Tramline and the Bow River bridge on Lake Louise Drive) is steep, narrow, has sharp turns and is not trackset; The Lower Tramline \"3B\" is ",
+      "lastUpdated": "2026-12-31",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
@@ -952,7 +952,7 @@
       "status": "open",
       "condition": "Good.",
       "comment": "Double trackset and skate-skiing lane; No dogs allowed; Please avoid walking, cycling or snowshoeing on set ski tracks",
-      "lastUpdated": "2026-12-25",
+      "lastUpdated": "2026-12-31",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
@@ -997,7 +997,7 @@
       "status": "open",
       "condition": "Fair.",
       "comment": "Single trackset; Dogs on leash permitted",
-      "lastUpdated": "2026-12-26",
+      "lastUpdated": "2027-01-01",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
@@ -1006,7 +1006,7 @@
       "status": "open",
       "condition": "Fair.",
       "comment": "Single trackset; Dogs on leash permitted",
-      "lastUpdated": "2026-12-26",
+      "lastUpdated": "2027-01-01",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
@@ -1015,7 +1015,7 @@
       "status": "open",
       "condition": "Fair.",
       "comment": "Single trackset; Dogs on leash permitted",
-      "lastUpdated": "2026-12-26",
+      "lastUpdated": "2027-01-01",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
@@ -1024,7 +1024,7 @@
       "status": "open",
       "condition": "Fair.",
       "comment": "Single trackset; Dogs on leash permitted",
-      "lastUpdated": "2026-12-26",
+      "lastUpdated": "2027-01-01",
       "area": "Lake Louise Area Cross-Country Ski Trails"
     },
     {
