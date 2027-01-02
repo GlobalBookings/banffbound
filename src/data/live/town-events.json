@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "Town of Banff RSS",
-  "retrievedAt": "2027-01-02T05:08:37.217Z",
+  "retrievedAt": "2027-01-02T13:10:09.641Z",
   "feeds": {
     "events": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=58&CID=Events-25",
       "pageUrl": "https://banff.ca/Calendar.aspx",
-      "retrievedAt": "2027-01-02T05:08:37.214Z",
-      "sourceUpdatedAt": "2027-01-02T05:08:36.000Z",
-      "sourceUpdatedAtText": "Fri, 01 Jan 2027 22:08:36 -0700",
+      "retrievedAt": "2027-01-02T13:10:09.639Z",
+      "sourceUpdatedAt": "2027-01-02T13:10:09.000Z",
+      "sourceUpdatedAtText": "Sat, 02 Jan 2027 06:10:09 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -45,15 +45,26 @@
           "dates": "January 15, 2027",
           "times": "07:30 PM - 11:59 PM",
           "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
+        },
+        {
+          "title": "Beauty and the Beast: My Life",
+          "link": "https://banff.ca/Calendar.aspx?EID=35427",
+          "description": "Vancouver-based artist Niall McNeil is an actor, writer, lyricist, poet, filmmaker, and painter who also happens to have Down syndrome. As the co-creator of acclaimed productions including Peter Panties and Sir Arthur's Knight (both developed here at Banff Centre), Niall returns to Banff with a new ",
+          "publishedAt": "2026-10-23T22:32:54.000Z",
+          "startDate": "2027-01-16",
+          "endDate": "2027-01-16",
+          "dates": "January 16, 2027",
+          "times": "08:00 PM - 11:59 PM",
+          "location": "107 Tunnel Mountain DriveBanff, AB T1L 1H5"
         }
       ]
     },
     "news": {
       "sourceUrl": "https://www.banff.ca/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
       "pageUrl": "https://banff.ca/CivicAlerts.aspx",
-      "retrievedAt": "2027-01-02T05:08:36.888Z",
-      "sourceUpdatedAt": "2027-01-02T05:05:05.000Z",
-      "sourceUpdatedAtText": "Fri, 01 Jan 2027 22:05:05 -0700",
+      "retrievedAt": "2027-01-02T13:10:09.629Z",
+      "sourceUpdatedAt": "2027-01-02T13:10:09.000Z",
+      "sourceUpdatedAtText": "Sat, 02 Jan 2027 06:10:09 -0700",
       "sourceTimeIssue": null,
       "status": "available",
       "rejectedCount": 0,
@@ -81,12 +92,6 @@
           "link": "https://banff.ca/CivicAlerts.aspx?aid=1945",
           "description": "The Town of Banff is inviting people who live or work in Banff to share when tourism and crowding feel out of balance, and what they'd like to experience instead, through a new project called Banff Balanced.",
           "publishedAt": "2026-12-18T16:59:00.000Z"
-        },
-        {
-          "title": "New Years Eve in Banff",
-          "link": "https://banff.ca/CivicAlerts.aspx?aid=1944",
-          "description": "Bundle up and join us for a free family-friendly New Year’s Eve gathering on Thursday, December 31, in beautiful Banff National Park.",
-          "publishedAt": "2026-12-17T23:16:00.000Z"
         },
         {
           "title": "Young artists create mural on Banff’s main gateway",
